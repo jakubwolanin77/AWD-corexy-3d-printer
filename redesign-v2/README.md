@@ -1,4 +1,6 @@
-# Przeprojektowanie drukarki, wersja 2 (w toku)
+# Przeprojektowanie drukarki, wersja 2.1
+
+**Zacznij od `CZYTAJ_NAJPIERW.md`.**
 
 - `LISTA_CZESCI.md`: co dokupić, poszukać, wykorzystać ponownie
 - `parts_v2`, `os_Z`, `pasek_X`, `krancowki`, `dodatki`: części do druku (STEP, STL, 3MF)

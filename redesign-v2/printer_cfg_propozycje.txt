@@ -52,3 +52,9 @@ DO ZROBIENIA PRZED PIERWSZYM RUCHEM
   2. Kierunki 4 silnikow XY sprawdz pojedynczo (STEPPER_BUZZ), z paskami zdjetymi.
   3. Input shaper zmierz od nowa.
   4. Przy pierwszym bazowaniu trzymaj reke na wylaczniku.
+
+[printer]   start po przebudowie (obliczenia: raport/ETAP_4_osiagi.md)
+  max_velocity: 300      po input shaperze 500
+  max_accel: 3000        po input shaperze 5000-6000, zaleznie od zmierzonej osi Y
+  square_corner_velocity: 5   potem 8 jak dotad
+  Dotychczasowe max_accel 15000 jest za duze: pomiar z pracy dawal dla Y 6700.

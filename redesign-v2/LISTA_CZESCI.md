@@ -14,6 +14,8 @@
 | Filament ASA | ok. 2,2 kg | części drukarki (masa pełnych brył, realnie mniej) |
 | Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania |
 
+**Opcjonalnie, usztywnienie ramy:** 4 płaskowniki stalowe 20×3 mm, na krzyż na lewym i prawym boku, ok. 70 cm każdy (dotnij po przymiarce), oraz 8 śrub M5 z nakrętkami T. Obliczenia: `raport/ETAP_5_sztywnosc.md`.
+
 ## 2. Poszukać u siebie (drobnica)
 | Część | Szt. |
 |---|---|

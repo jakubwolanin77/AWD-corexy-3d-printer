@@ -31,4 +31,4 @@ Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku al
 6. Przed włączeniem przesuń gantry ręką do obu końców i sprawdź, czy pasek nigdzie nie ociera.
 
 ## Napinanie paska
-Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż pasek osiągnie 45–55 Hz (wartość z pracy), a obie pętle będą takie same. Zablokuj 4 śruby M5.
+Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż **przedni odcinek poprzeczny** (507 i 512 mm) osiągnie 45 Hz, czyli ok. 32 N, a obie pętle będą takie same. Praca podaje 45–55 Hz, ale dla odcinka 460 mm. Szczegóły: `raport/ETAP_3_instrukcje.md`. Zablokuj 4 śruby M5.

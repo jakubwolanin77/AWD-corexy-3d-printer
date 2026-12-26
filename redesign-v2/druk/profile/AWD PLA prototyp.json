@@ -1,0 +1,9 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @BBL P2S",
+    "name": "AWD PLA prototyp",
+    "print_settings_id": "AWD PLA prototyp",
+    "version": "2.9.0.74",
+    "sparse_infill_pattern": "gyroid",
+    "wall_loops": "3"
+}

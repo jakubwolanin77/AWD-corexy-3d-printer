@@ -1,5 +1,7 @@
 # Etap 10: części z polskich sklepów i ścinki profili
 
+> **Etap 12:** płaskowników jest pięć (doszedł tylny), długości 653–679 mm. Nóżki nie używają już M8.
+
 Ceny sprawdzone **26.12.2026**, brutto, bez wysyłki. **[P]** = odczytane ze strony sklepu, **[S]** = tylko z wyników wyszukiwania, sprawdź przed zakupem.
 
 ## 1. Co kupić

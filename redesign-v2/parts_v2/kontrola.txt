@@ -48,17 +48,17 @@ t=8 SKOK Y do styku 303.7 mm; z marginesem 3 mm z obu stron 297.7 mm (dy -158.4.
   LUZ ruchomy 3.00 mm: rolka Body188 - FR_mocowanie przy dy -158
 OK   kolizje razem 0
 OK   STL RL_sanie
-CZESC RL_sanie | druk 80.3 x 42.3 x 21.0 mm | 37 g (pelna) | styk ze stolem 2707 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x nakretka M5 (blokada), 2x nakretka M5 (napinanie)
+CZESC RL_sanie | druk 92.8 x 42.3 x 21.0 mm | 46 g (pelna) | styk ze stolem 3046 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x M5x35 + podkladka OD GORY (blokada), 2x nakretka M5 (napinanie)
 OK   STL RL_wspornik_wewn
-CZESC RL_wspornik_wewn | druk 95.9 x 70.1 x 24.3 mm | 43 g (pelna) | styk ze stolem 3583 mm2, poziome nawisy 200 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RL_wspornik_wewn | druk 95.9 x 70.1 x 30.5 mm | 51 g (pelna) | styk ze stolem 3583 mm2, poziome nawisy 56 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x nakretka M5 wcisnieta od dolu (blokada), 1x M5x45 (napinanie)
 OK   STL RL_wspornik_zewn
-CZESC RL_wspornik_zewn | druk 95.9 x 70.1 x 35.7 mm | 73 g (pelna) | styk ze stolem 3856 mm2, poziome nawisy 733 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RL_wspornik_zewn | druk 95.9 x 70.1 x 42.0 mm | 81 g (pelna) | styk ze stolem 3856 mm2, poziome nawisy 588 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x nakretka M5 wcisnieta od dolu (blokada), 1x M5x45 (napinanie)
 OK   STL RR_sanie
-CZESC RR_sanie | druk 80.3 x 42.3 x 21.0 mm | 37 g (pelna) | styk ze stolem 2707 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x nakretka M5 (blokada), 2x nakretka M5 (napinanie)
+CZESC RR_sanie | druk 92.8 x 42.3 x 21.0 mm | 46 g (pelna) | styk ze stolem 3046 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x M5x35 + podkladka OD GORY (blokada), 2x nakretka M5 (napinanie)
 OK   STL RR_wspornik_wewn
-CZESC RR_wspornik_wewn | druk 112.6 x 70.1 x 28.1 mm | 55 g (pelna) | styk ze stolem 4752 mm2, poziome nawisy 196 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RR_wspornik_wewn | druk 112.6 x 70.1 x 34.3 mm | 64 g (pelna) | styk ze stolem 4752 mm2, poziome nawisy 51 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x nakretka M5 wcisnieta od dolu (blokada), 1x M5x45 (napinanie)
 OK   STL RR_wspornik_zewn
-CZESC RR_wspornik_zewn | druk 112.6 x 70.1 x 31.9 mm | 69 g (pelna) | styk ze stolem 5023 mm2, poziome nawisy 735 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RR_wspornik_zewn | druk 112.6 x 70.1 x 38.2 mm | 77 g (pelna) | styk ze stolem 5023 mm2, poziome nawisy 590 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x nakretka M5 wcisnieta od dolu (blokada), 1x M5x45 (napinanie)
 OK   STL FL_mocowanie
 CZESC FL_mocowanie | druk 59.0 x 74.8 x 86.6 mm | 73 g (pelna) | styk ze stolem 2903 mm2, poziome nawisy 267 mm2 | 4x M3x12 + podkladka (silnik), 4x M5x16 + 2 podkladki (profil Y, slupek), 2x M5x14 + podkladka (profil przedni) + nakretki T; pod stopke 1 mm podkladek
 OK   STL FR_mocowanie
@@ -71,5 +71,5 @@ OK   STL uchwyt_gantry_lewy_v2
 CZESC uchwyt_gantry_lewy_v2 | druk 62.2 x 64.7 x 52.7 mm | 63 g (pelna) | styk ze stolem 2404 mm2, poziome nawisy 1736 mm2 | 4x M3x16 + 2-3 podkladki, najwyzej 4 mm gwintu w wozku MGN15H, pozostale sruby jak dotad
 OK   STL uchwyt_gantry_prawy_v2
 CZESC uchwyt_gantry_prawy_v2 | druk 51.8 x 64.6 x 52.7 mm | 63 g (pelna) | styk ze stolem 2310 mm2, poziome nawisy 1837 mm2 | sruby jak dotad
-MASA razem 659 g
+MASA razem 711 g
 WYNIK: bledow 0

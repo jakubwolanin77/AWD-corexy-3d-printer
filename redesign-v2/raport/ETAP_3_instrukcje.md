@@ -1,5 +1,7 @@
 # Etap 3: składanie, poziomowanie, pierwsze uruchomienie
 
+> **Etap 12:** zastępuje to `INSTRUKCJA_MONTAZU.pdf`. Naciąg: 50 Hz, śruby blokady są teraz od góry.
+
 > **Aktualizacja:** śruby 400 mm, nowe limity przyspieszeń i naciąg są w `ETAP_7_400mm_i_szybkosc.md`. Wartości poniżej zostają do porównania.
 
 > **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.

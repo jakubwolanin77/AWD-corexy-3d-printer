@@ -1,5 +1,7 @@
 # Etap 8: elektronika, kable, miejsce na komorę
 
+> **Etap 12:** zmieniły się śruby z rozdziału 8 (aktualne w `INSTRUKCJA_MONTAZU.pdf`, krok 22). Płyta wentylatorów ma teraz M5. Tylne mocowania silników wystają o 6 mm bardziej: 42 mm z lewej i 38 mm z prawej. Wycięcia w bocznej pleksie zostaw o 6 mm większe.
+
 Oparte na schemacie z pracy (Załącznik 1, rys. 81, rozdz. 4.5) i `printer.cfg`. Klicky zastępuje BLTouch. To projekt sprawdzony w CAD, jeszcze nie na maszynie. Oznaczenie [S] = szacunek.
 
 ## 1. Najważniejsze: grzanie stołu

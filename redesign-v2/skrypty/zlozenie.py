@@ -32,6 +32,21 @@ try:
     for f in glob.glob(os.path.join(W,'pasek_X','docisk*.step')): add('Ruch XY',os.path.basename(f)[:-5],tr(rd(f),z=dz))
     for r in R:
         if 'Toolhead' in r['parents'] and min(r['size'])>4.2: add('Ruch XY',r['label'][:30]+' '+r['name'],tr(sh(r['name']),z=dz))
+    # ostylowane bryly z plikow do druku (fazy, kody, podzialka)
+    for g,dct in D.items():
+        for l in list(dct):
+            n=l.replace('NEW ',''); 
+            for f in(n,n+'_400'):
+                for fd in('parts_v2','os_Z','os_Z_400'):
+                    p=os.path.join(W,fd,f+'.step')
+                    if fd=='os_Z' and 'ramie' in n: continue
+                    if os.path.exists(p):
+                        s=rd(p); s=s.Solids[0]; o_=dct[l]; o_=o_ if o_.ShapeType=='Solid' else o_.Solids[0]; c0=o_.CenterOfMass; b0,b1=o_.BoundBox,s.BoundBox
+                        t=V(b0.XMin-b1.XMin,b0.YMin-b1.YMin,b0.ZMin-b1.ZMin)
+                        if t.Length>1e-3: s.translate(t)
+                        d_=(s.CenterOfMass-c0).Length; assert d_<.6,(l,d_); dct[l]=s; print('>> styl',l,'przesuniecie',[round(q,2) for q in t],round(d_,2))
+    import json as _j
+    for f in glob.glob(os.path.join(W,'cache','klin_*.step')): add('Ruch XY',os.path.basename(f)[:-5],rd(f))
     # katowniki ramy: tylko te, ktore pasuja do nowego ukladu
     zaj=[s for g in('Mocowania','Os Z stale','Dodatki','Krancowki') for s in D[g].values()]; nk=0
     for r in R:

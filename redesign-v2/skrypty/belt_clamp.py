@@ -6,7 +6,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 YP,YR,YF=-252.70,-252.10,-258.30      # czolo plyty, dno rowka na pasek, max. przod (dmuchawy od y -258.8)
 Y_PITCH=-254.20; SQUEEZE=0.13; PITCH=2.0; GW,GD=1.45,0.85   # rowek pod zab
 CH=9.8; HD=2.2                       # szer. kanalu; glebokosc lba M3
-rep=Rep(); Y=V(0,1,0)
+rep=Rep(); Y=V(0,1,0); dz=-18.5+16-6.25
 land=Y_PITCH-PLD; back=land+(BELT_T-TOOTH)      # plaszczyzna miedzy zebami; grzbiet paska
 belts_=(522.7,539.4)
 def cap(x0,x1,scr):
@@ -21,8 +21,12 @@ def cap(x0,x1,scr):
 scL=[(233.2,514.3),(233.2,531.1),(241.7,531.1),(241.7,547.7)]; scP=[(279.7,514.3),(279.7,531.1),(271.2,531.1),(271.2,547.7)]
 L,PR=cap(229.8,244.6,scL),cap(268.3,283.1,scP)
 tp=YR-back
-pad=box(0,0,0,14.6,9.8,tp+SQUEEZE)
-rep.P('podkladka grubosc %.2f, kolejnosc y: dno %.2f grzbiet %.2f lad %.2f przod %.2f; zebow w zacisku ok. %.0f'%(tp+SQUEEZE,YR,back,land,YF,14.8/2))
+# klin zamiast podkladki: wsuwany od boku, za paskiem; wyjecie klina zwalnia pasek bez ruszania srub i glowicy
+def klin():   # lewy, w ukladzie drukarki, z=0..9.6; koniec wewnetrzny x=244.4, plyta konczy sie na 229.7
+    p=[(244.4,YR),(228.9,YR),(228.9,-250.6),(219.0,-250.6),(219.0,back+.05),(229.7,YR-1.95),(244.4,YR-1.55)]
+    s=Part.Face(Part.makePolygon([V(a,b,0) for a,b in p+p[:1]])).extrude(V(0,0,9.6)); return s.cut(Part.makeCompound([box(222.5,-256,-1,225.7,-249,1.2),box(222.5,-256,8.4,225.7,-249,11)])).removeSplitter()
+pad=klin()
+rep.P('klin 1.55-1.95, miejsce za paskiem %.2f, kolejnosc y: dno %.2f grzbiet %.2f lad %.2f przod %.2f; zebow w zacisku ok. %.0f'%(tp,YR,back,land,YF,14.8/2))
 rep.P('scianka za rowkiem zeba %.2f mm, pod lbem M3 %.2f mm'%(land-GD-YF,(YP-YF)-HD))
 try:
     head={r['label'][:20]+' '+r['name']:sh(r['name']) for r in R if ('Toolhead' in r['parents'] and all(r['bbox'][i]<(284,-252,551)[i] and r['bbox'][i+3]>(229,-262,511)[i] for i in range(3)) and r['name']!='Part__Feature866_solid') or r['name'] in('Part__Feature823','Part__Feature824','Body182','Body166')}
@@ -36,7 +40,14 @@ try:
     for z in belts_:
         for x0,x1,s in((229.7,244.7,L),(268.2,283.2,PR)):
             b=box(x0,land,z-4.5,x1,back,z+4.5); rep.ck(not hit(b,s,.3) and not hit(b,sh('Body182'),.3),'pasek miesci sie, z',z)
-    M=export(rep,os.path.join(W,'pasek_X'),{'docisk_lewy':(L,V(1,0,0),90,1,'4x M3x8 z lbem kulistym ISO 7380'),'docisk_prawy':(PR,V(1,0,0),90,1,'4x M3x8 z lbem kulistym ISO 7380'),'podkladka_paska':(pad,V(1,0,0),0,4,'')},'Pasek')
+    for z in belts_:
+        for x_ in(0,1):
+            k=pad.copy(); k.translate(V(0,0,z-4.8)); 
+            if x_: k=k.mirror(V(256.45,0,0),V(1,0,0))
+            for m,o in {**head,'docisk L':L,'docisk P':PR}.items():
+                v=hit(k,o,.3); rep.ck(not v,'klin z=%.1f %s'%(z,'P' if x_ else 'L'),m,round(v,1))
+            k.translate(V(0,0,dz)); k.exportStep(os.path.join(W,'cache','klin_%d_%d.step'%(x_,z)))
+    M=export(rep,os.path.join(W,'pasek_X'),{'docisk_lewy':(L,V(1,0,0),90,1,'4x M3x8 z lbem kulistym ISO 7380'),'docisk_prawy':(PR,V(1,0,0),90,1,'4x M3x8 z lbem kulistym ISO 7380'),'klin_paska':(pad,V(1,0,0),0,4,'opaska 2,5 mm dookola klina i paska')},'Pasek')
     json.dump(M,open(os.path.join(W,'cache','clamp_mesh.json'),'w'))
 except Exception: traceback.print_exc()
 sys.stdout.flush(); os._exit(0)

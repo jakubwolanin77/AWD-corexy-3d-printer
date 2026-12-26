@@ -33,9 +33,9 @@ if 'RL_sanie' in S:
     zl,zu=515.92,532.60; ys=-41.15
     for tag,x0,pb in(('RL',-5.74,zl+8),('RR',512.04,zu+8)):
         for q in(-1,1):
-            x=x0+q*31.9; br=[k for k in S if k.startswith(tag+'_wsp') and S[k].val().BoundingBox().xmin<x<S[k].val().BoundingBox().xmax][0]
+            x=x0+q*40.4; br=[k for k in S if k.startswith(tag+'_wsp') and S[k].val().BoundingBox().xmin<x<S[k].val().BoundingBox().xmax][0]
             for d in(0,8):
-                bolt=cyl(5,x,ys-14+d,pb-12,30); mate(f'{tag} sruba blokady x={x:.1f} przesuw {d}: sanie',S[tag+'_sanie'].translate((0,d,0)),bolt,clearance=.25,axes=('x','y'))
+                bolt=cyl(5,x,ys-12+4,pb-12,34); mate(f'{tag} sruba blokady x={x:.1f} przesuw {d}: sanie',S[tag+'_sanie'].translate((0,d,0)),bolt,clearance=.25,axes=('x',))   # fasolka wzdluz Y celowo
                 mate(f'{tag} sruba blokady x={x:.1f} przesuw {d}: {br}',S[br],bolt,clearance=.25,axes=('x',))
             if q: v=overlap(S[br].translate((0,0,-.02)),S[tag+'_sanie']); P(f'{"OK  " if v<.5 else "BLAD"} sanie leza na {br} (z)'); bad+=v>=.5
             v=overlap(S[br].translate((0,0,.3)),S[tag+'_sanie']); P(f'{"OK  " if v>5 else "BLAD"} {br} podpiera sanie, styk ok. {v/.3:.0f} mm2'); bad+=v<=5

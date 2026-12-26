@@ -36,6 +36,13 @@ try:
         for dy in(-158.4,-80,0,70,137.3):
             a=mv(N['wiazka_glowica'],dx,dy)
             for k in ST: ck('siodlo dx %d dy %d / %s'%(dx,dy,k[1]),a,S[k])
+    G=[k for k in S if k[0] in('Ruch Y','Ruch XY')]
+    for dy in(-158.4,-100,-40,30,90,137.3):
+        for dx in(-156,0,162):
+            for k in G:
+                if k[0]=='Ruch Y' and dx: continue
+                m=mv(S[k],dx if k[0]=='Ruch XY' else 0,dy)
+                for q in stat: ck('gantry %d %d %s / %s'%(dx,dy,k[1],q),m,N[q])
     # wiazki: rurki z krzywych policzonych w el_wiazka
     C=json.load(open(os.path.join(W,'cache','krzywe.json'))); mn={}
     for c in C:

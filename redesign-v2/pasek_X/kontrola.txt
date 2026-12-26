@@ -1,4 +1,4 @@
-podkladka grubosc 1.85, kolejnosc y: dno -252.10 grzbiet -253.82 lad -254.45 przod -258.30; zebow w zacisku ok. 7
+klin 1.55-1.95, miejsce za paskiem 1.72, kolejnosc y: dno -252.10 grzbiet -253.82 lad -254.45 przod -258.30; zebow w zacisku ok. 7
 scianka za rowkiem zeba 3.00 mm, pod lbem M3 3.40 mm
 luz do glowicy lewy 0.35 najblizsza czesc glowicy (po gabarycie)
 OK   leb sruby MGN9 lewy 247.7 523.8
@@ -14,13 +14,49 @@ OK   pasek miesci sie, z 522.7
 OK   pasek miesci sie, z 522.7
 OK   pasek miesci sie, z 539.4
 OK   pasek miesci sie, z 539.4
+OK   klin z=522.7 L profil karbonowy Body166 0
+OK   klin z=522.7 L mocowanie głowicy mg Body182 0
+OK   klin z=522.7 L 4010 - Blower Assemb Part__Feature 0
+OK   klin z=522.7 L 4010 - Blower Assemb Part__Feature001 0
+OK   klin z=522.7 L 4010 - Blower Assemb Part__Feature003 0
+OK   klin z=522.7 L SZ9R-115 Part__Feature823 0
+OK   klin z=522.7 L SZ9L-1 Part__Feature824 0
+OK   klin z=522.7 L docisk L 0
+OK   klin z=522.7 L docisk P 0
+OK   klin z=522.7 P profil karbonowy Body166 0
+OK   klin z=522.7 P mocowanie głowicy mg Body182 0
+OK   klin z=522.7 P 4010 - Blower Assemb Part__Feature 0
+OK   klin z=522.7 P 4010 - Blower Assemb Part__Feature001 0
+OK   klin z=522.7 P 4010 - Blower Assemb Part__Feature003 0
+OK   klin z=522.7 P SZ9R-115 Part__Feature823 0
+OK   klin z=522.7 P SZ9L-1 Part__Feature824 0
+OK   klin z=522.7 P docisk L 0
+OK   klin z=522.7 P docisk P 0
+OK   klin z=539.4 L profil karbonowy Body166 0
+OK   klin z=539.4 L mocowanie głowicy mg Body182 0
+OK   klin z=539.4 L 4010 - Blower Assemb Part__Feature 0
+OK   klin z=539.4 L 4010 - Blower Assemb Part__Feature001 0
+OK   klin z=539.4 L 4010 - Blower Assemb Part__Feature003 0
+OK   klin z=539.4 L SZ9R-115 Part__Feature823 0
+OK   klin z=539.4 L SZ9L-1 Part__Feature824 0
+OK   klin z=539.4 L docisk L 0
+OK   klin z=539.4 L docisk P 0
+OK   klin z=539.4 P profil karbonowy Body166 0
+OK   klin z=539.4 P mocowanie głowicy mg Body182 0
+OK   klin z=539.4 P 4010 - Blower Assemb Part__Feature 0
+OK   klin z=539.4 P 4010 - Blower Assemb Part__Feature001 0
+OK   klin z=539.4 P 4010 - Blower Assemb Part__Feature003 0
+OK   klin z=539.4 P SZ9R-115 Part__Feature823 0
+OK   klin z=539.4 P SZ9L-1 Part__Feature824 0
+OK   klin z=539.4 P docisk L 0
+OK   klin z=539.4 P docisk P 0
 OK   bryla docisk_lewy 1
 OK   STL docisk_lewy
 CZESC docisk_lewy | 1 szt. | druk 14.8 x 38.3 x 5.6 | 2 g/szt. | nawisy 93 mm2 | 4x M3x8 z lbem kulistym ISO 7380
 OK   bryla docisk_prawy 1
 OK   STL docisk_prawy
 CZESC docisk_prawy | 1 szt. | druk 14.8 x 38.3 x 5.6 | 2 g/szt. | nawisy 93 mm2 | 4x M3x8 z lbem kulistym ISO 7380
-OK   bryla podkladka_paska 1
-OK   STL podkladka_paska
-CZESC podkladka_paska | 4 szt. | druk 14.6 x 9.8 x 1.9 | 0 g/szt. | nawisy 0 mm2 | 
-MASA 6 g | BLEDOW 0
+OK   bryla klin_paska 1
+OK   STL klin_paska
+CZESC klin_paska | 4 szt. | druk 25.4 x 3.4 x 9.6 | 1 g/szt. | nawisy 11 mm2 | opaska 2,5 mm dookola klina i paska
+MASA 7 g | BLEDOW 0

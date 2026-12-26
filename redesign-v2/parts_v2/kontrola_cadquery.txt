@@ -1,13 +1,13 @@
-OK   FL_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 68031/68075/68075, nawis >45st 412 mm2, podstawa 2905 mm2, grubosc min 1.75, udzial scian <1.6 mm 0.0%
-OK   FR_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 59222/59235/59235, nawis >45st 271 mm2, podstawa 1194 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.1%
-OK   RL_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 34853/34868/34868, nawis >45st 177 mm2, podstawa 2709 mm2, grubosc min 3.31, udzial scian <1.6 mm 0.0%
-OK   RL_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40319/40324/40324, nawis >45st 339 mm2, podstawa 3583 mm2, grubosc min 2.47, udzial scian <1.6 mm 0.0%
-OK   RL_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 68153/68164/68164, nawis >45st 871 mm2, podstawa 3856 mm2, grubosc min 1.40, udzial scian <1.6 mm 0.4%
-OK   RR_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 34853/34868/34868, nawis >45st 177 mm2, podstawa 2709 mm2, grubosc min 3.31, udzial scian <1.6 mm 0.0%
-OK   RR_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 51697/51703/51703, nawis >45st 334 mm2, podstawa 4752 mm2, grubosc min 2.49, udzial scian <1.6 mm 0.0%
-OK   RR_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 64558/64565/64565, nawis >45st 873 mm2, podstawa 5023 mm2, grubosc min 1.40, udzial scian <1.6 mm 0.2%
-OK   t022_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40173/40187/40187, nawis >45st 1772 mm2, podstawa 929 mm2, grubosc min 1.90, udzial scian <1.6 mm 0.0%
-OK   t023_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 37291/37299/37299, nawis >45st 330 mm2, podstawa 1338 mm2, grubosc min 1.67, udzial scian <1.6 mm 0.0%
+OK   FL_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 67758/67778/67778, nawis >45st 418 mm2, podstawa 2900 mm2, grubosc min 0.43, udzial scian <1.6 mm 0.1%
+OK   FR_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 58895/58901/58901, nawis >45st 272 mm2, podstawa 1190 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.1%
+OK   RL_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 43202/43214/43214, nawis >45st 332 mm2, podstawa 3044 mm2, grubosc min 1.32, udzial scian <1.6 mm 0.1%
+OK   RL_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 47735/47737/47737, nawis >45st 156 mm2, podstawa 3583 mm2, grubosc min 1.08, udzial scian <1.6 mm 0.1%
+OK   RL_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 75907/75912/75912, nawis >45st 684 mm2, podstawa 3854 mm2, grubosc min 1.40, udzial scian <1.6 mm 0.3%
+OK   RR_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 43200/43212/43212, nawis >45st 333 mm2, podstawa 3044 mm2, grubosc min 0.84, udzial scian <1.6 mm 0.2%
+OK   RR_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 59306/59308/59308, nawis >45st 148 mm2, podstawa 4752 mm2, grubosc min 1.09, udzial scian <1.6 mm 0.1%
+OK   RR_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 72318/72321/72321, nawis >45st 690 mm2, podstawa 5021 mm2, grubosc min 1.08, udzial scian <1.6 mm 0.2%
+OK   t022_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40086/40093/40093, nawis >45st 1809 mm2, podstawa 927 mm2, grubosc min 1.76, udzial scian <1.6 mm 0.0%
+OK   t023_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 37129/37133/37133, nawis >45st 345 mm2, podstawa 1334 mm2, grubosc min 1.73, udzial scian <1.6 mm 0.0%
 OK   uchwyt_gantry_lewy_v2: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 58667/58682/58682, nawis >45st 1736 mm2, podstawa 2405 mm2, grubosc min 1.65, udzial scian <1.6 mm 0.0%
 OK   uchwyt_gantry_prawy_v2: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 58459/58471/58471, nawis >45st 1837 mm2, podstawa 2311 mm2, grubosc min 1.57, udzial scian <1.6 mm 0.1%
 OK   nakladanie FL_mocowanie / t022_blok: 0.00 mm3
@@ -16,30 +16,30 @@ OK   nakladanie RL_sanie / RL_wspornik_wewn: 0.00 mm3
 OK   nakladanie RL_sanie / RL_wspornik_zewn: 0.00 mm3
 OK   nakladanie RR_sanie / RR_wspornik_wewn: 0.00 mm3
 OK   nakladanie RR_sanie / RR_wspornik_zewn: 0.00 mm3
-OK   pasowanie RL sruba blokady x=-37.6 przesuw 0: sanie
-OK   pasowanie RL sruba blokady x=-37.6 przesuw 0: RL_wspornik_zewn
-OK   pasowanie RL sruba blokady x=-37.6 przesuw 8: sanie
-OK   pasowanie RL sruba blokady x=-37.6 przesuw 8: RL_wspornik_zewn
+OK   pasowanie RL sruba blokady x=-46.1 przesuw 0: sanie
+OK   pasowanie RL sruba blokady x=-46.1 przesuw 0: RL_wspornik_zewn
+OK   pasowanie RL sruba blokady x=-46.1 przesuw 8: sanie
+OK   pasowanie RL sruba blokady x=-46.1 przesuw 8: RL_wspornik_zewn
 OK   sanie leza na RL_wspornik_zewn (z)
-OK   RL_wspornik_zewn podpiera sanie, styk ok. 436 mm2
-OK   pasowanie RL sruba blokady x=26.2 przesuw 0: sanie
-OK   pasowanie RL sruba blokady x=26.2 przesuw 0: RL_wspornik_wewn
-OK   pasowanie RL sruba blokady x=26.2 przesuw 8: sanie
-OK   pasowanie RL sruba blokady x=26.2 przesuw 8: RL_wspornik_wewn
+OK   RL_wspornik_zewn podpiera sanie, styk ok. 647 mm2
+OK   pasowanie RL sruba blokady x=34.7 przesuw 0: sanie
+OK   pasowanie RL sruba blokady x=34.7 przesuw 0: RL_wspornik_wewn
+OK   pasowanie RL sruba blokady x=34.7 przesuw 8: sanie
+OK   pasowanie RL sruba blokady x=34.7 przesuw 8: RL_wspornik_wewn
 OK   sanie leza na RL_wspornik_wewn (z)
-OK   RL_wspornik_wewn podpiera sanie, styk ok. 436 mm2
-OK   pasowanie RR sruba blokady x=480.1 przesuw 0: sanie
-OK   pasowanie RR sruba blokady x=480.1 przesuw 0: RR_wspornik_wewn
-OK   pasowanie RR sruba blokady x=480.1 przesuw 8: sanie
-OK   pasowanie RR sruba blokady x=480.1 przesuw 8: RR_wspornik_wewn
+OK   RL_wspornik_wewn podpiera sanie, styk ok. 647 mm2
+OK   pasowanie RR sruba blokady x=471.6 przesuw 0: sanie
+OK   pasowanie RR sruba blokady x=471.6 przesuw 0: RR_wspornik_wewn
+OK   pasowanie RR sruba blokady x=471.6 przesuw 8: sanie
+OK   pasowanie RR sruba blokady x=471.6 przesuw 8: RR_wspornik_wewn
 OK   sanie leza na RR_wspornik_wewn (z)
-OK   RR_wspornik_wewn podpiera sanie, styk ok. 436 mm2
-OK   pasowanie RR sruba blokady x=543.9 przesuw 0: sanie
-OK   pasowanie RR sruba blokady x=543.9 przesuw 0: RR_wspornik_zewn
-OK   pasowanie RR sruba blokady x=543.9 przesuw 8: sanie
-OK   pasowanie RR sruba blokady x=543.9 przesuw 8: RR_wspornik_zewn
+OK   RR_wspornik_wewn podpiera sanie, styk ok. 647 mm2
+OK   pasowanie RR sruba blokady x=552.4 przesuw 0: sanie
+OK   pasowanie RR sruba blokady x=552.4 przesuw 0: RR_wspornik_zewn
+OK   pasowanie RR sruba blokady x=552.4 przesuw 8: sanie
+OK   pasowanie RR sruba blokady x=552.4 przesuw 8: RR_wspornik_zewn
 OK   sanie leza na RR_wspornik_zewn (z)
-OK   RR_wspornik_zewn podpiera sanie, styk ok. 436 mm2
+OK   RR_wspornik_zewn podpiera sanie, styk ok. 647 mm2
 OK   pasowanie t022_blok: rolka, podkladki i os M5
 OK   pasowanie t022_blok: nakretka M5 w kieszeni nie obraca sie/nie wypada w Y
 OK   pasowanie t023_blok: rolka, podkladki i os M5

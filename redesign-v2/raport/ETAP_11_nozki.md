@@ -1,5 +1,7 @@
 # Etap 11: nóżki antywibracyjne
 
+> **Etap 12:** nóżka ma teraz śrubę M5x45 zamiast pręta M8, a górę trzymają 4 × M5x16. Aktualny montaż: `INSTRUKCJA_MONTAZU.pdf`, krok 13. Obliczenia: `ETAP_12_final.md`.
+
 **Zalecam sztywne nóżki z ASA, śrubę M8 do poziomowania i cienką wkładkę: guma 3 mm albo pełne TPU 5 mm.** Miękkie nóżki, np. piłki squash, rozbujałyby drukarkę.
 
 ## 1. Dlaczego nie miękkie

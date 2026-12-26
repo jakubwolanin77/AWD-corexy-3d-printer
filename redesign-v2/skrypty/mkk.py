@@ -41,8 +41,8 @@ def oslona():
     return s
 # 5. przepust dzielony do scianki, dwie takie same polowki, otwor w sciance 26 mm
 def przepust(d=13):
-    s=box(-24,0,0,24,22,3).edges('|Z and >Y').fillet(5).union(cyl(d+7,12,(0,0,0)).intersect(box(-99,0,0,99,99,12)))
-    s=s.cut(cyl(d,30,(0,0,-5))).cut(cyl(3.4,9,(-17,14,-2))).cut(cyl(3.4,9,(17,14,-2)))
+    s=box(-25,0,0,25,22,3).edges('|Z and >Y').fillet(5).union(cyl(d+7,12,(0,0,0)).intersect(box(-99,0,0,99,99,12)))
+    s=s.cut(cyl(d,30,(0,0,-5))).cut(cyl(5.4,9,(-17.5,13,-2))).cut(cyl(5.4,9,(17.5,13,-2)))
     r=cyl(d+20,3.4,(0,0,7)).cut(cyl(d+4.6,9,(0,0,5))); return s.cut(r)
 P['dystans_pleksi_15']=(box(-9,-15,0,9,15,15).cut(cyl(5.5,20,(0,0,-2))).edges('|Z').fillet(2),None)
 P['wiazka_glowica']=(wiazka_glowica(),('X',90)); P['stol_petla_ruchomy']=(stol_ruchomy(),('X',90)); P['stol_petla_staly']=(stol_staly(),('X',90))

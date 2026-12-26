@@ -22,20 +22,21 @@ def lep(n,p,ax_,al=None):      # podkladka fi10 + leb, z zakresem regulacji
     HD5.append((n,sl(10.0,p,ax_,6.0,al,2.0) if al else cy(10.0,6.0,p,ax_)))
 lo=lambda a,b:(min(a,b),max(a,b))
 def bx(xa,xb,y0,y1,z0,z1): a,b=lo(xa,xb); return box(a,y0,z0,b,y1,z1)
+LK,LX,EWX=12.0,8.5,14.5    # blokada san od gory: +/-y, odsuniecie od osi napinania, brzeg ucha
 def rear(tag,ax0,pb,side):
     ay=Y_REAR; pf=pb+PLATE_T; h=MOT/2; pw=h+AX+.4; z0=pb-FO+PLATE_T
     s=[box(ax0-pw-1,ay-h,pb,ax0+pw+1,ay+h,pf)]
-    for q in(-1,1): s.append(bx(ax0+q*pw,ax0+q*(EAR_C+EAR_W/2),ay-h,ay+h,pb,pb+SLED_EAR_H))
+    for q in(-1,1): s.append(bx(ax0+q*pw,ax0+q*(EAR_C+EWX),ay-h,ay+h,pb,pb+SLED_EAR_H))
     s=fuse(s); c=nemaholes(ax0,ay,pb,PLATE_T)+[box(ax0-pw,ay-h-1,pf,ax0+pw,ay+h+1,pb+SLED_EAR_H+1)]
     for q in(-1,1):
         xe=ax0+q*EAR_C
-        for w in(-1,1): c+=[cy(D5,30,V(xe,ay+w*LOCK,pb-1)),hexp(V(xe,ay+w*LOCK,pb+6.3),20,Z,X)]
+        for w in(-1,1): c.append(sl(D5,V(xe+q*LX,ay+w*LK,pb-1),Z,30,V(0,1,0),TRAVEL/2+.4))
         c+=[cy(D5,60,V(xe,ay-30,pb+15),Y),box(xe-NUT_AF/2,ay+4-NUT_H/2,pb+15-NUT_AF/math.sqrt(3),xe+NUT_AF/2,ay+4+NUT_H/2,pb+30)]
     PARTS[tag+'_sanie']=cut(s,c); ORI[tag+'_sanie']=(X,0)
-    SCREW[tag+'_sanie']='4x M3x12 + podkladka (silnik), 4x nakretka M5 (blokada), 2x nakretka M5 (napinanie)'
+    SCREW[tag+'_sanie']='4x M3x12 + podkladka (silnik), 4x M5x35 + podkladka OD GORY (blokada), 2x nakretka M5 (napinanie)'
     for nm,q in(('wewn',side),('zewn',-side)):
         prof=(10.0 if side>0 else 500.1) if nm=='wewn' else(-10.0 if side>0 else 520.1)
-        f=prof+q*FIT; w=f+q*WALL; xe=ax0+q*EAR_C; e=xe+q*EAR_W/2; n=tag+'_wspornik_'+nm
+        f=prof+q*FIT; w=f+q*WALL; xe=ax0+q*EAR_C; e=xe+q*EWX; n=tag+'_wspornik_'+nm
         if nm=='zewn':
             rec=ax0+q*(8+3.5); w=rec+q*5.0
         th=abs(w-f); zb=Zp-19.5; zt=pb-4.8; zT=pb+34
@@ -51,12 +52,11 @@ def rear(tag,ax0,pb,side):
             lep(n,V(f+q*WALL,y,z),X*q,al)
         c.append(exY([(ax0+q*8,pb-4.8),(ax0+q*21.8,pb-4.8),(ax0+q*26.7,pb+.1),(ax0+q*8,pb+.1)],-62,-10.6))
         for w_ in(-1,1):
-            for tt in(0,TRAVEL): lep(n,V(xe,ay+w_*LOCK+tt,pb-RAIL_T),Z*-1)
-            c.append(slotY(D5,xe,ay+w_*LOCK,ay+w_*LOCK+TRAVEL,pb-RAIL_T-1,RAIL_T+2))
+            yb=ay+w_*LK+TRAVEL/2; lep(n,V(xe+q*LX,yb,pb+SLED_EAR_H),Z); c+=[cy(D5,RAIL_T+2,V(xe+q*LX,yb,pb-RAIL_T-1)),hexp(V(xe+q*LX,yb,pb-RAIL_T-20),25,Z,X)]
         lep(n,V(xe,-0.5,pb+15),Y); c.append(cy(D5,14,V(xe,-12,pb+15),Y))
         if nm=='zewn': c.append(bx(f-q,rec,-70,-19.5,z0-10,z0+8))
         PARTS[n]=cut(b,c); ORI[n]=(Y,-90 if q>0 else 90)
-        SCREW[n]='4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)'
+        SCREW[n]='4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x nakretka M5 wcisnieta od dolu (blokada), 1x M5x45 (napinanie)'
 rear('RL',xRL,pbL,1); rear('RR',xRR,pbU,-1)
 def fl():
     x,y=xFL,Y_FL; pb,pf=pbU,pfU; zb=Zp-19.5; xo=-10-FIT; xi=10+FIT; ym=-445.0; n='FL_mocowanie'

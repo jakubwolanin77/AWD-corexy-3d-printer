@@ -1,8 +1,8 @@
 OK   dystans_pleksi_15: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 7692/7692/7692, nawis >45st 0 mm2, podstawa 513 mm2, grubosc min 6.25, udzial scian <1.6 mm 0.0%
 OK   kotwa_opaski: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 729/729/729, nawis >45st 50 mm2, podstawa 50 mm2, grubosc min 1.40, udzial scian <1.6 mm 23.7%
 OK   oslona_rowka_200: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3497/3497/3497, nawis >45st 158 mm2, podstawa 1600 mm2, grubosc min 0.90, udzial scian <1.6 mm 80.7%
-OK   przepust_polowka_13: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3578/3578/3578, nawis >45st 35 mm2, podstawa 961 mm2, grubosc min 1.60, udzial scian <1.6 mm 2.9%
-OK   przepust_polowka_8: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3487/3486/3486, nawis >45st 26 mm2, podstawa 1002 mm2, grubosc min 1.60, udzial scian <1.6 mm 2.4%
+OK   przepust_polowka_13: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3627/3627/3627, nawis >45st 35 mm2, podstawa 977 mm2, grubosc min 1.60, udzial scian <1.6 mm 2.7%
+OK   przepust_polowka_8: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3536/3535/3535, nawis >45st 26 mm2, podstawa 1018 mm2, grubosc min 1.60, udzial scian <1.6 mm 2.5%
 OK   stol_petla_ruchomy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 7739/7739/7739, nawis >45st 0 mm2, podstawa 1548 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
 OK   stol_petla_staly: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 14183/14183/14183, nawis >45st 1706 mm2, podstawa 257 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
 OK   wiazka_glowica: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 6497/6497/6497, nawis >45st 942 mm2, podstawa 283 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%

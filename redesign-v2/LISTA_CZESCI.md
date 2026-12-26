@@ -14,23 +14,33 @@
 | Filament ASA | ok. 2,2 kg | części drukarki (masa pełnych brył, realnie mniej) |
 | Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania |
 
+**Opcjonalnie, większa wysokość druku (skok ok. 330 zamiast 287 mm):** 3 śruby Tr8x8 (skok 8, 4-zwojne) **400 mm**. Razem z nimi drukujesz ramiona z `os_Z_400` zamiast z `os_Z`. Nie kupuj 450 mm, uderzą w napęd XY.
+
+**Opcjonalnie, ciężkie wydruki:** płyta aluminiowa 310×310×5–6 mm oraz 4 tulejki aluminiowe M3 ok. 13,8 mm zamiast sprężyn. Sprawdź najpierw moc grzałki.
+
 **Opcjonalnie, usztywnienie ramy:** 4 płaskowniki stalowe 20×3 mm, na krzyż na lewym i prawym boku, ok. 70 cm każdy (dotnij po przymiarce), oraz 8 śrub M5 z nakrętkami T. Obliczenia: `raport/ETAP_5_sztywnosc.md`.
 
 ## 2. Poszukać u siebie (drobnica)
+Długości poprawione w etapie 6. Miejsca i liczba podkładek: `raport/ETAP_6_double_check.md`, rozdział 5.
+
 | Część | Szt. |
 |---|---|
-| M5x12 | 68 |
-| M5x14 | 5 |
-| M5x16 | 2 |
-| M5x25 | 14 |
+| M5x12 | 18 |
+| M5x14 | 48 |
+| M5x16 | 4 |
+| M5x16 z łbem kulistym, ISO 7380 (t022) | 1 |
+| M5x18 | 2 |
+| M5x25 | 8 |
+| M5x30 | 6 |
 | M5x40 | 2 |
 | M5x45 | 4 |
 | Nakrętka M5 | 20 |
-| Nakrętka T M5 do profilu 2020 | 75 |
-| Podkładka M5 | 100 |
-| M3x10 + podkładka | 26 |
-| M3x12 + podkładka | 16 |
-| M3x16 + podkładka | 4 |
+| Nakrętka T M5 do profilu 2020, **obrotowa lub wkładana z góry** | 75 |
+| Podkładka M5, 1 mm | 150 |
+| M3x10 | 26 |
+| M3x12 | 16 |
+| M3x16 | 4 |
+| Podkładka M3 | 70 |
 | M3x16 z niskim łbem + nakrętka T M3 (zderzaki przednie) | 2 |
 | M2,5x16 + nakrętka (krańcówki) | 4 |
 | Opaski zaciskowe | 20 |
@@ -78,7 +88,8 @@ Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do czę�
 |---|---|
 | `parts_v2` | 10 mocowań XY |
 | `parts_v2` | oba uchwyty gantry: **wstrzymane do pomiaru belki** |
-| `os_Z` | 13 części osi Z i stołu (narożnik ×4) |
+| `os_Z` | 16 części osi Z i stołu (w tym narożnik ×4) |
+| `os_Z_400` | 3 ramiona, **tylko** do śrub 400 mm, zamiast ramion z `os_Z` |
 | `pasek_X` | 2 dociski, podkładka ×4 |
 | `krancowki` | uchwyt krańcówek X/Y |
 | `dodatki` | zderzak przedni ×2, prowadnica wiązki i PTFE, płytka ADXL, tulejka stołu |

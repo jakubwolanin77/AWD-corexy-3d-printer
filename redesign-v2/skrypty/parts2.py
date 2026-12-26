@@ -88,18 +88,17 @@ def rear(tag,ax0,pb,side):
         lep(n,V(xe,-0.5,pb+15),Y); c.append(cy(D5,14,V(xe,-12,pb+15),Y))
         if nm=='zewn': c.append(bx(f-q,rec,-70,-19.5,z0-10,z0+8))
         PARTS[n]=cut(b,c); ORI[n]=(Y,-90 if q>0 else 90)
-        SCREW[n]='4x M5x12 + podkladka + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)'
+        SCREW[n]='4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)'
 rear('RL',xRL,pbL,1); rear('RR',xRR,pbU,-1)
 def fl():
     x,y=xFL,Y_FL; pb,pf=pbU,pfU; zb=Zp-19.5; xo=-10-FIT; xi=10+FIT; ym=-445.0; n='FL_mocowanie'
     b=[box(-19,-499.9,pb,36,ym,pf),box(-19,-519.5,pb,xo,-456,pf),box(xi+.2,-519.8,501.1,40,-500.6,pf),box(xi+.2,-501,pb,36,-499,pf),
-       box(-19,-519.5,zb,xo,-470,pf),box(xi,-458.2,zb,xi+9,ym,pf),
+       box(-19,-519.5,zb,xo,-470,pf),
        exY([(xo-1,pb+1),(xo+11,pb+1),(xo+11,pb),(xo,pb-11),(xo-1,pb-11)],-500.0,-496.2)]
     c=nemaholes(x,y,pb,PLATE_T)+m3acc(x,y,pb)+[box(xo-RELP,-520,zb-1,xo+1,-499.95,pf+1)]
     for yy,z,al in((-490,Zp-10,Z),(-476.5,Zp-10,Z),(-510.1,Zp+10,Y),(-510.1,Zp+42,Y)): c.append(sl(D5,V(-20,yy,z),X,12,al)); lep(n,V(-19,yy,z),X*-1,al)
-    c.append(sl(D5,V(xi-1,-451.6,Zp-10),X,12,Z)); lep(n,V(xi+9,-451.6,Zp-10),X,Z)
     for xx in(17.5,31): c+=[sl(D5,V(xx,-510.2,499),Z,60,Y),sl(10.8,V(xx,-510.2,508.1),Z,60,Y)]
-    PARTS[n]=cut(fuse(b),c); ORI[n]=(X,180); SCREW[n]='4x M3x12 + podkladka (silnik), 5x M5x14 (profil Y, slupek), 2x M5x12 (profil przedni) + podkladki i nakretki T; pod stopke 1 mm podkladek'
+    PARTS[n]=cut(fuse(b),c); ORI[n]=(X,180); SCREW[n]='4x M3x12 + podkladka (silnik), 4x M5x16 + 2 podkladki (profil Y, slupek), 2x M5x14 + podkladka (profil przedni) + nakretki T; pod stopke 1 mm podkladek'
 fl()
 def fr():
     x,y=xFR,Y_FR; pb,pf=pbL,pfL; zb=Zp-19.5; xo=520.1+FIT; xi=500.1-FIT; xw=527.25; ya,yb=-480.0,-431.0; n='FR_mocowanie'
@@ -107,22 +106,22 @@ def fr():
        exY([(515.5,pf-.5),(515.5,496),(xo,491.2),(xo,zb),(xw,zb),(xw,517.5),(519.6,525.15),(519.6,pf-.5)],ya+2,yb),
        box(xo,ya,zb,xw,-470,510),
        exX([(-470,480),(-470,zb),(-480,zb-10),(-507,425),(-519.5,425),(-519.5,441.5),(-481,480)],xo,xw),
-       exY([(509.9,pb+1),(516,pb+1),(516,pb-7),(509.9,pb-1)],-466,-448),
+       exY([(509.9,pb+1),(516,pb+1),(516,pb-11),(509.9,pb-1)],ya+2,yb),box(515,ya+2,pb,519.6,-477,pf),
        box(xi-11,-444.85,zb,xi,yb,pb+1),box(xi-11,ya,zb,xi,-468,pb+1)]
-    c=nemaholes(x,y,pb,PLATE_T)+m3acc(x,y,pb)+[box(xo-1,-520,420,xo+RELP,-499.95,Zp),cy(24.2,20,V(x23,Y_T23,zu-9.5))]
+    c=nemaholes(x,y,pb,PLATE_T)+m3acc(x,y,pb)+[box(470,y-PILOT_D/2,pb-1,x,y+PILOT_D/2,pf+1),box(xo-1,-520,420,xo+RELP,-499.95,Zp),cy(24.2,20,V(x23,Y_T23,zu-9.5))]
     for yy,z,al in((-472,Zp-10,Z),(-440,Zp-10,Z),(-509.6,437,Y)): c.append(sl(D5,V(xo-1,yy,z),X,12,al)); lep(n,V(xw,yy,z),X,al)
     for yy in(-438,-474): c.append(sl(D5,V(xi-12,yy,Zp-10),X,14,Z)); lep(n,V(xi-11,yy,Zp-10),X*-1,Z)
-    PARTS[n]=cut(fuse(b),c); ORI[n]=(X,180); SCREW[n]='4x M3x12 + podkladka (silnik), 3x M5x12 (profil Y, slupek), 2x M5x16 (profil Y od srodka) + podkladki i nakretki T'
+    PARTS[n]=cut(fuse(b),c); ORI[n]=(X,180); SCREW[n]='4x M3x12 + podkladka (silnik), 3x M5x14 + 2 podkladki (profil Y, slupek), 2x M5x18 + 2 podkladki (profil Y od srodka) + nakretki T'
 fr()
 def t22():
     x,y=xT22,Y_FR; g=ROLL_GAP/2; a,b_=zl-g,zl+g; n='t022_blok'; L=-16.15
-    b=[box(-10,-499.6,Zp+.05,10,-488,Zp+43),box(-10,-490,Zp+.05,10,-443.5,a),box(L,-467,Zp+.05,-9,-433,a),box(-10,-444.5,493,10,-433,a),
-       box(L,-467,Zp-18.5,-10-FIT,-444,Zp+1),box(-10.6,-443.9,a-1,-2.6,-433,b_+1),box(L,-465,b_,-2.6,-433,b_+7)]
-    c=[cy(D5,70,V(x,y,a-20)),box(L-1,y-NUT_AF/2,a-10,x+NUT_AF/math.sqrt(3),y+NUT_AF/2,a-10+NUT_H),sl(D5,V(0,-501,Zp+35),Y,14,X),
-       sl(D5,V(L-1,-455.5,Zp-10),X,9,Z),box(-7.6,-444.5,Zp,7.6,-432,493)]
-    lep(n,V(x,y,b_+7),Z); lep(n,V(0,-488,Zp+35),Y,X); lep(n,V(L,-455.5,Zp-10),X*-1,Z)
+    b=[box(-10,-499.6,Zp+.05,10,-488,Zp+43),box(-10,-490,Zp+.05,10,-443.5,a),box(L,-467,Zp+.05,-9,-444.5,a),box(L,-467,493,-9,-433,a),box(-10,-444.5,493,10,-433,a),
+       box(-10.6,-443.9,a-1,-2.6,-433,b_+1),box(-10,-443.9,a-1,10,-433,526.4),box(L,-465,b_,-2.6,-433,b_+7)]
+    c=[cy(D5,70,V(x,y,a-20)),box(L-1,y-NUT_AF/2,a-10,x+NUT_AF/math.sqrt(3),y+NUT_AF/2,a-10+NUT_H),sl(D5,V(0,-501,Zp+35),Y,14,X),sl(10.8,V(0,-489.7,Zp+35),Y,3,X),
+       box(-7.6,-444.5,Zp,7.6,-432,493)]
+    lep(n,V(x,y,b_+7),Z); lep(n,V(0,-488,Zp+35),Y,X)
     for yy in(-484.2,-471.5): c+=[sl(D5,V(0,yy,Zp-1),Z,12,X),sl(10.8,V(0,yy,Zp+8),Z,40,X)]; lep(n,V(0,yy,Zp+8),Z,X)
-    PARTS[n]=cut(fuse(b),c); ORI[n]=(Y,-90); SCREW[n]='1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 4x M5x12 + podkladka + nakretka T'
+    PARTS[n]=cut(fuse(b),c); ORI[n]=(Y,-90); SCREW[n]='1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 2x M5x14 (z gory), 1x M5x16 z lbem kulistym ISO 7380 (slupek) + podkladka + nakretka T'
 t22()
 def t23():
     x,y=x23,Y_T23; g=ROLL_GAP/2; a,b_=zu-g,zu+g; x0=490.3; ya,yb=-499.6,-482.0; xk=527.9; n='t023_blok'
@@ -131,7 +130,7 @@ def t23():
        sl(D5,V(510.1,-501,b_+18),Y,30,X),sl(D5,V(510.1,-501,Zp+16),Y,30,X),sl(10.8,V(510.1,ya+6,Zp+16),Y,30,X),
        sl(D5,V(x0-1,-491,Zp-10),X,14,Z),sl(10.8,V(x0-1,-491,Zp-10),X,3.6,Z)]
     lep(n,V(x,y,b_+7.5),Z,X); lep(n,V(510.1,ya+5.3,b_+18),Y,X); lep(n,V(510.1,ya+6,Zp+16),Y,X)
-    PARTS[n]=cut(fuse(b),c); ORI[n]=(Y,-90); SCREW[n]='1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 3x M5x12 + podkladka + nakretka T'
+    PARTS[n]=cut(fuse(b),c); ORI[n]=(Y,-90); SCREW[n]='1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 2x M5x12 (slupek), 1x M5x14 + 2 podkladki (profil Y), nakretki T'
 t23()
 # ---------- UCHWYTY GANTRY: osie rolek i gniazdo belki bez zmian ----------
 # >>> PO POMIARZE BELKI ZMIEN TYLKO TE LICZBY (srodki otworow od konca belki, mm) <<<
@@ -176,7 +175,7 @@ for a,t in((-12.5,11.2),(12.5,10.8)):
         c+=[sl(D3,V(a,b,hz-1),Z,t+2,X,1.5),sl(6.8,V(a,b,hz+t),Z,6.0,X,1.5)]
         if a>0: c.append(sl(5.0,V(a,b,hz+t),Z,60,X,1.5))
 hn=handle('Body180',[BELKA_X[0]+v for v in OTW_L],exL,c); hp=handle('Body181',[BELKA_X[1]-v for v in OTW_P],lambda s:stopP(s)+[box(474.6,-231,hz,477.5,-216.5,hz+10.8)],[box(503.2,-239.5,534.85,508.8,-200,547.85),box(515.3,-270,534.85,520,-200,547.85)])   # wybrania: pasek 2 mm z kazdej strony
-for k,n,h_,t in(('L','uchwyt_gantry_lewy_v2',hn,'4x M3x16 + podkladka (wozek MGN15H), pozostale sruby jak dotad'),('P','uchwyt_gantry_prawy_v2',hp,'sruby jak dotad')):
+for k,n,h_,t in(('L','uchwyt_gantry_lewy_v2',hn,'4x M3x16 + 2-3 podkladki, najwyzej 4 mm gwintu w wozku MGN15H, pozostale sruby jak dotad'),('P','uchwyt_gantry_prawy_v2',hp,'sruby jak dotad')):
     h_.translate(V(0,0,dz)); PARTS[n]=h_; ORI[n]=(X,0); SCREW[n]=t; GH['uchwyt '+k]=h_
 for nm,h_,xa in(('Body180',hn,-25),('Body181',hp,470)):
     _z=Part.makeBox(70,70,30,V(xa,-270,hz+17.2+dz)); _o=sh(nm).copy(); _o.translate(V(0,0,dz))

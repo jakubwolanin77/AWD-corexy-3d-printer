@@ -13,7 +13,11 @@ Po zbazowaniu podjedz dysza nad ten rog i odczytaj wspolrzedne (x0, y0). Dodaj x
 
 [stepper_z]
   Dotad: position_max 270. Skok mechaniczny z modelu 287,5 mm.
-  Propozycja: position_max: 280, dopiero gdy sprawdzisz recznie, ze stol zjezdza tak nisko bez kolizji.
+  Sruby 350 mm: position_max: 280, najwyzej 286.
+  Sruby 400 mm (ramiona os_Z_400, szyny Z wyzej o 14 mm): skok 330,6 mm, position_max: 320, najwyzej 329.
+  Obie wartosci dopiero, gdy sprawdzisz recznie, ze stol zjezdza tak nisko bez kolizji.
+  max_z_velocity 15 i max_z_accel 300 zostaja przy obu dlugosciach.
+  Po M84 lub zaniku pradu stol z ciezkim wydrukiem moze opasc. Przed M84 zjedz stolem nisko.
 
 [bltouch]   zamiast [probe]; piny sa w Twoim pliku zakomentowane: sensor_pin ^PB15, control_pin PB14. Sprawdz z okablowaniem.
   x_offset: OX   # CZEKA NA POMIAR, ok. +20 (sonda po prawej stronie glowicy)
@@ -56,5 +60,22 @@ DO ZROBIENIA PRZED PIERWSZYM RUCHEM
 [printer]   start po przebudowie (obliczenia: raport/ETAP_4_osiagi.md)
   max_velocity: 300      po input shaperze 500
   max_accel: 3000        po input shaperze 5000-6000, zaleznie od zmierzonej osi Y
-  square_corner_velocity: 5   potem 8 jak dotad
+  square_corner_velocity: 5   (Klipper zaleca 5 razem z input shaperem)
   Dotychczasowe max_accel 15000 jest za duze: pomiar z pracy dawal dla Y 6700.
+
+
+[tmc5160 stepper_x / x1 / y / y1]
+  Prad roboczy 1.1 A (praca: 1.2 A), stealthchop_threshold: 0, interpolate: True, microsteps: 16.
+  Moduly EZ5160 przy 48 V sa na gornej granicy napiecia i wymagaja wentylatora.
+
+[input_shaper]   wpisz wlasny pomiar; zapisane 79.2 i 67.4 Hz sa sprzed przebudowy
+  Zalecany typ dla obu osi: mzv.
+
+[extruder]
+  pressure_advance: szukaj 0.02-0.08 (0.5 z wiezy w pracy jest za duze dla ekstrudera na glowicy)
+  pressure_advance_smooth_time: 0.040
+  Silnik ekstrudera pracuje teraz w stealthChop. Jesli gubi kroki przy duzym PA, ustaw stealthchop_threshold: 0.
+
+[skew_correction]   pusta sekcja, potrzebna do SET_SKEW
+
+Strojenie krok po kroku: raport/ETAP_6_double_check.md, rozdzial 7.

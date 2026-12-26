@@ -1,5 +1,7 @@
 # Etap 2: złożenie i symulacja ruchu
 
+> **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
+
 Plik: `zlozenie_v2.FCStd` (172 bryły). Skrypt: `symulacja.py`. Widoki: `raport/widoki`.
 
 ## Jak liczyłem

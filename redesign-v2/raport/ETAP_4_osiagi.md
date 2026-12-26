@@ -1,5 +1,7 @@
 # Etap 4: prędkości i osiągi
 
+> **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
+
 ![Osiągi](osiagi.png)
 
 ## Wynik

@@ -5,7 +5,7 @@ from common_out import *
 sys.stdout.reconfigure(encoding='utf-8')
 # ---------- PARAMETRY ----------
 PROFILE_DROP=18.50; NOZZLE=491.70; BED_SHIFT=13.9
-ZMOT=40.0; SHAFT_Z=24.0; COUP_L,COUP_D=25.0,23.2; SCREW_L=350.0
+ZMOT=40.0; SHAFT_Z=24.0; COUP_L,COUP_D=25.0,23.2; SCREW_L=float(os.environ.get('SRUBA','350')); DL=SCREW_L>360; RAIL_UP=14.0 if DL else 0.0
 NUT=(34.0,12.0,33.0); NUT_BZ=10.0        # klocek nakretki szer/grub/wys, wys. srub M5 (rozstaw 20)
 CAR_L=58.8                               # wozki Z: otwory 25x25 = MGN15H
 D3,D4,D5=3.4,4.5,5.4; HEAD5=10.0
@@ -27,14 +27,14 @@ def mir(s): return s.mirror(V(MX,0,0),X)
 # ---------- WYSOKOSCI ----------
 scr0=ZMOT+SHAFT_Z; scr1=scr0+SCREW_L; cp0,cp1=scr0-COUP_L/2,scr0+COUP_L/2
 zbear=scr1-1-BEARING[2]; zh0=zbear-3.0                    # spod gniazda
-ntmax=zh0-3.0; ntmin=cp1+3.0+NUT[2]; STROKE=ntmax-ntmin
+ntmax=min(zh0-3.0,445.5+RAIL_UP-CAR_L/2+13.0) if DL else zh0-3.0; ntmin=cp1+3.0+NUT[2]; STROKE=ntmax-ntmin
 OFF=NOZZLE+1.5-ntmax                                      # gora stolu nad gora nakretki
 FB=OFF-36.3                                               # spod ramy stolu nad gora nakretki
 CT=FB-BALL-5.3-2.5+3.0                                    # gora kolumny
 rep.P('SRUBA Z %.1f..%.1f sprzeglo %.1f..%.1f gniazdo od %.1f'%(scr0,scr1,cp0,cp1,zh0))
 rep.P('SKOK Z %.1f mm; gora stolu %.1f..%.1f (dysza %.2f); gora stolu nad nakretka %.1f'%(STROKE,ntmin+OFF,ntmax+OFF,NOZZLE,OFF))
 # geometria w polozeniu odniesienia: gora nakretki z=0
-nb=-NUT[2]; cc=nb+NUT[2]/2+16.0
+nb=-NUT[2]; cc=-13.0 if DL else nb+NUT[2]/2+16.0
 P1=(114.2,-426.5); P2=(510.1-114.2,-426.5); P3=(254.15,-146.5+0.0)
 CEN=((P1[0]+P2[0]+P3[0])/3,(P1[1]+P2[1]+P3[1])/3)
 def seat(p):   # rowek V z dwoch kolkow skierowany do srodka
@@ -49,7 +49,7 @@ def seat(p):   # rowek V z dwoch kolkow skierowany do srodka
 def arm_front():
     sx,sy=S1; w0,w1=sy-NUT[1]/2-10,sy-NUT[1]/2
     b=[pz([(26.2,-529),(34.2,-529),(60,w0),(124,w0),(124,w1),(26.2,w1)],nb,nb+8),
-       box(26.2,-529,nb,34.2,-493.5,cc+20), box(26.2,-494,nb,34.2,w1,-.5), box(26.2,w0,nb,124,w1,-.5),
+       box(26.2,-529,nb,34.2,-493.5,max(cc+20,-.5)), box(26.2,-494,nb,34.2,w1,-.5), box(26.2,w0,nb,124,w1,-.5),
        box(96,w0,nb,124,-412,CT)]
     s=fuse(b); L,pins=seat(P1); c=L
     for y in(-523.0,-498.05):
@@ -59,15 +59,15 @@ def arm_front():
     return cut(s,c),pins
 def arm_rear():
     sx,sy=S3; y0=-160.5; yc=-131.0; xa,xb=sx-NUT[0]/2-.5,sx+NUT[0]/2+.5; w0,w1=sy+NUT[1]/2,sy+NUT[1]/2+10
-    b=[box(xa-7,yc-1,nb,xa,-46.2,-.5),box(xb,yc-1,nb,xb+7,-46.2,-.5),box(xa-7,w0,nb,xb+7,w1,-.5),
-       box(206.5,-54.2,nb,xb+7,-46.2,-.5),box(206.5,-54.2,nb,242.0,-46.2,cc+20),
+    b=[box(xa-12.5,yc-1,nb,xa,-46.2,-.5),box(xb,yc-1,nb,xb+7,-46.2,-.5),box(xa-7,w0,nb,xb+7,w1,-.5),
+       box(206.5,-54.2,nb,xb+7,-46.2,-.5),box(206.5,-54.2,nb,242.0,-46.2,max(cc+20,-.5)),
        box(xa-7,w0,nb,xb+7,-46.2,nb+8),pz([(206.5,-54.2),(xa-6,-90),(xa-6,-54.2)],nb,nb+8),
        pz([(xa-7,yc-1),(240.0,y0),(268.3,y0),(xb+7,yc-1),(xb+7,yc+5),(xa-7,yc+5)],nb,-.5),box(240,y0,nb,268.3,yc,CT)]
     s=fuse(b); L,pins=seat(P3); c=L
     for x in(212.75,237.7):
-        for z in(cc-12.5,cc+12.5): c.append(cy(D3,20,V(x,-60,z),Y)); c.append(cy(6.5,40,V(x,-91.2,z),Y))
+        for z in(cc-12.5,cc+12.5): c.append(cy(D3,20,V(x,-60,z),Y)); c.append(cy(6.5,120,V(x,-171.2,z),Y))
     for x in(sx-10,sx+10): c.append(sl(D5,V(x,w0-2,nb+NUT_BZ),Y,14,X,1.0))
-    c+=[box(xa+.2,yc+5.5,nb-1,xb-.2,w0+.01,5),cy(14.2,60,V(sx,sy,nb-1))]
+    c+=[cy(10.6,42.8,V(x_,w1,nb+NUT_BZ),Y) for x_ in(sx-10,sx+10)]; c+=[box(xa+.2,yc+5.5,nb-1,xb-.2,w0+.01,5),cy(14.2,60,V(sx,sy,nb-1))]
     return cut(s,c),pins
 def motor_front():
     sx,sy=S1; h=21.4; t=6.0; z0,z1=ZMOT,ZMOT+t
@@ -91,19 +91,20 @@ def motor_rear():
     for x in(246,276): c+=[sl(D5,V(x,-.2,15),Z,40,Y),sl(10.8,V(x,-.2,27.5),Z,40,Y),sl(D5,V(x,-20,10),Y,12,Z)]
     return cut(s,c)
 Zp=500-PROFILE_DROP
-def top_front():
-    sx,sy=S1; H=zbear+BEARING[2]+.3; r=SEAT/2+4
-    b=[cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(10.15,-447),(sx,sy-r+.02),(sx,sy+r-.02),(10.15,-396)],zh0,zh0+7),
-       box(10.15,-427.5,zh0,18.15,-396,Zp-.5),pxz([(17,zh0+1),(58,zh0+1),(58,zh0+8),(17,zh0+52)],-427.5,-419.5)]
-    s=fuse(b); c=[cy(SEAT,20,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
-    for y in(-420.5,-403): c.append(sl(D5,V(9,y,Zp-10),X,12,Z))
+TB=(45.0,22.0)      # sruby gornego lozyska: odleglosc w dol od spodu plyty zh0
+def top_front():   # na tylnej scianie przedniego slupka; wysokosc ustawia sie przesuwajac w rowku slupka
+    sx,sy=S1; H=zbear+BEARING[2]+.3; r=SEAT/2+4; zl_,zm=zh0-55,zh0-13
+    b=[pz([(10.5,-492.4),(24,-492.4),(24,-463),(10.5,-463)],zh0,zh0+8),cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(23,-490),(29,-491),(sx+r*.7,sy-r*.7),(sx-r*.7,sy+r*.7),(23,-463)],zh0,H),
+       box(-9.8,-500,zl_,13.8,-492,zm),box(6.2,-500,zl_,13.8,-463,zm),box(6.2,-492.4,zl_,23.8,-463,zm),box(10.5,-492.4,zl_,23.8,-463,zh0+8)]
+    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
+    for z in TB: c.append(sl(D5,V(0,-501,zh0-z),Y,12,X,1.0))
     return cut(s,c)
-def top_rear():
-    sx,sy=S3; H=zbear+BEARING[2]+.3; r=SEAT/2+4
-    b=[cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(246,-54),(sx-r+.02,sy),(sx+r-.02,sy),(262,-10.5),(246,-10.5)],zh0,zh0+8),
-       box(235.35,-29.8,zh0,246.0,-10.6,zh0+55),box(235.35,-29.8,zh0,262,-10.6,zh0+8),pyz([(-29,zh0+1),(-96,zh0+1),(-96,zh0+8),(-29,zh0+55),(-10.6,zh0+55),(-10.6,zh0+1)],245.2,253.2)]
-    s=fuse(b); c=[cy(SEAT,20,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
-    for z in(zh0+18,zh0+44): c+=[cy(D5,30,V(234,-20.1,z),X),cy(HEAD5,30,V(241.4,-20.1,z),X)]
+def top_rear():    # na prawej scianie tylnego slupka
+    sx,sy=S3; H=zbear+BEARING[2]+.3; r=SEAT/2+4; zl_=zh0-55
+    b=[cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(243,-41),(247,-44.5),(sx-r+.02,sy),(sx+r-.02,sy),(264,-10.6),(243,-10.6)],zh0,H),
+       box(235.35,-29.8,zl_,242,-10.6,H),box(235.35,-33,zl_,243.5,-27.3,H),box(243,-44,zl_,253.2,-27.3,H)]
+    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
+    for z in TB: c+=[sl(D5,V(234,-19.6,zh0-z),X,12,Y,.6)]
     return cut(s,c)
 def ballblk_front():
     x,y=P1; f=FB
@@ -118,15 +119,15 @@ def corner():     # wewnetrzny naroznik ramy stolu, naroznik profili w (0,0)
 try:
     AF,pf=arm_front(); AR,pr=arm_rear(); AFm=mir(AF)
     MF,MR=motor_front(),motor_rear(); MFm=mir(MF); TF,TR=top_front(),top_rear(); TFm=mir(TF); BF,BR=ballblk_front(),ballblk_rear(); BFm=mir(BF); CO=corner()
-    PARTS={'Z_ramie_lewe':(AF,Z,0,1,'4x M3x10, 2x M5x25+nakretka'),'Z_ramie_prawe':(AFm,Z,0,1,'jw.'),'Z_ramie_tyl':(AR,Z,0,1,'4x M3x10, 2x M5x25+nakretka'),
-     'Z_silnik_lewy':(MF,X,180,1,'4x M3x10, 6x M5x12+nakretka T'),'Z_silnik_prawy':(MFm,X,180,1,'jw.'),'Z_silnik_tyl':(MR,X,180,1,'4x M3x10, 4x M5x12+nakretka T'),
-     'Z_lozysko_lewe':(TF,Z,0,1,'2x M5x12+nakretka T, 608'),'Z_lozysko_prawe':(TFm,Z,0,1,'jw.'),'Z_lozysko_tyl':(TR,Z,0,1,'2x M5x12+nakretka T, 608'),
+    PARTS={'Z_ramie_lewe':(AF,Z,0,1,'4x M3x10 + 2 podkladki, 2x M5x30 + nakretka'),'Z_ramie_prawe':(AFm,Z,0,1,'jw.'),'Z_ramie_tyl':(AR,Z,0,1,'4x M3x10 + 2 podkladki, 2x M5x30 + nakretka'),
+     'Z_silnik_lewy':(MF,X,180,1,'4x M3x10, 6x M5x14 + 2 podkladki + nakretka T'),'Z_silnik_prawy':(MFm,X,180,1,'jw.'),'Z_silnik_tyl':(MR,X,180,1,'4x M3x10, 4x M5x14 + 2 podkladki + nakretka T'),
+     'Z_lozysko_lewe':(TF,X,180,1,'2x M5x14 + 2 podkladki + nakretka T, 608'),'Z_lozysko_prawe':(TFm,X,180,1,'jw.'),'Z_lozysko_tyl':(TR,X,180,1,'2x M5x14 + 2 podkladki + nakretka T, 608'),
      'Z_kula_lewa':(BF,Z,0,1,'2x M5x12+nakretka T, kula 10'),'Z_kula_prawa':(BFm,Z,0,1,'jw.'),'Z_kula_tyl':(BR,Z,0,1,'jw.'),'Z_naroznik_stolu':(CO,X,180,4,'2x M5x12+nakretka T, M3 + sprezyna')}
     # ---------- srodowisko stale ----------
     st={k:v.copy() for k,v in FRAME.items()}
     for k in st:
         if k.split()[-1] in('Body009','Body012'): st[k].translate(V(0,0,-PROFILE_DROP))
-    st.update({'szyna Z L':box(10.1,-517.9,45.5,20,-502.9,445.5),'szyna Z P':box(490.1,-517.9,45.5,500,-502.9,445.5),'szyna Z T':box(217.7,-40,49,232.7,-30.1,449)})
+    st.update({'szyna Z L':box(10.1,-517.9,45.5+RAIL_UP,20,-502.9,445.5+RAIL_UP),'szyna Z P':box(490.1,-517.9,45.5+RAIL_UP,500,-502.9,445.5+RAIL_UP),'szyna Z T':box(217.7,-40,49+RAIL_UP,232.7,-30.1,449+RAIL_UP)})
     for n,s_ in(('L',S1),('P',S2),('T',S3)):
         st['silnik Z '+n]=box(s_[0]-21.15,s_[1]-21.15,0,s_[0]+21.15,s_[1]+21.15,ZMOT); st['sprzeglo '+n]=cy(COUP_D,COUP_L,V(*s_,cp0)); st['sruba Tr8 '+n]=cy(8,SCREW_L,V(*s_,scr0)); st['lozysko '+n]=cy(22,7,V(*s_,zbear))
     st.update({'NEW '+k:v for k,v in(('Z_silnik_lewy',MF),('Z_silnik_prawy',MFm),('Z_silnik_tyl',MR),('Z_lozysko_lewe',TF),('Z_lozysko_prawe',TFm),('Z_lozysko_tyl',TR))})
@@ -180,7 +181,7 @@ try:
     for k_,v_ in sorted(LU.items(),key=lambda e:e[1]): rep.P('  LUZ %.2f: %s - %s'%(v_,*k_))
     rep.P('najmniejszy luz przy stole u gory/dole %.2f mm: %s'%(mind,mw))
     # wozki na szynach
-    rep.ck(ntmin+cc-CAR_L/2>=49 and ntmax+cc+CAR_L/2<=445.5,'wozki Z na szynach, %.1f..%.1f'%(ntmin+cc-CAR_L/2,ntmax+cc+CAR_L/2))
+    rep.ck(ntmin+cc-CAR_L/2>=49+RAIL_UP and ntmax+cc+CAR_L/2<=445.51+RAIL_UP,'wozki Z na szynach, %.1f..%.1f'%(ntmin+cc-CAR_L/2,ntmax+cc+CAR_L/2))
     # ugiecia
     E,I=70000.0,6800.0; I_b=20*5**3/12
     rep.P('UGIECIE stary plaskownik 20x5, rozpietosc 240, sila srodkowa 1 N: stal %.4f mm, alu %.4f mm'%(240**3/48/200000/I_b,240**3/48/70000/I_b))
@@ -189,12 +190,14 @@ try:
     bx,by=99.9,-455.4+dy
     rep.P('ORIGIN lewy przedni rog stolu = X0 Y0; kule (z_positions): '+'; '.join('%s %.1f, %.1f'%(n,p[0]-bx,p[1]-by) for n,p in(('lewy przod',P1),('tyl',P3),('prawy przod',P2))))
     rep.P('stol',[round(v,1) for v in N['Body104']['bbox']]); rep.P('zasieg dyszy Y %.1f..%.1f'%(-274.4-158.4-by,-274.4+137.3-by))
-    M=export(rep,os.path.join(W,'os_Z'),PARTS,'Z')
+    for k_ in('Z_lozysko_lewe','Z_lozysko_tyl'): rep.P('lozysko wspolne',k_,'objetosc %.1f mm3, spod plyty %.1f, sruby na slupku z %s'%(PARTS[k_][0].Volume,zh0,[round(zh0-q,1) for q in TB]))
+    if DL: PARTS={k_+'_400':v_ for k_,v_ in PARTS.items() if 'ramie' in k_}
+    M=export(rep,os.path.join(W,'os_Z_400' if DL else 'os_Z'),PARTS,'Z')
     d=App.newDocument('zaxis')
     for g,dct,dz_ in(('Stale',st,0),('Ruchome',mv_,(ntmin+ntmax)/2)):
         G=d.addObject('App::DocumentObjectGroup',g)
         for l,s in dct.items():
             s=s.copy(); s.translate(V(0,0,dz_)); o=d.addObject('Part::Feature','S'); o.Label=l; o.Shape=s; G.addObject(o); v,f=s.tessellate(.5); M['ASM|'+l]=([[round(w,2) for w in p] for p in v],f)
-    d.recompute(); d.saveAs(os.path.join(W,'layout_Z_v2.FCStd')); json.dump(M,open(os.path.join(W,'cache','z_mesh.json'),'w'))
+    d.recompute(); d.saveAs(os.path.join(W,('layout_Z_400.FCStd' if DL else 'layout_Z_v2.FCStd'))); json.dump(M,open(os.path.join(W,'cache',('z_mesh_400.json' if DL else 'z_mesh.json')),'w'))
 except Exception: traceback.print_exc()
 sys.stdout.flush(); os._exit(0)

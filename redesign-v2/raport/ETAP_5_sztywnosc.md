@@ -1,5 +1,7 @@
 # Etap 5: sztywność ramy i mocowań
 
+> **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
+
 ## Wynik
 - **Rama buja się w bok z częstotliwością ok. 16–24 Hz.** Obniżenie profili Y niczego nie pogarsza (+0,1 do +0,7 Hz).
 - **Najskuteczniejsze usztywnienie:** skośne płaskowniki na lewym i prawym boku. Y rośnie z ok. 20 do 50 Hz.

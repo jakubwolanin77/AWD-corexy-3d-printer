@@ -1,0 +1,30 @@
+SRUBA Z 64.0..464.0 sprzeglo 51.5..76.5 gniazdo od 453.0
+SKOK Z 330.6 mm; gora stolu 162.6..493.2 (dysza 491.70); gora stolu nad nakretka 50.1
+OK   otwor stolu 0 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 1 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 2 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 3 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+  LUZ 2.20: NEW Z_ramie_tyl - NEW Z_lozysko_tyl
+  LUZ 2.40: NEW Z_ramie_prawe - NEW Z_lozysko_prawe
+  LUZ 2.40: NEW Z_ramie_lewe - NEW Z_lozysko_lewe
+  LUZ 3.00: NEW Z_ramie_tyl - sprzeglo T
+najmniejszy luz przy stole u gory/dole 2.20 mm: NEW Z_ramie_tyl - NEW Z_lozysko_tyl
+OK   wozki Z na szynach, 70.1..459.5
+UGIECIE stary plaskownik 20x5, rozpietosc 240, sila srodkowa 1 N: stal 0.0069 mm, alu 0.0197 mm
+UGIECIE nowa rama, wydruk 2 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0.0212 mm; tylne naroza (wspornik 130, F/4) 0.0170 mm
+UGIECIE nowa rama, wydruk 5 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0.0353 mm; tylne naroza (wspornik 130, F/4) 0.0283 mm
+ORIGIN lewy przedni rog stolu = X0 Y0; kule (z_positions): lewy przod 14.3, 15.0; tyl 154.2, 295.0; prawy przod 296.0, 15.0
+stol [99.9, -455.4, 334.4, 409.9, -145.4, 337.4]
+zasieg dyszy Y 8.7..304.4
+lozysko wspolne Z_lozysko_lewe objetosc 56184.5 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
+lozysko wspolne Z_lozysko_tyl objetosc 45573.3 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
+OK   bryla Z_ramie_lewe_400 1
+OK   STL Z_ramie_lewe_400
+CZESC Z_ramie_lewe_400 | 1 szt. | druk 100.6 x 117.0 x 40.0 | 93 g/szt. | nawisy 40 mm2 | 4x M3x10 + 2 podkladki, 2x M5x30 + nakretka
+OK   bryla Z_ramie_prawe_400 1
+OK   STL Z_ramie_prawe_400
+CZESC Z_ramie_prawe_400 | 1 szt. | druk 100.6 x 117.0 x 40.0 | 93 g/szt. | nawisy 40 mm2 | jw.
+OK   bryla Z_ramie_tyl_400 1
+OK   STL Z_ramie_tyl_400
+CZESC Z_ramie_tyl_400 | 1 szt. | druk 78.2 x 114.3 x 40.0 | 140 g/szt. | nawisy 40 mm2 | 4x M3x10 + 2 podkladki, 2x M5x30 + nakretka
+MASA 326 g | BLEDOW 0

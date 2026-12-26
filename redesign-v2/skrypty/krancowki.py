@@ -37,7 +37,7 @@ def holder():
     return cut(fuse(b),c)
 try:
     KR=holder()
-    PARTS={'uchwyt_krancowek_XY':(KR,Y,-90,1,'2x M5x12 + podkladka + nakretka T, 4x M2,5x16 + nakretka')}
+    PARTS={'uchwyt_krancowek_XY':(KR,Y,-90,1,'2x M5x14 + 2 podkladki + nakretka T, 4x M2,5x16 + nakretka')}
     swx=box(xh-SW_DOL,ysx-SW_L/2,zx,xh+SW_H-SW_DOL,ysx+SW_L/2,zx+SW_T); swy=box(xsy-SW_L/2,yh-SW_H+SW_DOL,zy,xsy+SW_L/2,yh+SW_DOL,zy+SW_T)
     new={'KRANCOWKI':KR,'przelacznik X':swx,'przelacznik Y':swy}
     for i,(q,p) in enumerate((((17.15,-133.5),X),((17.15,-72.5),X))): new['leb %d'%i]=sl(10,V(q[0],q[1],Zp-10),X,6,Z,REG)

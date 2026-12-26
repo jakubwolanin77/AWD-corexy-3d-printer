@@ -1,10 +1,11 @@
-# Przeprojektowanie drukarki, wersja 2.1
+# Przeprojektowanie drukarki, wersja 2.2
 
 **Zacznij od `CZYTAJ_NAJPIERW.md`.**
 
 - `LISTA_CZESCI.md`: co dokupić, poszukać, wykorzystać ponownie
-- `parts_v2`, `os_Z`, `pasek_X`, `krancowki`, `dodatki`: części do druku (STEP, STL, 3MF)
+- `parts_v2`, `os_Z`, `os_Z_400`, `pasek_X`, `krancowki`, `dodatki`: części do druku (STEP, STL, 3MF)
 - `przyrzady`: przyrządy do ustawienia ramy i kolejność montażu
+- `raport/ETAP_6_double_check.md`: kontrola obliczeń, tabela śrub, strojenie
 - `raport`: raporty etapów i widoki całej drukarki
 - `skrypty`: skrypty FreeCAD i Python, z których powstały części; ścieżki i dane wejściowe są lokalne
 

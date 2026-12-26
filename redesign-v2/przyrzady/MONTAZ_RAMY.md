@@ -26,9 +26,18 @@ Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku al
 1. **Koła na silnikach.** Koło nakładaj **piastą do silnika**. Środek paska ma być 16,0 mm od czoła silnika, czyli dalsza krawędź koła 22,5 mm od czoła. Dokręć wkręty przed włożeniem silnika, bo piasta chowa się w otworze płyty.
 2. **Lewy uchwyt gantry v2.** Przykręć go lekko do wózka czterema M3x16 (fasolki ±1,5 mm w X). Prawy uchwyt v2 przykręć do wózka na sztywno. Przełóż rolki, wsuń belkę i ustaw ją równo między ściankami gniazd. Przesuń gantry kilka razy na całej długości i dopiero wtedy dokręć lewy uchwyt.
 3. **Rolki t022 i t023.** Widełki mają 17,3 mm: rolka 12, dwie podkładki 1 mm i ok. 3 mm podkładek regulacyjnych. Przekładaj podkładki z góry na dół, aż pasek będzie na wysokości kół (±0,3 mm). t023 ma też regulację ±2 mm w X.
-4. **FL i FR.** Pod stopkę FL daj 1 mm podkładek. Fasolki pozwalają na ±2 mm.
+4. **Przód, w tej kolejności:**
+   1. FL z silnikiem i kołem: przyłóż z lewej, 33 mm za miejscem docelowym, przesuń do przodu. Pod stopkę daj 1 mm podkładek.
+   2. t022 z rolką i osią: wsuń od środka.
+   3. FR bez silnika: wsuń z prawej 30 mm wyżej i opuść.
+   4. t023 z rolką i osią: wsuń od środka. Szparę przy słupku koniecznie wypełnij podkładkami.
+   5. Silnik FR z kołem: wsuń od środka, M3 dokręć od dołu.
+
+   Fasolki pozwalają na ±2 mm.
 5. **Tył z saniami.** Silniki mają ±2 mm w X. Ustaw je tak, żeby odcinki paska między kołem a gantry były równoległe do szyny: odległość paska od szyny z przodu i z tyłu ma się różnić najwyżej o 0,3 mm.
 6. Przed włączeniem przesuń gantry ręką do obu końców i sprawdź, czy pasek nigdzie nie ociera.
 
+Długości śrub i liczba podkładek: `raport/ETAP_6_double_check.md`, rozdział 5.
+
 ## Napinanie paska
-Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż **przedni odcinek poprzeczny** (507 i 512 mm) osiągnie 45 Hz, czyli ok. 32 N, a obie pętle będą takie same. Praca podaje 45–55 Hz, ale dla odcinka 460 mm. Szczegóły: `raport/ETAP_3_instrukcje.md`. Zablokuj 4 śruby M5.
+Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż **przedni odcinek poprzeczny** (507 i 512 mm) osiągnie 45 Hz, czyli 21–32 N (zależnie od masy paska), a obie pętle będą takie same. Praca podaje 45–55 Hz, ale dla odcinka 460 mm. Szczegóły: `raport/ETAP_3_instrukcje.md`. Zablokuj 4 śruby M5. Nie przekraczaj 50 Hz, bo wały silników są już obciążone ponad kartę. Po dobie i po pierwszym nagrzaniu komory dociągnij śruby.

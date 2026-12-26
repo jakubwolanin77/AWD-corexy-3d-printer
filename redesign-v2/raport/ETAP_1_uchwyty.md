@@ -1,5 +1,7 @@
 # Etap 1: uchwyty
 
+> **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
+
 | Część | Regulacja | Uwagi |
 |---|---|---|
 | `uchwyt_krancowek_XY` | ±3 mm w X, Y i Z | jeden uchwyt przy lewym profilu Y, z tyłu; X naciska płyta głowicy, Y naciska lewy uchwyt gantry |

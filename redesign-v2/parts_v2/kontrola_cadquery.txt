@@ -1,12 +1,12 @@
-OK   FL_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 76968/77013/77013, nawis >45st 452 mm2, podstawa 2905 mm2, grubosc min 1.75, udzial scian <1.6 mm 0.0%
-OK   FR_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 60824/60840/60840, nawis >45st 264 mm2, podstawa 1477 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.3%
+OK   FL_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 68031/68075/68075, nawis >45st 412 mm2, podstawa 2905 mm2, grubosc min 1.75, udzial scian <1.6 mm 0.0%
+OK   FR_mocowanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 59222/59235/59235, nawis >45st 271 mm2, podstawa 1194 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.1%
 OK   RL_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 34853/34868/34868, nawis >45st 177 mm2, podstawa 2709 mm2, grubosc min 3.31, udzial scian <1.6 mm 0.0%
 OK   RL_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40319/40324/40324, nawis >45st 339 mm2, podstawa 3583 mm2, grubosc min 2.47, udzial scian <1.6 mm 0.0%
 OK   RL_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 68153/68164/68164, nawis >45st 871 mm2, podstawa 3856 mm2, grubosc min 1.40, udzial scian <1.6 mm 0.4%
 OK   RR_sanie: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 34853/34868/34868, nawis >45st 177 mm2, podstawa 2709 mm2, grubosc min 3.31, udzial scian <1.6 mm 0.0%
 OK   RR_wspornik_wewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 51697/51703/51703, nawis >45st 334 mm2, podstawa 4752 mm2, grubosc min 2.49, udzial scian <1.6 mm 0.0%
 OK   RR_wspornik_zewn: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 64558/64565/64565, nawis >45st 873 mm2, podstawa 5023 mm2, grubosc min 1.40, udzial scian <1.6 mm 0.2%
-OK   t022_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40834/40850/40850, nawis >45st 1751 mm2, podstawa 1443 mm2, grubosc min 1.90, udzial scian <1.6 mm 0.0%
+OK   t022_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 40173/40187/40187, nawis >45st 1772 mm2, podstawa 929 mm2, grubosc min 1.90, udzial scian <1.6 mm 0.0%
 OK   t023_blok: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 37291/37299/37299, nawis >45st 330 mm2, podstawa 1338 mm2, grubosc min 1.67, udzial scian <1.6 mm 0.0%
 OK   uchwyt_gantry_lewy_v2: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 58667/58682/58682, nawis >45st 1736 mm2, podstawa 2405 mm2, grubosc min 1.65, udzial scian <1.6 mm 0.0%
 OK   uchwyt_gantry_prawy_v2: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 58459/58471/58471, nawis >45st 1837 mm2, podstawa 2311 mm2, grubosc min 1.57, udzial scian <1.6 mm 0.1%

@@ -1,13 +1,13 @@
 OK   Z_kula_lewa: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 9577/9584/9584, nawis >45st 157 mm2, podstawa 844 mm2, grubosc min 4.00, udzial scian <1.6 mm 0.0%
 OK   Z_kula_prawa: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 9577/9584/9584, nawis >45st 157 mm2, podstawa 844 mm2, grubosc min 4.01, udzial scian <1.6 mm 0.0%
 OK   Z_kula_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 9577/9584/9584, nawis >45st 157 mm2, podstawa 844 mm2, grubosc min 4.00, udzial scian <1.6 mm 0.0%
-OK   Z_lozysko_lewe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 44272/44274/44274, nawis >45st 62 mm2, podstawa 2834 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
-OK   Z_lozysko_prawe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 44272/44274/44274, nawis >45st 62 mm2, podstawa 2834 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
-OK   Z_lozysko_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 48314/48324/48324, nawis >45st 262 mm2, podstawa 2781 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
+OK   Z_lozysko_lewe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 56184/56187/56187, nawis >45st 1025 mm2, podstawa 1787 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
+OK   Z_lozysko_prawe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 56184/56187/56187, nawis >45st 1025 mm2, podstawa 1787 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
+OK   Z_lozysko_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 45573/45576/45576, nawis >45st 316 mm2, podstawa 2655 mm2, grubosc min 3.00, udzial scian <1.6 mm 0.0%
 OK   Z_naroznik_stolu: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 13142/13145/13145, nawis >45st 51 mm2, podstawa 1144 mm2, grubosc min 5.11, udzial scian <1.6 mm 0.0%
 OK   Z_ramie_lewe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 139570/139579/139579, nawis >45st 230 mm2, podstawa 3428 mm2, grubosc min 1.31, udzial scian <1.6 mm 0.1%
 OK   Z_ramie_prawe: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 139570/139579/139579, nawis >45st 230 mm2, podstawa 3428 mm2, grubosc min 1.36, udzial scian <1.6 mm 0.1%
-OK   Z_ramie_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 163463/163474/163474, nawis >45st 404 mm2, podstawa 5374 mm2, grubosc min 1.76, udzial scian <1.6 mm 0.0%
+OK   Z_ramie_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 171941/171973/171973, nawis >45st 691 mm2, podstawa 5629 mm2, grubosc min 1.76, udzial scian <1.6 mm 0.0%
 OK   Z_silnik_lewy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 235047/235083/235083, nawis >45st 662 mm2, podstawa 11215 mm2, grubosc min 2.36, udzial scian <1.6 mm 0.0%
 OK   Z_silnik_prawy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 235047/235083/235083, nawis >45st 662 mm2, podstawa 11215 mm2, grubosc min 2.31, udzial scian <1.6 mm 0.0%
 OK   Z_silnik_tyl: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 165448/165471/165471, nawis >45st 251 mm2, podstawa 7656 mm2, grubosc min 2.61, udzial scian <1.6 mm 0.0%

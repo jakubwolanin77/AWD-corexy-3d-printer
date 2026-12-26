@@ -18,19 +18,20 @@ OK   bryla t022_blok waznosc True bryl 1 zamknieta True
 OK   bryla t023_blok waznosc True bryl 1 zamknieta True
 OK   bryla uchwyt_gantry_lewy_v2 waznosc True bryl 1 zamknieta True
 OK   bryla uchwyt_gantry_prawy_v2 waznosc True bryl 1 zamknieta True
+  luz 1.70 mm: t022_blok - pasek FL-gantry
   luz 2.65 mm: t022_blok - t022
   luz 2.65 mm: t023_blok - t023
   luz 3.03 mm: t023_blok - pasek gora przod
   luz 3.05 mm: FR_mocowanie - kolo FR
   luz 3.10 mm: FR_mocowanie - t023
   luz 3.11 mm: t022_blok - pasek dol lewy
-  luz 3.11 mm: FL_mocowanie - pasek dol przod
-  luz 3.36 mm: t022_blok - pasek FL-gantry
   luz 3.40 mm: t022_blok - kolo FL
-  luz 3.50 mm: FR_mocowanie - pasek dol przod
-  luz 3.50 mm: FR_mocowanie - pasek FR-gantry
   luz 3.50 mm: RL_wspornik_zewn - kolo RL
+  luz 3.50 mm: RL_sanie - kolo RL
+  luz 3.50 mm: RR_sanie - kolo RR
+  luz 3.50 mm: RR_wspornik_zewn - kolo RR
 luzy ponizej 3 mm (czesc nieruchoma do paska / kola / rolki; bez wlasnego kola i wlasnej rolki):
+  LUZ 1.70 mm: t022_blok - pasek FL-gantry
   silnik-pasek/rolka 3.49 mm: silnik FR - pasek gora prawy
   silnik-pasek/rolka 3.39 mm: silnik FR - t023
 t=0 kierunek Y-1: gantry 161.4 mm (rolka Body188 x FR_mocowanie); glowica 200.0 mm (koniec szyny / zakres)
@@ -49,26 +50,26 @@ OK   kolizje razem 0
 OK   STL RL_sanie
 CZESC RL_sanie | druk 80.3 x 42.3 x 21.0 mm | 37 g (pelna) | styk ze stolem 2707 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x nakretka M5 (blokada), 2x nakretka M5 (napinanie)
 OK   STL RL_wspornik_wewn
-CZESC RL_wspornik_wewn | druk 95.9 x 70.1 x 24.3 mm | 43 g (pelna) | styk ze stolem 3583 mm2, poziome nawisy 200 mm2 | 4x M5x12 + podkladka + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RL_wspornik_wewn | druk 95.9 x 70.1 x 24.3 mm | 43 g (pelna) | styk ze stolem 3583 mm2, poziome nawisy 200 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
 OK   STL RL_wspornik_zewn
-CZESC RL_wspornik_zewn | druk 95.9 x 70.1 x 35.7 mm | 73 g (pelna) | styk ze stolem 3856 mm2, poziome nawisy 733 mm2 | 4x M5x12 + podkladka + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RL_wspornik_zewn | druk 95.9 x 70.1 x 35.7 mm | 73 g (pelna) | styk ze stolem 3856 mm2, poziome nawisy 733 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
 OK   STL RR_sanie
 CZESC RR_sanie | druk 80.3 x 42.3 x 21.0 mm | 37 g (pelna) | styk ze stolem 2707 mm2, poziome nawisy 0 mm2 | 4x M3x12 + podkladka (silnik), 4x nakretka M5 (blokada), 2x nakretka M5 (napinanie)
 OK   STL RR_wspornik_wewn
-CZESC RR_wspornik_wewn | druk 112.6 x 70.1 x 28.1 mm | 55 g (pelna) | styk ze stolem 4752 mm2, poziome nawisy 196 mm2 | 4x M5x12 + podkladka + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RR_wspornik_wewn | druk 112.6 x 70.1 x 28.1 mm | 55 g (pelna) | styk ze stolem 4752 mm2, poziome nawisy 196 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
 OK   STL RR_wspornik_zewn
-CZESC RR_wspornik_zewn | druk 112.6 x 70.1 x 31.9 mm | 69 g (pelna) | styk ze stolem 5023 mm2, poziome nawisy 735 mm2 | 4x M5x12 + podkladka + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
+CZESC RR_wspornik_zewn | druk 112.6 x 70.1 x 31.9 mm | 69 g (pelna) | styk ze stolem 5023 mm2, poziome nawisy 735 mm2 | 4x M5x14 + 2 podkladki + nakretka T (2 profil Y, 2 slupek), 2x M5x25 + podkladka (blokada), 1x M5x45 (napinanie)
 OK   STL FL_mocowanie
-CZESC FL_mocowanie | druk 59.0 x 74.8 x 86.6 mm | 82 g (pelna) | styk ze stolem 2903 mm2, poziome nawisy 267 mm2 | 4x M3x12 + podkladka (silnik), 5x M5x14 (profil Y, slupek), 2x M5x12 (profil przedni) + podkladki i nakretki T; pod stopke 1 mm podkladek
+CZESC FL_mocowanie | druk 59.0 x 74.8 x 86.6 mm | 73 g (pelna) | styk ze stolem 2903 mm2, poziome nawisy 267 mm2 | 4x M3x12 + podkladka (silnik), 4x M5x16 + 2 podkladki (profil Y, slupek), 2x M5x14 + podkladka (profil przedni) + nakretki T; pod stopke 1 mm podkladek
 OK   STL FR_mocowanie
-CZESC FR_mocowanie | druk 51.8 x 88.5 x 106.9 mm | 65 g (pelna) | styk ze stolem 1475 mm2, poziome nawisy 78 mm2 | 4x M3x12 + podkladka (silnik), 3x M5x12 (profil Y, slupek), 2x M5x16 (profil Y od srodka) + podkladki i nakretki T
+CZESC FR_mocowanie | druk 51.8 x 88.5 x 106.9 mm | 63 g (pelna) | styk ze stolem 1193 mm2, poziome nawisy 85 mm2 | 4x M3x12 + podkladka (silnik), 3x M5x14 + 2 podkladki (profil Y, slupek), 2x M5x18 + 2 podkladki (profil Y od srodka) + nakretki T
 OK   STL t022_blok
-CZESC t022_blok | druk 68.6 x 66.6 x 26.2 mm | 44 g (pelna) | styk ze stolem 1443 mm2, poziome nawisy 1276 mm2 | 1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 4x M5x12 + podkladka + nakretka T
+CZESC t022_blok | druk 50.0 x 66.6 x 26.2 mm | 43 g (pelna) | styk ze stolem 929 mm2, poziome nawisy 1288 mm2 | 1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 2x M5x14 (z gory), 1x M5x16 z lbem kulistym ISO 7380 (slupek) + podkladka + nakretka T
 OK   STL t023_blok
-CZESC t023_blok | druk 105.3 x 17.6 x 37.6 mm | 40 g (pelna) | styk ze stolem 1338 mm2, poziome nawisy 90 mm2 | 1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 3x M5x12 + podkladka + nakretka T
+CZESC t023_blok | druk 105.3 x 17.6 x 37.6 mm | 40 g (pelna) | styk ze stolem 1338 mm2, poziome nawisy 90 mm2 | 1x M5x40 + nakretka (os rolki) + 2 podkladki 1 mm + ok. 3 mm podkladek regulacyjnych, 2x M5x12 (slupek), 1x M5x14 + 2 podkladki (profil Y), nakretki T
 OK   STL uchwyt_gantry_lewy_v2
-CZESC uchwyt_gantry_lewy_v2 | druk 62.2 x 64.7 x 52.7 mm | 63 g (pelna) | styk ze stolem 2404 mm2, poziome nawisy 1736 mm2 | 4x M3x16 + podkladka (wozek MGN15H), pozostale sruby jak dotad
+CZESC uchwyt_gantry_lewy_v2 | druk 62.2 x 64.7 x 52.7 mm | 63 g (pelna) | styk ze stolem 2404 mm2, poziome nawisy 1736 mm2 | 4x M3x16 + 2-3 podkladki, najwyzej 4 mm gwintu w wozku MGN15H, pozostale sruby jak dotad
 OK   STL uchwyt_gantry_prawy_v2
 CZESC uchwyt_gantry_prawy_v2 | druk 51.8 x 64.6 x 52.7 mm | 63 g (pelna) | styk ze stolem 2310 mm2, poziome nawisy 1837 mm2 | sruby jak dotad
-MASA razem 671 g
+MASA razem 659 g
 WYNIK: bledow 0

@@ -11,5 +11,5 @@ OK   krancowka X: karetka trafia w dzwignie przy X=0
 WYNIK bazowanie: X position_endstop 0; Y position_endstop 304.4; Y min 8.7; miejsce w X do prawego uchwytu: X max 334
 OK   bryla uchwyt_krancowek_XY 1
 OK   STL uchwyt_krancowek_XY
-CZESC uchwyt_krancowek_XY | 1 szt. | druk 39.0 x 82.0 x 60.3 | 45 g/szt. | nawisy 1086 mm2 | 2x M5x12 + podkladka + nakretka T, 4x M2,5x16 + nakretka
+CZESC uchwyt_krancowek_XY | 1 szt. | druk 39.0 x 82.0 x 60.3 | 45 g/szt. | nawisy 1086 mm2 | 2x M5x14 + 2 podkladki + nakretka T, 4x M2,5x16 + nakretka
 MASA 45 g | BLEDOW 0

@@ -1,5 +1,7 @@
 # Etap 3: składanie, poziomowanie, pierwsze uruchomienie
 
+> **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
+
 ## 1. Rama z przyrządami
 ![Skręcanie ramy](skrecanie_ramy.png)
 

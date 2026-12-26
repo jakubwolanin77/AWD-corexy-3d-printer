@@ -1,5 +1,7 @@
 # Etap 6: niezależna kontrola sztywności, montażu i strojenia
 
+> **Aktualizacja:** śruby 400 mm, nowe limity przyspieszeń i naciąg są w `ETAP_7_400mm_i_szybkosc.md`. Wartości poniżej zostają do porównania.
+
 Oznaczenia: **[O]** policzone drugą metodą, **[P]** z pracy inżynierskiej, **[K]** z karty katalogowej lub dokumentacji, **[S]** mój szacunek. Nic nie zostało jeszcze zmierzone na gotowej drukarce.
 
 ## 1. Wynik
@@ -91,7 +93,7 @@ Wózek prowadzi, nakrętka niesie. Przód 21 N, tył 39 N (stół z wydrukiem 5 
 | 10 000 | 10 N / 0,10 mm | 25 N / 0,26 mm |
 | 20 000 | 20 N / 0,20 mm | 50 N / 0,51 mm |
 
-- Największe przypadki zużywają 24% momentu silników. Pasek nie luzuje się nawet przy 20 000 mm/s².
+- Największe przypadki zużywają 24% momentu silników (**sprostowanie:** z bezwładnością wirników 33%). Pasek nie luzuje się nawet przy 20 000 mm/s².
 - **Pasek:** z rezonansu 74,4 Hz wychodzi EA ok. 12 kN, a Gates podaje 25 kN dla swojego paska 9 mm. Połowa podatności siedzi więc w tańszym pasku albo w starych mocowaniach.
 
 ### Naciąg i wały

@@ -13,7 +13,7 @@ try:
             for o in G.Group:
                 if G.Label=='Gantry' or G.Name.startswith('Gantry') or o.Label.startswith('wozek'): add('Ruch Y',o.Label,o.Shape.copy())
                 else: add(G.Label,o.Label,o.Shape.copy())
-    b=App.openDocument(os.path.join(W,'layout_Z_v2.FCStd'))
+    b=App.openDocument(os.path.join(W,'layout_Z_v2.FCStd' if os.environ.get('SRUBA')=='350' else 'layout_Z_400.FCStd'))
     for G in b.Objects:
         if G.TypeId=='App::DocumentObjectGroup':
             for o in G.Group:

@@ -30,7 +30,7 @@ if __name__=='__main__':
         T=json.load(open('cache/jigs_mesh.json')); sheet(T,list(T),'przyrzady/przyrzady.png','Przyrządy do ramy',{'narozny_3x90':(35,30)})
 
     if w=='z':
-        T=json.load(open('cache/z_mesh.json')); sheet(T,[k for k in T if k.startswith('Z|') and 'praw' not in k],'os_Z/czesci_Z.png','Oś Z v2 (prawe części to lustro lewych)')
+        T=json.load(open('cache/z_mesh_400.json')); T.update({k:v for k,v in json.load(open('cache/z_mesh.json')).items() if k.startswith('Z|') and 'ramie' not in k}); sheet(T,[k for k in T if k.startswith('Z|') and 'praw' not in k],'os_Z/czesci_Z.png','Oś Z v2 (prawe części to lustro lewych)')
         fig,x=plt.subplots(1,2,figsize=(18,9),dpi=110)
         for a,(az,el) in zip(x,((-60,18),(120,18))): iso(a,[(m,'#e08a3c' if 'NEW' in k else '#b8bec4' if 'rofile' in k.lower() or 'Body' in k and 'rama' not in k else '#7fb3d5' if 'rama' in k or 'stol' in k else '#555a66') for k,m in T.items() if k.startswith('ASM') and 'XY' not in k],az,el)
         fig.suptitle('Oś Z w połowie skoku'); fig.tight_layout(); fig.savefig('os_Z/zlozenie_Z.png')

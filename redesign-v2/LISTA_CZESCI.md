@@ -5,6 +5,7 @@
 ## 1. Dokupić
 | Część | Szt. | Do czego |
 |---|---|---|
+| **Śruba trapezowa Tr8x8 (skok 8 mm, 4-zwojna), 400 mm** | 3 | oś Z; prosta, z gładkim lub sfazowanym końcem. Nie bierz Tr8x2 ani 450 mm |
 | Łożysko 608 (8×22×7) | 3 | górne podparcie śrub Tr8 |
 | Kula stalowa Ø10 | 3 | podparcie stołu |
 | Kołek stalowy Ø5×20 | 6 | rowki V pod kule |
@@ -13,8 +14,6 @@
 | Podkładki regulacyjne M5: 0,2 / 0,5 / 1 mm | po 10 | wysokość rolek, szpary przy słupkach |
 | Filament ASA | ok. 2,2 kg | części drukarki (masa pełnych brył, realnie mniej) |
 | Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania |
-
-**Opcjonalnie, większa wysokość druku (skok ok. 330 zamiast 287 mm):** 3 śruby Tr8x8 (skok 8, 4-zwojne) **400 mm**. Razem z nimi drukujesz ramiona z `os_Z_400` zamiast z `os_Z`. Nie kupuj 450 mm, uderzą w napęd XY.
 
 **Opcjonalnie, ciężkie wydruki:** płyta aluminiowa 310×310×5–6 mm oraz 4 tulejki aluminiowe M3 ok. 13,8 mm zamiast sprężyn. Sprawdź najpierw moc grzałki.
 
@@ -66,9 +65,8 @@ Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do czę�
 | Szyny MGN15 osi Z, 400 mm, z wózkami | 3 | praca, model; wózki H (otwory 25×25) to założenie |
 | Szyna i wózek osi X | 1 | model (MGN9H) |
 | Belka karbonowa 20×20 | 1 | Ty; model ma 500 mm |
-| Śruby Tr8x8, 350 mm | 3 | praca, model |
 | Sprzęgła 5/8 mm | 3 | praca, model |
-| Nakrętki kasujące luz (klocek 34×33×12) | 3 | praca, model |
+| Nakrętki kasujące luz (klocek 34×33×12) | 3 | praca, model; zostają, jeśli gładko wkręcają się na nowe śruby |
 | Płyta głowicy z tulejkami gwintowanymi | 1 | model, Twoja odpowiedź |
 | Głowica Dragon Burner, Dragon HF, Sherpa Mini | 1 | praca, model |
 | BLTouch z obecnym mocowaniem | 1 | Ty |
@@ -78,6 +76,7 @@ Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do czę�
 | Zasilacze 24 V 600 W i 48 V 250 W | 2 | praca |
 
 ## 4. Odpada
+- 3 śruby Tr8 350 mm
 - Stare mocowania 4 silników XY, 3 silników Z i 3 mocowania stołu
 - Oba stare uchwyty gantry (nowe mają ścianki min. 2 mm przy rolkach)
 - Płaskownik 20×260×5 pod stołem
@@ -88,8 +87,8 @@ Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do czę�
 |---|---|
 | `parts_v2` | 10 mocowań XY |
 | `parts_v2` | oba uchwyty gantry: **wstrzymane do pomiaru belki** |
-| `os_Z` | 16 części osi Z i stołu (w tym narożnik ×4) |
-| `os_Z_400` | 3 ramiona, **tylko** do śrub 400 mm, zamiast ramion z `os_Z` |
+| `os_Z` | 13 części osi Z i stołu (w tym narożnik ×4) |
+| `os_Z_400` | 3 ramiona |
 | `pasek_X` | 2 dociski, podkładka ×4 |
 | `krancowki` | uchwyt krańcówek X/Y |
 | `dodatki` | zderzak przedni ×2, prowadnica wiązki i PTFE, płytka ADXL, tulejka stołu |

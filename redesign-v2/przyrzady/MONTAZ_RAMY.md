@@ -18,7 +18,8 @@
 8. **Druga szyna Y (prawa).** Wycentruj ją siodłem i lekko przykręć.
 9. **Równoległość.** Skręć obie listwy `rozstaw_szyn` śrubami M5 na lewej i prawej szynie z przodu (nominalnie 510,1 mm między osiami). Zablokuj, przenieś na środek i na tył. Ma wchodzić bez siły. Popraw prawą szynę i dokręć.
 10. **Skręcenie płaszczyzn.** Przyłóż prostą listwę w poprzek obu szyn z przodu i z tyłu. Popatrz wzdłuż, czy listwy są równoległe. Gantry ma przesuwać się ręką jednakowo lekko na całej długości.
-11. Zdejmij przyrządy i przejdź do montażu XY.
+11. **Szyny Z:** ustaw na klocku `wzorzec_szyn_Z_400`, przód 39,5 mm nad dolnym profilem, tył 63 mm nad blatem. Opis: `czesci_BOM_Z_i_pasek.md`, montaż osi Z.
+12. Zdejmij przyrządy i przejdź do montażu XY.
 
 ## Montaż XY z regulacją
 Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku albo pod stopką FL zostaje szpara, wsuń tam podkładki. Nie dociągaj części śrubą na siłę.
@@ -40,4 +41,4 @@ Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku al
 Długości śrub i liczba podkładek: `raport/ETAP_6_double_check.md`, rozdział 5.
 
 ## Napinanie paska
-Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż **przedni odcinek poprzeczny** (507 i 512 mm) osiągnie 45 Hz, czyli 21–32 N (zależnie od masy paska), a obie pętle będą takie same. Praca podaje 45–55 Hz, ale dla odcinka 460 mm. Szczegóły: `raport/ETAP_3_instrukcje.md`. Zablokuj 4 śruby M5. Nie przekraczaj 50 Hz, bo wały silników są już obciążone ponad kartę. Po dobie i po pierwszym nagrzaniu komory dociągnij śruby.
+Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż **przedni odcinek poprzeczny** (507 i 512 mm) osiągnie **50 Hz**, czyli 26–39 N (zależnie od masy paska), a obie pętle będą takie same. Praca podaje 45–55 Hz, ale dla odcinka 460 mm. Szczegóły: `raport/ETAP_3_instrukcje.md`. Zablokuj 4 śruby M5. Do 55 Hz idź tylko wtedy, gdy pomiar input shapera wyraźnie się poprawia. Powyżej 55 Hz nie napinaj. Uzasadnienie: `raport/ETAP_7_400mm_i_szybkosc.md`. Po dobie i po pierwszym nagrzaniu komory dociągnij śruby.

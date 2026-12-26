@@ -16,8 +16,8 @@ UGIECIE nowa rama, wydruk 5 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0
 ORIGIN lewy przedni rog stolu = X0 Y0; kule (z_positions): lewy przod 14.3, 15.0; tyl 154.2, 295.0; prawy przod 296.0, 15.0
 stol [99.9, -455.4, 334.4, 409.9, -145.4, 337.4]
 zasieg dyszy Y 8.7..304.4
-lozysko wspolne Z_lozysko_lewe objetosc 56184.5 mm3, spod plyty 403.0, sruby na slupku z [358.0, 381.0]
-lozysko wspolne Z_lozysko_tyl objetosc 45573.3 mm3, spod plyty 403.0, sruby na slupku z [358.0, 381.0]
+lozysko wspolne Z_lozysko_lewe objetosc 55572.7 mm3, spod plyty 403.0, sruby na slupku z [358.0, 381.0]
+lozysko wspolne Z_lozysko_tyl objetosc 44442.0 mm3, spod plyty 403.0, sruby na slupku z [358.0, 381.0]
 OK   bryla Z_ramie_lewe 1
 OK   STL Z_ramie_lewe
 CZESC Z_ramie_lewe | 1 szt. | druk 100.6 x 117.0 x 75.1 | 149 g/szt. | nawisy 40 mm2 | 4x M3x10 + 2 podkladki, 2x M5x30 + nakretka
@@ -38,13 +38,13 @@ OK   STL Z_silnik_tyl
 CZESC Z_silnik_tyl | 1 szt. | druk 56.8 x 151.2 x 45.0 | 177 g/szt. | nawisy 181 mm2 | 4x M3x10, 4x M5x14 + 2 podkladki + nakretka T
 OK   bryla Z_lozysko_lewe 1
 OK   STL Z_lozysko_lewe
-CZESC Z_lozysko_lewe | 1 szt. | druk 99.2 x 78.4 x 65.3 | 60 g/szt. | nawisy 961 mm2 | 2x M5x14 + 2 podkladki + nakretka T, 608
+CZESC Z_lozysko_lewe | 1 szt. | druk 99.2 x 78.4 x 65.3 | 59 g/szt. | nawisy 947 mm2 | 2x M5x14 + 2 podkladki + nakretka T, 608
 OK   bryla Z_lozysko_prawe 1
 OK   STL Z_lozysko_prawe
-CZESC Z_lozysko_prawe | 1 szt. | druk 99.2 x 78.4 x 65.3 | 60 g/szt. | nawisy 961 mm2 | jw.
+CZESC Z_lozysko_prawe | 1 szt. | druk 99.2 x 78.4 x 65.3 | 59 g/szt. | nawisy 947 mm2 | jw.
 OK   bryla Z_lozysko_tyl 1
 OK   STL Z_lozysko_tyl
-CZESC Z_lozysko_tyl | 1 szt. | druk 40.1 x 117.7 x 65.3 | 49 g/szt. | nawisy 263 mm2 | 2x M5x14 + 2 podkladki + nakretka T, 608
+CZESC Z_lozysko_tyl | 1 szt. | druk 40.1 x 117.7 x 65.3 | 48 g/szt. | nawisy 263 mm2 | 2x M5x14 + 2 podkladki + nakretka T, 608
 OK   bryla Z_kula_lewa 1
 OK   STL Z_kula_lewa
 CZESC Z_kula_lewa | 1 szt. | druk 37.0 x 37.0 x 10.0 | 10 g/szt. | nawisy 111 mm2 | 2x M5x12+nakretka T, kula 10
@@ -57,4 +57,4 @@ CZESC Z_kula_tyl | 1 szt. | druk 54.0 x 20.0 x 10.0 | 10 g/szt. | nawisy 111 mm2
 OK   bryla Z_naroznik_stolu 1
 OK   STL Z_naroznik_stolu
 CZESC Z_naroznik_stolu | 4 szt. | druk 43.9 x 43.9 x 19.0 | 14 g/szt. | nawisy 0 mm2 | 2x M5x12+nakretka T, M3 + sprezyna
-MASA 1419 g | BLEDOW 0
+MASA 1416 g | BLEDOW 0

@@ -16,8 +16,8 @@ UGIECIE nowa rama, wydruk 5 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0
 ORIGIN lewy przedni rog stolu = X0 Y0; kule (z_positions): lewy przod 14.3, 15.0; tyl 154.2, 295.0; prawy przod 296.0, 15.0
 stol [99.9, -455.4, 334.4, 409.9, -145.4, 337.4]
 zasieg dyszy Y 8.7..304.4
-lozysko wspolne Z_lozysko_lewe objetosc 56184.5 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
-lozysko wspolne Z_lozysko_tyl objetosc 45573.3 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
+lozysko wspolne Z_lozysko_lewe objetosc 55572.7 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
+lozysko wspolne Z_lozysko_tyl objetosc 44442.0 mm3, spod plyty 453.0, sruby na slupku z [408.0, 431.0]
 OK   bryla Z_ramie_lewe_400 1
 OK   STL Z_ramie_lewe_400
 CZESC Z_ramie_lewe_400 | 1 szt. | druk 100.6 x 117.0 x 40.0 | 93 g/szt. | nawisy 40 mm2 | 4x M3x10 + 2 podkladki, 2x M5x30 + nakretka

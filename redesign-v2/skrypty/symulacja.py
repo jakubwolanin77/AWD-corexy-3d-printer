@@ -4,6 +4,7 @@ from layout_core import *
 sys.stdout.reconfigure(encoding='utf-8'); t0=time.time()
 def P(*a): print('>>',*a)
 X0,Y0=99.9,-441.5; NX,NY=256.9,-274.42; NOZ=491.70; DY=(-158.4,137.3)
+S350=os.environ.get('SRUBA')=='350'   # domyslnie sruby Tr8 400 mm
 SONDA=20.0      # zachowawczy obrys BLTouch: 20 mm poza glowice z obu stron w X
 def bb(s): b=s.BoundBox; return [b.XMin,b.YMin,b.ZMin,b.XMax,b.YMax,b.ZMax]
 def gap(a,b,d=(0,0,0)): return max(max(b[i]-(a[i+3]+d[i]),(a[i]+d[i])-b[i+3]) for i in range(3))
@@ -78,7 +79,7 @@ try:
                     row.append(lim or (x,'brak styku',''))
             OUT['mapa'].append(row); P(row)
     if part=='C':
-        m0=MZ['stol'][1][5]; tops=[NOZ-.2]+[round(NOZ-20*i,1) for i in range(1,15)]+[205.7,NOZ+1.3]
+        m0=MZ['stol'][1][5]; tops=[NOZ-.2]+[round(NOZ-20*i,1) for i in range(1,15 if S350 else 17)]+[205.7 if S350 else 162.7,NOZ+1.3]
         for zt in tops: check(MZ,ST,(0,0,zt-m0),'stol z=%.0f mm pod dysza'%(NOZ-zt),skip=skipZ)
         P('polozen Z',len(tops))
         # stol u gory i caly ruch glowicy / gantry; takze trzpien BLTouch 5 mm pod dysza

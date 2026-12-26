@@ -20,14 +20,14 @@ def top_front():   # na tylnej scianie przedniego slupka; wysokosc ustawia sie p
     sx,sy=S1; H=zbear+BEARING[2]+.3; r=SEAT/2+4; zl_,zm=zh0-55,zh0-13
     b=[pz([(10.5,-492.4),(24,-492.4),(24,-463),(10.5,-463)],zh0,zh0+8),cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(23,-490),(29,-491),(sx+r*.7,sy-r*.7),(sx-r*.7,sy+r*.7),(23,-463)],zh0,H),
        box(-9.8,-500,zl_,13.8,-492,zm),box(6.2,-500,zl_,13.8,-463,zm),box(6.2,-492.4,zl_,23.8,-463,zm),box(10.5,-492.4,zl_,23.8,-463,zh0+8)]
-    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
+    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1)),box(12.0,-501,zh0-60,30,-492.35,zh0+20)]   # wozek Z mija lozysko: min. 2 mm
     for z in TB: c.append(sl(D5,V(0,-501,zh0-z),Y,12,X,1.0))
     return cut(s,c)
 def top_rear():    # na prawej scianie tylnego slupka
     sx,sy=S3; H=zbear+BEARING[2]+.3; r=SEAT/2+4; zl_=zh0-55
     b=[cy(2*r,H-zh0,V(sx,sy,zh0)),pz([(243,-41),(247,-44.5),(sx-r+.02,sy),(sx+r-.02,sy),(264,-10.6),(243,-10.6)],zh0,H),
        box(235.35,-29.8,zl_,242,-10.6,H),box(235.35,-33,zl_,243.5,-27.3,H),box(243,-44,zl_,253.2,-27.3,H)]
-    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1))]
+    s=fuse(b); c=[cy(SEAT,30,V(sx,sy,zbear)),cy(14,20,V(sx,sy,zh0-1)),box(234,-46,zh0-60,243.6,-31.7,zh0+20)]
     for z in TB: c+=[sl(D5,V(234,-19.6,zh0-z),X,12,Y,.6)]
     return cut(s,c)
 '''+s[j:]

@@ -12,10 +12,11 @@ Po zbazowaniu podjedz dysza nad ten rog i odczytaj wspolrzedne (x0, y0). Dodaj x
   Po montazu zmierz: styk zderzaka ma wypasc 1-2 mm za position_min i position_max.
 
 [stepper_z]
-  Dotad: position_max 270. Skok mechaniczny z modelu 287,5 mm.
-  Sruby 350 mm: position_max: 280, najwyzej 286.
-  Sruby 400 mm (ramiona os_Z_400, szyny Z wyzej o 14 mm): skok 330,6 mm, position_max: 320, najwyzej 329.
-  Obie wartosci dopiero, gdy sprawdzisz recznie, ze stol zjezdza tak nisko bez kolizji.
+  Dotad: position_max 270.
+  WYBRANE sruby 400 mm (ramiona os_Z_400, szyny Z wyzej o 14 mm): skok z modelu 330,6 mm.
+  position_max: 320 (10 mm zapasu). Po sprawdzeniu mozesz dojsc do 325. Powyzej 329 stol uderzy w sprzegla.
+  Stare sruby 350 mm: position_max 280.
+  Wartosc wpisz dopiero, gdy sprawdzisz recznie, ze stol zjezdza tak nisko bez kolizji.
   max_z_velocity 15 i max_z_accel 300 zostaja przy obu dlugosciach.
   Po M84 lub zaniku pradu stol z ciezkim wydrukiem moze opasc. Przed M84 zjedz stolem nisko.
 
@@ -58,10 +59,12 @@ DO ZROBIENIA PRZED PIERWSZYM RUCHEM
   4. Przy pierwszym bazowaniu trzymaj reke na wylaczniku.
 
 [printer]   start po przebudowie (obliczenia: raport/ETAP_4_osiagi.md)
-  max_velocity: 300      po input shaperze 500
-  max_accel: 3000        po input shaperze 5000-6000, zaleznie od zmierzonej osi Y
-  square_corner_velocity: 5   (Klipper zaleca 5 razem z input shaperem)
-  Dotychczasowe max_accel 15000 jest za duze: pomiar z pracy dawal dla Y 6700.
+  max_velocity: 300, max_accel: 3000, square_corner_velocity: 5, minimum_cruise_ratio: 0.5 (domyslne)
+  Po nowym pomiarze input shapera (raport/ETAP_7_400mm_i_szybkosc.md):
+    jakosc:   max_velocity 300, max_accel 8000, sciana zewnetrzna 3000-5000 w slicerze, scv 5, minimum_cruise_ratio 0.5
+    szybkosc: max_velocity 500, max_accel 15000 przy bramie ok. 1 kg, scv 8, minimum_cruise_ratio 0.25
+    brama ok. 2,5 kg: max_accel najwyzej 8000
+  Nigdy wiecej niz 80% nizszego z limitow X i Y z pomiaru.
 
 
 [tmc5160 stepper_x / x1 / y / y1]

@@ -1,5 +1,7 @@
 # Etap 4: prędkości i osiągi
 
+> **Aktualizacja:** śruby 400 mm, nowe limity przyspieszeń i naciąg są w `ETAP_7_400mm_i_szybkosc.md`. Wartości poniżej zostają do porównania.
+
 > **Uwaga:** etap 6 poprawił część tych danych. Obowiązuje `ETAP_6_double_check.md`.
 
 ![Osiągi](osiagi.png)

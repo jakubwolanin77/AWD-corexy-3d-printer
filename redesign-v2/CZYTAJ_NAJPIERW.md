@@ -7,6 +7,8 @@ Złożenie: `zlozenie_v2.FCStd`. Widoki: `raport/widoki`. Nic nie jest jeszcze s
 
 Trzy `Z_lozysko_*` zmieniły się **jeszcze raz** 26.12 (etap 7), bo wózek Z mijał je tylko o 0,5 mm. Teraz mija o 2,2 mm.
 
+**Zmienione przy docisku stołu (26.12):** wszystkie ramiona Z (`os_Z_400`, `os_Z_350`) i trzy `Z_kula_*`. Wcześniejszych nie drukuj.
+
 ## Śruby Tr8 400 mm: wybrany wariant
 - **Drukuj ramiona z `os_Z_400`.** Ramion z `os_Z_350` nie drukuj, pasują tylko do starych śrub.
 - Reszta osi Z jest w `os_Z`.

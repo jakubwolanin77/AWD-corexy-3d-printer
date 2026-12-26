@@ -49,7 +49,7 @@ Przyjąłem x_offset ok. +20 mm i zapas 20 mm za prawą krawędzią głowicy.
 | Uderzenie w silniki i rolki | zderzaki łapią wózki ok. 1,5 mm za krańcem programowym, styk części byłby po 3 mm | ustaw zderzaki po montażu i sprawdź ręką |
 | Zgubione kroki | zderzak przejmuje wózek, nie pasek | sterownik nie zna położenia: zatrzymaj wydruk i zbazuj ponownie |
 | Opadanie stołu po wyłączeniu | śruba Tr8x8 ma duży skok i sama nie blokuje | przy ciężkim wydruku zjedź stołem na dół przed wyłączeniem silników |
-| Zerwanie magnesów | stół można unieść ręką | przy uderzeniu dyszy w stół rama uniesie się z kul zamiast się wygiąć; potem powtórz z_tilt |
+| Zerwanie magnesów | stół dociskają sprężyny, ok. 40 N na kulę | przy uderzeniu dyszy w stół docisk ustąpi dopiero przy większej sile, więc pierwsze bazowanie rób z ręką na wyłączniku; potem powtórz z_tilt |
 | ASA przy silnikach | mięknie w okolicach 95–100 °C (typowo) | trzymaj silniki poniżej ok. 70 °C; zmierz po godzinie druku w zamkniętej komorze |
 | Stół 110 °C | narożniki ASA dotykają profilu, a nie płyty | nie skracaj sprężyn do zera |
 | 48 V | jest poniżej 60 V, ale zwarcie daje duży prąd | bezpiecznik na linii 48 V, uziemiona rama, wtyczek silników nie rozłączaj pod napięciem |

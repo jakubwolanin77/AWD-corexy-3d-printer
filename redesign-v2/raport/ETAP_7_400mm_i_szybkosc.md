@@ -2,6 +2,8 @@
 
 **[O]** obliczone, **[J]** podane przez Jakuba, **[K]** z karty, **[S]** szacunek. Na nowej konstrukcji nic nie jest jeszcze zmierzone.
 
+> **Aktualizacja:** masa bramy i docisk stołu są w rozdziale 7. Kolumny dla 2,5 kg i próg 20 N dla stołu są nieaktualne.
+
 ## 1. Śruby 400 mm
 Złożenie i symulacja używają teraz domyślnie ramion `os_Z_400` i szyn Z wyższych o 14 mm.
 
@@ -125,3 +127,80 @@ Dalej ogranicza przepływ hotendu, a na małych warstwach chłodzenie.
 3. Waga jednego metra paska.
 
 Skrypty: `dc_nowe.py`, `wzorzec_szyn.py`, `symulacja.py`.
+
+## 7. Aktualizacja: masa bramy i docisk stołu
+### Masa ruchoma w Y: 1,0–1,1 kg
+Gantry bez głowicy waży 500–600 g (Jakub), głowica ok. 450 g (praca, s. 111). Do obliczeń przyjmuję **1,05 kg**.
+
+| Źródło | Masa w Y |
+|---|---|
+| Waga + głowica z pracy | 0,95–1,05 kg |
+| Ze stosunku limitów 55 000 / 24 000 | 1,03 kg |
+| Ze starych rezonansów 74,4 / 47,6 Hz | 1,10 kg |
+| Z części: belka 0,07, szyna i wózek X 0,2, uchwyty 0,13, rolki 0,06, śruby i pasek 0,05, wózki Y 0,18, głowica 0,45 [S] | ok. 1,15 kg |
+
+- **2,5 kg z pracy (s. 112) jest mało prawdopodobne.** Przeczą mu trzy niezależne źródła. Dla 2,5 kg pomiar 24 000 wymagałby sztywności 600–800 N/mm, a oś X daje 250–330.
+- Założenie: 500–600 g obejmuje wózki Y i uchwyty. Jeśli nie, dolicz ok. 0,2 kg.
+
+| mm/s² | Siła | Najluźniejszy odcinek paska* | Moment silników | Wał z tyłu |
+|---|---|---|---|---|
+| 8000 | 8 N | 30 (28) N | 9% | 68 N |
+| 10 000 | 11 N | 29 (27) N | 11% | 69 N |
+| 15 000 | 16 N | 28 (24) N | 17% | 72 N |
+| 20 000 | 21 N | 27 (22) N | 23% | 74 N |
+| 24 000 | 25 N | 26 (19) N | 28% | 77 N |
+
+*Naciąg 32 N; w nawiasie nierówny podział między silniki. Pasek straciłby naciąg dopiero przy ok. 60 000 mm/s².
+
+Dla 24 000 w Y wychodzi MZV 90 Hz i 338 N/mm albo ZV 78 Hz i 255 N/mm. Oś X daje 332 i 250 N/mm, więc oba wyniki pasują do siebie. Bez wykresu nie wiem, który to był filtr.
+
+### Skąd był próg 20 N dla stołu
+Poprzednio założyłem, że cała siła bramy od razu przyspiesza ramę o masie ok. 5,3 kg, a stół trzyma tylko ciężar. Pominąłem to, że rama się buja. Poprawiony model ma dwie części:
+
+1. **Styk:** 3 kule, każda na 2 kołkach pod kątem 45°, bez tarcia (ostrożnie). Masa stołu 2,43 kg, środek ciężkości 35 mm nad kulami, wydruk wyżej. Szukam przyspieszenia, przy którym pierwszy z 6 styków traci siłę.
+2. **Rama:** siła bramy pobudza ramę o masie sprowadzonej 5,5 kg [S] i tłumieniu 4% [S], 20 Hz bez płaskowników i 50 Hz z nimi. Stół dostaje 80% ruchu góry ramy.
+
+| Stół | Bez docisku | 20 N na kulę | **40 N** | 60 N |
+|---|---|---|---|---|
+| pusty | 4,7 m/s² | 15 | **26** | 37 |
+| wydruk 0,5 kg | 4,4 | 13 | **22** | 30 |
+| wydruk 1 kg | 4,1 | 11 | **18** | 26 |
+| wydruk 2 kg | 3,6 | 9 | **14** | 19 |
+| wydruk 5 kg | 2,9 | 6 | **8** | 11 |
+
+| Przyspieszenie stołu od ruchu bramy | pojedynczy ruch, 20 / 50 Hz | najgorsze serie krótkich zygzaków, 20 / 50 Hz |
+|---|---|---|
+| 1,05 kg, 8000 mm/s² | 3,5 / 2,3 m/s² | 20 / 5 |
+| 1,05 kg, 15 000 | 6,0 / 4,3 | 33 / 33 |
+| 1,05 kg, 24 000 | 6,2 / 8,2 | 59 / 54 |
+| 2,5 kg, 24 000 (60 N) | 15 / 20 | powyżej 120 |
+
+- **Docisk 40 N wystarcza** na pojedyncze ruchy do 24 000 mm/s² z wydrukiem do 2 kg. Bez docisku stół mógł podskoczyć już przy 15 000.
+- **Twój wariant awaryjny 60 N siły bramy:** docisk 40 N wystarcza z wydrukiem do ok. 0,5–1 kg, 60 N do ok. 2 kg.
+- **Serii zygzaków trafiających w rezonans żaden docisk nie utrzyma.** To długie serie krótkich, równych linii, np. wąskie wypełnienie. Pomagają płaskowniki na bokach i mniejsze przyspieszenie wypełnienia. Tłumienie jest założeniem, więc wartości w tej kolumnie są orientacyjne.
+
+### Docisk w projekcie
+Przy każdej kuli, 18 mm obok, z ramy stołu schodzi szpilka M5. Przechodzi z luzem 2 mm przez ramię, a sprężyna pod ramieniem ciągnie stół w dół.
+
+| Sprawdzenie | Wynik |
+|---|---|
+| Sprężyna 1,2 × Ø10 × 25, ściśnięta do 17 mm | 40 N, naprężenie 626 MPa |
+| To samo do 13 mm | 60 N, 939 MPa, górna granica |
+| Z-tilt ±3 mm na 280 mm | siła zmienia się o 1 N, szpilka odchyla się o 0,4 mm |
+| Rozszerzanie stołu, 80 °C różnicy | 0,31 mm, luz 2 mm |
+| Wygięcie ramy stołu od docisku | ok. 0,008 mm, stałe, wyrówna je siatka |
+| Śruby Tr8 i wózki Z | bez dodatkowej siły, docisk zamyka się w ramieniu |
+| Ramiona, największe naprężenie | 2,0 MPa z przodu, 3,3 z tyłu |
+| Kolizje X/Y i cały skok Z | 0 |
+
+Stół nadal rozszerza się swobodnie, ale tarcie na kołkach będzie większe. Smar na kołkach pomoże.
+
+**Zmienione pliki:** `os_Z_400/Z_ramie_*_400`, `os_Z_350/Z_ramie_*`, `os_Z/Z_kula_lewa`, `_prawa`, `_tyl`.
+
+### Ustawienia dla 1,05 kg
+| | Start | Jakość | Szybkość |
+|---|---|---|---|
+| `max_accel` | 3000 | 8000 | 15 000 |
+| wydruk powyżej 2 kg | 3000 | 5000 | 8000 |
+
+20 000 próbuj dopiero z płaskownikami na bokach, po nowym pomiarze i teście gubienia kroków.

@@ -9,7 +9,10 @@
 | Łożysko 608 (8×22×7) | 3 | górne podparcie śrub Tr8 |
 | Kula stalowa Ø10 | 3 | podparcie stołu |
 | Kołek stalowy Ø5×20 | 6 | rowki V pod kule |
-| Magnes neodymowy Ø10×5, min. 100 °C (np. N35SH) | 3 | dociąganie stołu do kul |
+| Sprężyna naciskowa 1,2 × Ø10 × 25 mm, ok. 5 N/mm | 3 (+2) | docisk stołu do kul |
+| Wkręt bez łba M5x60 lub pręt M5 | 3 | docisk stołu |
+| Nakrętka samohamowna M5 | 3 | docisk stołu |
+| Magnes neodymowy Ø10×5, min. 100 °C (np. N35SH) | 3 | opcjonalnie, sprężyny wystarczą |
 | Śruba M3x8 z łbem kulistym (ISO 7380) | 8 | docisk paska na karetce X; gwint M3 to założenie |
 | Podkładki regulacyjne M5: 0,2 / 0,5 / 1 mm | po 10 | wysokość rolek, szpary przy słupkach |
 | Filament ASA | ok. 2,2 kg | części drukarki (masa pełnych brył, realnie mniej) |
@@ -24,7 +27,7 @@ Długości poprawione w etapie 6. Miejsca i liczba podkładek: `raport/ETAP_6_do
 
 | Część | Szt. |
 |---|---|
-| M5x12 | 18 |
+| M5x12 | 15 |
 | M5x14 | 48 |
 | M5x16 | 4 |
 | M5x16 z łbem kulistym, ISO 7380 (t022) | 1 |
@@ -33,7 +36,7 @@ Długości poprawione w etapie 6. Miejsca i liczba podkładek: `raport/ETAP_6_do
 | M5x30 | 6 |
 | M5x40 | 2 |
 | M5x45 | 4 |
-| Nakrętka M5 | 20 |
+| Nakrętka M5 | 23 |
 | Nakrętka T M5 do profilu 2020, **obrotowa lub wkładana z góry** | 75 |
 | Podkładka M5, 1 mm | 150 |
 | M3x10 | 26 |

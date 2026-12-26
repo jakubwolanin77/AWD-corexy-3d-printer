@@ -1,4 +1,4 @@
-OK   Z_ramie_lewe_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 86553/86562/86562, nawis >45st 232 mm2, podstawa 3428 mm2, grubosc min 2.76, udzial scian <1.6 mm 0.0%
-OK   Z_ramie_prawe_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 86553/86562/86562, nawis >45st 232 mm2, podstawa 3428 mm2, grubosc min 1.31, udzial scian <1.6 mm 0.1%
-OK   Z_ramie_tyl_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 131127/131164/131164, nawis >45st 692 mm2, podstawa 5629 mm2, grubosc min 1.35, udzial scian <1.6 mm 0.1%
+OK   Z_ramie_lewe_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 93991/94013/94013, nawis >45st 333 mm2, podstawa 3651 mm2, grubosc min 2.87, udzial scian <1.6 mm 0.0%
+OK   Z_ramie_prawe_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 93991/94013/94013, nawis >45st 333 mm2, podstawa 3651 mm2, grubosc min 2.82, udzial scian <1.6 mm 0.0%
+OK   Z_ramie_tyl_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 133106/133156/133156, nawis >45st 793 mm2, podstawa 5667 mm2, grubosc min 1.76, udzial scian <1.6 mm 0.0%
 BLEDOW 0

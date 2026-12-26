@@ -46,12 +46,17 @@ def seat(p):   # rowek V z dwoch kolkow skierowany do srodka
     L.append(cy(MAG[0],30,V(p[0],p[1],CT-1.7-MAG[1]))) 
     pins=[cy(PIN,PIN_L,V(p[0],p[1],zc)+n*(5.3*q)-d*(PIN_L/2),d) for q in(-1,1)]
     return L,pins
+EAR0,EAR1=FB-30.8,FB-18.8; DOC_L=17.0; Q1=(P1[0],P1[1]+18); Q3=(P3[0]+18,P3[1])      # polka pod sprezyne, dlugosc sprezyny po napieciu
+def docisk(p):
+    x,y=p; q=lambda d,h,z: cy(d,h,V(x,y,z))
+    return fuse([q(5,55.4,FB-55.5),q(10,1,FB-8.5),q(9.3,4,FB-12.5),q(10,DOC_L,EAR0-DOC_L-.02),q(10,1,EAR0-DOC_L-1),q(9.3,5,EAR0-DOC_L-6)])
+def docc(p): return [cy(9,200,V(p[0],p[1],nb-1)),cy(14.5,EAR0-nb+1,V(p[0],p[1],nb-1))]
 def arm_front():
     sx,sy=S1; w0,w1=sy-NUT[1]/2-10,sy-NUT[1]/2
     b=[pz([(26.2,-529),(34.2,-529),(60,w0),(124,w0),(124,w1),(26.2,w1)],nb,nb+8),
        box(26.2,-529,nb,34.2,-493.5,max(cc+20,-.5)), box(26.2,-494,nb,34.2,w1,-.5), box(26.2,w0,nb,124,w1,-.5),
-       box(96,w0,nb,124,-412,CT)]
-    s=fuse(b); L,pins=seat(P1); c=L
+       box(96,w0,nb,124,-412,CT),box(102,-416,nb,126.4,-396.5,EAR1)]
+    s=fuse(b); L,pins=seat(P1); c=L+docc(Q1)
     for y in(-523.0,-498.05):
         for z in(cc-12.5,cc+12.5): c.append(cy(D3,20,V(20,y,z),X)); c.append(cy(6.5,40,V(31.2,y,z),X))
     for x in(sx-10,sx+10): c.append(sl(D5,V(x,w0-2,nb+NUT_BZ),Y,14,X,1.0))
@@ -62,8 +67,8 @@ def arm_rear():
     b=[box(xa-12.5,yc-1,nb,xa,-46.2,-.5),box(xb,yc-1,nb,xb+7,-46.2,-.5),box(xa-7,w0,nb,xb+7,w1,-.5),
        box(206.5,-54.2,nb,xb+7,-46.2,-.5),box(206.5,-54.2,nb,242.0,-46.2,max(cc+20,-.5)),
        box(xa-7,w0,nb,xb+7,-46.2,nb+8),pz([(206.5,-54.2),(xa-6,-90),(xa-6,-54.2)],nb,nb+8),
-       pz([(xa-7,yc-1),(240.0,y0),(268.3,y0),(xb+7,yc-1),(xb+7,yc+5),(xa-7,yc+5)],nb,-.5),box(240,y0,nb,268.3,yc,CT)]
-    s=fuse(b); L,pins=seat(P3); c=L
+       pz([(xa-7,yc-1),(240.0,y0),(268.3,y0),(xb+7,yc-1),(xb+7,yc+5),(xa-7,yc+5)],nb,-.5),box(240,y0,nb,268.3,yc,CT),box(262,-158.5,nb,284.7,yc,EAR1)]
+    s=fuse(b); L,pins=seat(P3); c=L+docc(Q3)
     for x in(212.75,237.7):
         for z in(cc-12.5,cc+12.5): c.append(cy(D3,20,V(x,-60,z),Y)); c.append(cy(6.5,120,V(x,-171.2,z),Y))
     for x in(sx-10,sx+10): c.append(sl(D5,V(x,w0-2,nb+NUT_BZ),Y,14,X,1.0))
@@ -109,10 +114,10 @@ def top_rear():    # na prawej scianie tylnego slupka
 def ballblk_front():
     x,y=P1; f=FB
     s=pz([(x-10,y-10),(x+27,y-10),(x+27,y+10),(x+10,y+10),(x+10,y+27),(x-10,y+27)],f-BALL,f-.05)
-    return cut(s,[Part.makeSphere(BALL/2+.05,V(x,y,f-BALL)),cy(D5,20,V(x+18,y,f-15)),cy(D5,20,V(x,y+18,f-15)),cy(HEAD5,4,V(x+18,y,f-BALL-.01)),cy(HEAD5,4,V(x,y+18,f-BALL-.01))])
+    return cut(s,[Part.makeSphere(BALL/2+.05,V(x,y,f-BALL)),cy(D5,20,V(x+18,y,f-15)),cy(D5,20,V(x,y+18,f-15)),cy(HEAD5,4,V(x+18,y,f-BALL-.01)),cy(14,2.51,V(x,y+18,f-BALL-.01))])
 def ballblk_rear():
     x,y=P3; f=FB
-    return cut(box(x-27,y-10,f-BALL,x+27,y+10,f-.05),[Part.makeSphere(BALL/2+.05,V(x,y,f-BALL))]+[cy(D5,20,V(x+q*18,y,f-15)) for q in(-1,1)]+[cy(HEAD5,4,V(x+q*18,y,f-BALL-.01)) for q in(-1,1)])
+    return cut(box(x-27,y-10,f-BALL,x+27,y+10,f-.05),[Part.makeSphere(BALL/2+.05,V(x,y,f-BALL))]+[cy(D5,20,V(x+q*18,y,f-15)) for q in(-1,1)]+[cy(HEAD5,4,V(x-18,y,f-BALL-.01)),cy(14,2.51,V(x+18,y,f-BALL-.01))])
 def corner():     # wewnetrzny naroznik ramy stolu, naroznik profili w (0,0)
     s=fuse([box(.15,.15,0,44,6.5,19),box(.15,.15,0,6.5,44,19),pz([(.15,.15),(44,.15),(44,6),(24,24),(6,44),(.15,44)],13,19)])
     return cut(s,[cy(5.0,30,V(10,10,-1)),cy(9.5,13,V(10,10,0)),cy(D5,10,V(34,-1,8),Y),cy(D5,10,V(-1,34,8),X)])
@@ -122,7 +127,7 @@ try:
     PARTS={'Z_ramie_lewe':(AF,Z,0,1,'4x M3x10 + 2 podkladki, 2x M5x30 + nakretka'),'Z_ramie_prawe':(AFm,Z,0,1,'jw.'),'Z_ramie_tyl':(AR,Z,0,1,'4x M3x10 + 2 podkladki, 2x M5x30 + nakretka'),
      'Z_silnik_lewy':(MF,X,180,1,'4x M3x10, 6x M5x14 + 2 podkladki + nakretka T'),'Z_silnik_prawy':(MFm,X,180,1,'jw.'),'Z_silnik_tyl':(MR,X,180,1,'4x M3x10, 4x M5x14 + 2 podkladki + nakretka T'),
      'Z_lozysko_lewe':(TF,X,180,1,'2x M5x14 + 2 podkladki + nakretka T, 608'),'Z_lozysko_prawe':(TFm,X,180,1,'jw.'),'Z_lozysko_tyl':(TR,X,180,1,'2x M5x14 + 2 podkladki + nakretka T, 608'),
-     'Z_kula_lewa':(BF,Z,0,1,'2x M5x12+nakretka T, kula 10'),'Z_kula_prawa':(BFm,Z,0,1,'jw.'),'Z_kula_tyl':(BR,Z,0,1,'jw.'),'Z_naroznik_stolu':(CO,X,180,4,'2x M5x12+nakretka T, M3 + sprezyna')}
+     'Z_kula_lewa':(BF,Z,0,1,'1x M5x12 + podkladka + nakretka T, szpilka M5x60 + nakretka T, kula 10'),'Z_kula_prawa':(BFm,Z,0,1,'jw.'),'Z_kula_tyl':(BR,Z,0,1,'jw.'),'Z_naroznik_stolu':(CO,X,180,4,'2x M5x12+nakretka T, M3 + sprezyna')}
     # ---------- srodowisko stale ----------
     st={k:v.copy() for k,v in FRAME.items()}
     for k in st:
@@ -143,6 +148,7 @@ try:
     mv_['wozek Z L']=box(14.3,-526.5,cc-CAR_L/2,26.1,-494.5,cc+CAR_L/2); mv_['wozek Z P']=mir(mv_['wozek Z L']); mv_['wozek Z T']=box(209.2,-46.05,cc-CAR_L/2,241.2,-34.2,cc+CAR_L/2)
     for n,p in(('L',P1),('P',P2),('T',P3)): mv_['kula '+n]=Part.makeSphere(BALL/2,V(*p,FB-BALL))
     for n,q in(('L',pf),('T',pr)): mv_['kolki '+n]=Part.makeCompound(q)
+    mv_['NEW docisk L']=docisk(Q1); mv_['NEW docisk P']=mir(docisk(Q1)); mv_['NEW docisk T']=docisk(Q3)
     fx0,fy0=124.2,-416.5
     for i,(ax_,ay_,mx,my) in enumerate(((124.2,-416.5,0,0),(384.2,-416.5,1,0),(124.2,-156.5,0,1),(384.2,-156.5,1,1))):
         s=CO.copy()

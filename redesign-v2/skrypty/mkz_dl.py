@@ -37,5 +37,18 @@ r("M=export(rep,os.path.join(W,'os_Z'),PARTS,'Z')","""for k_ in('Z_lozysko_lewe'
     if DL: PARTS={k_+'_400':v_ for k_,v_ in PARTS.items() if 'ramie' in k_}
     M=export(rep,os.path.join(W,'os_Z_400' if DL else 'os_Z'),PARTS,'Z')""")
 r("'layout_Z_v2.FCStd'","('layout_Z_400.FCStd' if DL else 'layout_Z_v2.FCStd')"); r("'z_mesh.json'","('z_mesh_400.json' if DL else 'z_mesh.json')")
+# docisk stolu: szpilka M5 w nakretce T ramy stolu, sprezyna pod ramieniem, 18 mm od srodka kuli
+r("def arm_front():","""EAR0,EAR1=FB-30.8,FB-18.8; DOC_L=17.0; Q1=(P1[0],P1[1]+18); Q3=(P3[0]+18,P3[1])      # polka pod sprezyne, dlugosc sprezyny po napieciu
+def docisk(p):
+    x,y=p; q=lambda d,h,z: cy(d,h,V(x,y,z))
+    return fuse([q(5,55.4,FB-55.5),q(10,1,FB-8.5),q(9.3,4,FB-12.5),q(10,DOC_L,EAR0-DOC_L-.02),q(10,1,EAR0-DOC_L-1),q(9.3,5,EAR0-DOC_L-6)])
+def docc(p): return [cy(9,200,V(p[0],p[1],nb-1)),cy(14.5,EAR0-nb+1,V(p[0],p[1],nb-1))]
+def arm_front():""")
+r("       box(96,w0,nb,124,-412,CT)]\n    s=fuse(b); L,pins=seat(P1); c=L","       box(96,w0,nb,124,-412,CT),box(102,-416,nb,126.4,-396.5,EAR1)]\n    s=fuse(b); L,pins=seat(P1); c=L+docc(Q1)")
+r("box(240,y0,nb,268.3,yc,CT)]\n    s=fuse(b); L,pins=seat(P3); c=L","box(240,y0,nb,268.3,yc,CT),box(262,-158.5,nb,284.7,yc,EAR1)]\n    s=fuse(b); L,pins=seat(P3); c=L+docc(Q3)")
+r("cy(HEAD5,4,V(x,y+18,f-BALL-.01))])","cy(14,2.51,V(x,y+18,f-BALL-.01))])")
+r("+[cy(HEAD5,4,V(x+q*18,y,f-BALL-.01)) for q in(-1,1)]","+[cy(HEAD5,4,V(x-18,y,f-BALL-.01)),cy(14,2.51,V(x+18,y,f-BALL-.01))]")
+r("    fx0,fy0=124.2,-416.5","    mv_['NEW docisk L']=docisk(Q1); mv_['NEW docisk P']=mir(docisk(Q1)); mv_['NEW docisk T']=docisk(Q3)\n    fx0,fy0=124.2,-416.5")
+s=s.replace('2x M5x12+nakretka T, kula 10','1x M5x12 + podkladka + nakretka T, szpilka M5x60 + nakretka T, kula 10')
 s=s.replace('4x M3x10, 2x M5x25+nakretka','4x M3x10 + 2 podkladki, 2x M5x30 + nakretka').replace('6x M5x12+nakretka T','6x M5x14 + 2 podkladki + nakretka T').replace('4x M5x12+nakretka T','4x M5x14 + 2 podkladki + nakretka T').replace('2x M5x12+nakretka T, 608','2x M5x14 + 2 podkladki + nakretka T, 608')
 open('zaxis2.py','w',encoding='utf-8').write(s)

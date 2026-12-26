@@ -2,6 +2,8 @@
 
 **Zacznij od `INSTRUKCJA_MONTAZU.pdf`** (montaż, serwis, śruby, pliki do druku) i `CZYTAJ_NAJPIERW.md`.
 
+- `DRUK_KROK_PO_KROKU.md`, `druk/`: gotowe płyty i profile na Bambu Lab P2S
+- `tuleje`: tuleje rolek i szablon do ich docinania
 - `LISTA_CZESCI.md`: co dokupić, poszukać, wykorzystać ponownie
 - `parts_v2`, `os_Z`, `os_Z_400` (ramiona do śrub 400 mm, wybrane), `pasek_X`, `krancowki`, `dodatki`: części do druku (STEP, STL, 3MF)
 - `przyrzady`: przyrządy do ustawienia ramy i kolejność montażu

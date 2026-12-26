@@ -1,0 +1,14 @@
+OK   szablon_tulei: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 23796/23798/23798, nawis >45st 0 mm2, podstawa 1822 mm2, grubosc min 0.47, udzial scian <1.6 mm 0.5%
+OK   tuleja_17_3: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 298/298/298, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 94.5%
+OK   tuleja_17_3_minus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 295/295/295, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 94.3%
+OK   tuleja_17_3_plus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 302/302/302, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 94.5%
+OK   tuleja_19_4: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 335/334/334, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 95.1%
+OK   tuleja_19_4_minus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 331/331/331, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 95.1%
+OK   tuleja_19_4_plus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 338/338/338, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 95.3%
+OK   tuleja_1_6: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 28/28/28, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 100.0%
+OK   tuleja_1_6_minus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 24/24/24, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 100.0%
+OK   tuleja_1_6_plus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 31/31/31, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 66.4%
+OK   tuleja_3_6: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 62/62/62, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 79.1%
+OK   tuleja_3_6_minus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 59/59/59, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 78.3%
+OK   tuleja_3_6_plus: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 66/65/65, nawis >45st 0 mm2, podstawa 17 mm2, grubosc min 0.90, udzial scian <1.6 mm 80.3%
+BLEDOW 0

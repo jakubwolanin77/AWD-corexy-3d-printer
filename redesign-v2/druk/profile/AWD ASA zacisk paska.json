@@ -1,0 +1,13 @@
+{
+    "from": "User",
+    "inherits": "0.12mm High Quality @BBL P2S",
+    "name": "AWD ASA zacisk paska",
+    "print_settings_id": "AWD ASA zacisk paska",
+    "version": "2.9.0.74",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "zig-zag",
+    "wall_loops": "4",
+    "top_shell_layers": "7",
+    "bottom_shell_layers": "7",
+    "brim_type": "outer_only"
+}

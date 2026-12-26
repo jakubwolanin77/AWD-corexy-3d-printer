@@ -12,6 +12,7 @@ try:
     for c in json.load(open(os.path.join(W,'cache','krzywe.json'))):
         if all(abs(q)<1 for q in c['d']):
             P=[V(*p) for p in c['p'][::3]]; r=c['r']; ss=[Part.makeCylinder(r,(b-a).Length,a,b-a) for a,b in zip(P,P[1:]) if (b-a).Length>.1]; add('Kable','przewod_'+c['typ']+str(len(G['Kable'].Group)),Part.makeCompound(ss))
+    for i,q in enumerate(Part.read(os.path.join(W,'cache','tuleje_zestaw.step')).Solids): add('Tuleje rolek','tul_%02d'%i,q)
     d.recompute(); fn=os.path.join(W,'zlozenie_FINAL.FCStd'); d.saveAs(fn); json.dump(T,open(os.path.join(W,'cache','final_mesh.json'),'w')); print('>> bryl',len(T),'%.1f MB'%(os.path.getsize(fn)/1e6),[(g,len(G[g].Group)) for g in G])
 except Exception: traceback.print_exc()
 sys.stdout.flush(); os._exit(0)

@@ -1,6 +1,8 @@
 # Skręcenie ramy na nowo – kolejność (wersja 2)
 
-> **Etap 12:** pełna kolejność z rysunkami jest w `INSTRUKCJA_MONTAZU.pdf`. Gdy coś się różni, obowiązuje instrukcja. Kątowniki, których się nie zakłada, są tam na stronie 2.
+> **Etap 12:** pełna kolejność z rysunkami jest w `INSTRUKCJA_MONTAZU.pdf`. Gdy coś się różni, obowiązuje instrukcja. Kątowniki, których się nie zakłada, są tam na stronie 3.
+>
+> **Etap 13:** doszły cztery przymiary: `wzorzec_slupka_205.2`, `wzorzec_konca_szyny_Y_31.5`, `przymiar_kola_22.5` i `wzorzec_kuli_123.0`. Tabela wszystkich: instrukcja, „Przyrządy i wymiary, które ustawiają”.
 
 ## Zanim zaczniesz
 - **Sprawdź przyrządy.** Drukuje je krzywa drukarka, więc przenoszą jej błąd kąta i skali.
@@ -16,7 +18,8 @@
 4. **Przekątne czterech boków** po zewnętrznych narożach: **815,7 mm**, różnica najwyżej 0,5 mm. Dopiero teraz dokręć wszystkie kątowniki do końca, na krzyż.
 5. **Środkowy profil przedni i tylny.** Wstaw `wysokosc_X_100.00` między górny a środkowy profil przy obu słupkach, dociśnij profil do wzorca i dokręć. Góra profilu wypada 500 mm od dołu ramy.
 6. **Środkowy profil lewy i prawy.** Tak samo z `wysokosc_Y_118.50`. Góra profilu wypada 481,5 mm od dołu ramy, czyli 18,5 mm niżej niż dotąd.
-7. **Pierwsza szyna Y (lewa).** Połóż ją na górze profilu, koniec 31,5 mm od przedniej ściany tylnego słupka (Y −41,5). Załóż 2 siodła `siodlo_szyny` i dokręcaj M3 od środka na zewnątrz, przesuwając siodła.
+   **Środkowy słupek tylny.** Wstaw `wzorzec_slupka_205.2` między lewy tylny słupek a środkowy, na dole i na górze. Koniec wzorca wyreguluj śrubą M5x16 na 205,2 mm.
+7. **Pierwsza szyna Y (lewa).** Połóż ją na górze profilu. Koniec szyny ustaw klockiem `wzorzec_konca_szyny_Y_31.5` od tylnego słupka. Załóż 2 siodła `siodlo_szyny` i dokręcaj M3 od środka na zewnątrz, przesuwając siodła.
 8. **Druga szyna Y (prawa).** Wycentruj ją siodłem i lekko przykręć.
 9. **Równoległość.** Skręć obie listwy `rozstaw_szyn` śrubami M5 na lewej i prawej szynie z przodu (nominalnie 510,1 mm między osiami). Zablokuj, przenieś na środek i na tył. Ma wchodzić bez siły. Popraw prawą szynę i dokręć.
 10. **Skręcenie płaszczyzn.** Przyłóż prostą listwę w poprzek obu szyn z przodu i z tyłu. Popatrz wzdłuż, czy listwy są równoległe. Gantry ma przesuwać się ręką jednakowo lekko na całej długości.
@@ -26,9 +29,9 @@
 ## Montaż XY z regulacją
 Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku albo pod stopką FL zostaje szpara, wsuń tam podkładki. Nie dociągaj części śrubą na siłę.
 
-1. **Koła na silnikach.** Koło nakładaj **piastą do silnika**. Środek paska ma być 16,0 mm od czoła silnika, czyli dalsza krawędź koła 22,5 mm od czoła. Dokręć wkręty przed włożeniem silnika, bo piasta chowa się w otworze płyty.
+1. **Koła na silnikach.** Koło nakładaj **piastą do silnika**. Środek paska ma być 16,0 mm od czoła silnika, czyli dalsza krawędź koła 22,5 mm od czoła. Ustaw to `przymiar_kola_22.5`. Dokręć wkręty przed włożeniem silnika, bo piasta chowa się w otworze płyty.
 2. **Lewy uchwyt gantry v2.** Przykręć go lekko do wózka czterema M3x16 (fasolki ±1,5 mm w X). Prawy uchwyt v2 przykręć do wózka na sztywno. Przełóż rolki, wsuń belkę i ustaw ją równo między ściankami gniazd. Przesuń gantry kilka razy na całej długości i dopiero wtedy dokręć lewy uchwyt.
-3. **Rolki t022 i t023.** Widełki mają 17,3 mm: rolka 12, dwie podkładki 1 mm i ok. 3 mm podkładek regulacyjnych. Przekładaj podkładki z góry na dół, aż pasek będzie na wysokości kół (±0,3 mm). t023 ma też regulację ±2 mm w X.
+3. **Rolki t022 i t023.** Widełki mają 17,3 mm. Od dołu: podkładka 1, tuleja 1,6, rolka 12, tuleja 1,6, podkładka 1. Oś dokręć tylko 0,5 Nm. Pasek ma być na wysokości kół (±0,3 mm). t023 ma też regulację ±2 mm w X.
 4. **Przód, w tej kolejności:**
    1. FL z silnikiem i kołem: przyłóż z lewej, 33 mm za miejscem docelowym, przesuń do przodu. Pod stopkę daj 1 mm podkładek.
    2. t022 z rolką i osią: wsuń od środka.

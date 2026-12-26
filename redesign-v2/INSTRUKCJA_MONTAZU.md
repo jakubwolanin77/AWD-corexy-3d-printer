@@ -1,359 +1,1820 @@
-# Drukarka AWD CoreXY: montaż i serwis
+# Drukarka AWD CoreXY: montaż, druk części i serwis
 
-Wersja części: **V3**. Rysunki są liczone z modelu CAD. Całość sprawdzona w modelu, **jeszcze nie na maszynie**.
+Wersja obrazkowa: `INSTRUKCJA_MONTAZU.pdf`. Ten plik ma tę samą treść.
 
-**Jak czytać rysunki:** pomarańczowe i kreskowane to część, którą zakładasz. Niebieskie to przyrząd, a na rysunkach 21 i 24 kable i drugi pasek. Szare już stoi. Strzałka pokazuje ruch części. Kod na wydruku (np. RL, FR, Z1) jest taki sam jak na rysunku.
+![](instrukcja/00_calosc.png)
 
-**Strony:** lewa i prawa, patrząc od przodu. R = tył, F = przód, L = lewa, druga litera R = prawa. Z1 = lewa, Z2 = tył, Z3 = prawa. Strzałka na saniach RL i RR wskazuje przód.
+Całość sprawdzona w modelu CAD, **jeszcze nie na maszynie**. Kroki idą po kolei od 1 do 25. Litery na rysunku to zespoły drukarki.
 
-## Zanim zaczniesz
+# 0. Zanim zaczniesz
 
-**Zmierz przed drukiem:**
 
+
+
+## Jak czytać rysunki
+
+
+| Na rysunku | Znaczenie |
+|---|---|
+| Pomarańczowe | część, którą zakładasz w tym kroku |
+| Niebieskie | przyrząd, podpora albo kabel |
+| Szare | już stoi |
+| Czarna strzałka | kierunek ruchu części |
+| Koło z powiększeniem | ten sam fragment z bliska |
+| Kreskowany przekrój | część przecięta, żeby było widać środek |
+| Kółko z napisem PRZÓD | strzałka pokazuje przód drukarki |
+
+**Strony** patrząc od przodu: L = lewa, R na końcu kodu = prawa. Pierwsza litera F = przód, R = tył. Czyli RL to tył z lewej, FR to przód z prawej. Z1 = lewa, Z2 = tył, Z3 = prawa. Te same kody są wytłoczone na wydrukach.
+
+**Ramka „Potrzebne w tym kroku”** pokazuje części, śruby w skali 1:1, liczbę podkładek pod łbem i klucz.
+
+### Narzędzia
+Imbus 4 mm krótki i długi (M5), 3 mm (M5 z łbem kulistym), 2,5 i 2 mm (M3, M2,5), klucz płaski 8 mm, suwmiarka, miara 1 m, kątownik stalowy, poziomica, telefon z aplikacją do pomiaru częstotliwości, opaski, klej epoksydowy, piłka do metalu i pilnik do tulei.
+
+### Zmierz przed drukiem
 | Co | Założyłem | Wstrzymuje |
 |---|---|---|
-| Długość belki karbonowej i otwory | 500 mm; 7,05/20,05 z lewej, 7,35/20,35 z prawej | **oba uchwyty gantry, krok 6** |
+| Belka karbonowa i otwory | 500 mm; 7,05 i 20,05 z lewej, 7,35 i 20,35 z prawej | **oba uchwyty gantry, krok 6** |
 | Gwint tulejek w płycie głowicy | M3 | dociski paska |
 | Rozstaw otworów krańcówek | 9,5 mm, M2,5 | uchwyt XY |
 | Wózki osi Z | MGN15H, otwory 25×25 | ramiona Z |
 | Długość silników Z | 40 mm | mocowania Z1–Z3 |
+| Wysokość rolek i ich łożyska | 12 i 13,5 mm; styk tylko z wewnętrznym pierścieniem | długość tulei |
 
-**Narzędzia:** imbus 4 mm (M5, krótki i długi), 3 mm (M5 z łbem kulistym), 2,5 i 2 mm (M3), klucz płaski 8 mm, suwmiarka, miara 1 m, kątownik stalowy, poziomica, waga kuchenna, telefon z aplikacją do pomiaru częstotliwości, opaski, klej epoksydowy.
+### Kątowniki ramy, które nie wracają na miejsce
+- 4 dolne z przodu, na górze dolnego pierścienia: stoją tam silniki Z1 i Z3.
+- 1 dolny przy środkowym tylnym słupku, z prawej: stoi tam Z2.
+- 4 poziome w narożach profili środkowych: zastępują je mocowania XY.
 
-**Nakrętki T:** tylko **obrotowe (młoteczkowe) albo wkładane z góry**. Końce rowków zamykają słupki, więc nakrętek wsuwanych od końca po skręceniu ramy nie założysz. Przy obrotowych żadnej nie musisz wkładać wcześniej. Po dokręceniu sprawdź, czy nakrętka się obróciła: część nie może się ruszać.
 
-**Śruba w rowku** ma wystawać z części 4,5–5,2 mm. Dłuższa oprze się o dno i nie dociśnie. Dlatego liczba podkładek ma znaczenie.
 
-**Momenty dokręcania [szacunek, nie z pomiaru]:**
+## 0a. Nakrętka T w rowku
+
+Potrzebne: tylko nakrętki T obrotowe albo wkładane z góry.
+
+![](instrukcja/00t_ok.png)
+![](instrukcja/00t_zle.png)
+
+Włóż nakrętkę wzdłuż rowka i dokręcaj. Ma obrócić się w poprzek. **Poruszaj częścią: jeśli drgnie, nakrętka stoi źle.**
+
+> **Uwaga:** Nakrętek wsuwanych od końca profilu po skręceniu ramy już nie założysz.
+
+
+## 0b. Długość śruby w rowku
+
+![](instrukcja/00t_przekroj.png)
+
+Śruba ma wystawać z części **4,5–5,2 mm**. Dlatego przy każdej śrubie podaję liczbę podkładek 1 mm.
+
+> **Uwaga:** Za długa śruba oprze się o dno rowka i nic nie dociśnie, choć klucz pokaże opór.
+
+
+## Jak mocno dokręcać
+
+
+To szacunek, nie pomiar.
 
 | Połączenie | Moment |
 |---|---|
 | M5, kątownik metalowy | 4–5 Nm |
 | M5 przez wydruk z ASA, z podkładką | 2–2,5 Nm, czyli krótkim ramieniem klucza do wyraźnego oporu |
 | M5 blokady sań | 2 Nm |
-| M5 osi rolek | 1 Nm; widełki nie mogą się zginać, rolka ma się kręcić |
+| **M5 osi rolek** | **0,5 Nm, czyli dwoma palcami.** Rolka ma się kręcić, a widełki nie mogą się zginać |
 | M3 w silnik, wózek i szynę | 0,6–1 Nm |
 | M3 docisku paska | 0,4–0,5 Nm |
 
-ASA siada pod śrubą. **Dociągnij wszystko po dobie i po pierwszych 5 godzinach druku.**
+ASA siada pod śrubą. **Dociągnij wszystko po dobie i po pierwszych 5 godzinach druku.** Osi rolek nie dociągaj mocniej niż 0,5 Nm.
 
-**Kątowniki ramy, które nie wrócą na miejsce:**
+### Zakupy poza śrubami
+3 × śruba Tr8x8 400 mm, 3 × łożysko 608, 3 × kula Ø10, 6 × kołek Ø5×20, 3 × sprężyna Ø10×25, pręt gwintowany, 5 × płaskownik 20×3 po 1 m, guma 3 mm albo TPU, **rurka Ø5×7 z aluminium albo mosiądzu, 10 cm**, filament. Magnesów nie kupuj. Pełna lista: `LISTA_CZESCI.md`.
 
-- 4 dolne z przodu, na górze dolnego pierścienia: stoją tam silniki Z1 i Z3.
-- 1 dolny przy środkowym tylnym słupku, z prawej strony: stoi tam Z2.
-- 4 poziome w narożach profili środkowych: zastępują je mocowania XY.
-- Kątowniki pod profilami Y zostają, ale 18,5 mm niżej razem z profilem.
 
-# Część 1. Montaż od zera
 
-## Krok 1. Dolny pierścień i słupki
-![](instrukcja/01_rama_dol.png)
+## Śruby w skali 1:1
 
-1. Sprawdź przyrządy: kąty kątownikiem stalowym, wysokości 100,00 i 118,50 suwmiarką.
-2. Połącz dolny pierścień ze słupkami. Kątowniki dokręć lekko.
-3. Załóż cztery `narozny_3x90` od zewnątrz i przykręć je do profili.
-4. Zmierz obie przekątne po zewnętrznych narożach: **749,5 mm**, różnica najwyżej 0,5 mm.
-5. Przełóż narożniki na górny pierścień i powtórz pomiar.
-6. Przekątne czterech boków: **815,7 mm**, różnica najwyżej 0,5 mm.
-7. Dopiero teraz dokręć kątowniki, na krzyż.
 
-## Krok 2. Profile środkowe
-![](instrukcja/02_wzorce_wysokosci.png)
+Drukuj tę stronę w skali **100%**, bez „dopasuj do strony”. Linijka ma mieć 170 mm. Przyłóż śrubę do rysunku.
 
-1. Wstaw wzorzec między górny a środkowy profil przy obu słupkach. Dociśnij i dokręć.
-2. Przód i tył: wzorzec **100**. Lewy i prawy: wzorzec **118,5**, czyli niżej niż dotąd.
-3. Razem z tylnym profilem załóż środkowy słupek 500 mm.
 
-![](raport/skrecanie_ramy.png)
 
-## Krok 3. Szyny Y
-![](instrukcja/03_szyny_Y.png)
+Rysunki śrub w skali 1:1 są w PDF.
 
-1. Lewa szyna to baza. Koniec 31,5 mm od przedniej ściany tylnego słupka.
-2. Siodło centruje szynę na profilu. Dokręcaj M3 od środka na zewnątrz i przesuwaj siodła.
-3. Prawą szynę przykręć lekko. Skręconą listwę `rozstaw_szyn_A` i `_B` przyłóż z przodu, w środku i z tyłu. Ma wchodzić bez siły. Dokręć.
-4. **Teraz załóż zderzaki przednie** `zderzak_przod` ×2, na przodzie szyn (M3x16 z niskim łbem i nakrętka T M3).
+Liczby to potrzeba bez zapasu i bez śrub kątowników ramy. Podkładek M5 1 mm potrzeba ok. 280, nakrętek T M5 119, nakrętek M5 39.
 
-## Krok 4. Szyny Z
-![](instrukcja/04_szyny_Z.png)
 
-1. Rama stoi na płaskim blacie, **bez nóżek**.
-2. Przód: klocek leży na dolnym profilu wysokością **39,5 mm**, szyna stoi na nim.
-3. Tył: klocek stoi na blacie wysokością **63 mm**.
-4. Dokręć szyny i wyjmij klocek.
 
-## Krok 5. Silniki Z
-![](instrukcja/05_silniki_Z.png)
+## Wszystkie wydruki
 
-1. Przykręć silniki do Z1, Z2, Z3 od dołu: M3x10 z podkładką, 4 na silnik.
-2. Wsuń każde mocowanie od środka ramy i opuść na profil.
-3. Śruby lekko, dokręcisz je w kroku 12.
+Miniatury wszystkich części są w PDF.
 
-| Śruby | Szt. | Podkładki |
-|---|---|---|
-| M5x14 od góry | 10 | 2 |
-| M5x14 w środkowy słupek (Z2) | 2 | 2 |
-| M5x14 z łbem kulistym ISO 7380 z boku (Z1, Z3), klucz 3 mm | 4 | 2 |
 
-Zwykły łeb z boku nie zostawia miejsca na klucz: do przeciwnej ścianki jest 27,5 mm.
+## Wszystkie wydruki, ciąg dalszy
 
-## Krok 6. Gantry
-![](instrukcja/06_gantry.png)
+Miniatury wszystkich części są w PDF.
 
-**Uchwytów nie drukuj, dopóki nie zmierzysz belki.**
 
-1. Prawy uchwyt przykręć do wózka na sztywno, lewy lekko: M3x16 z 2–3 podkładkami, **najwyżej 4 mm w wózek**.
-2. Załóż rolki, wsuń belkę i ustaw ją równo między ściankami gniazd.
-3. Przesuń gantry kilka razy na całej długości i dopiero wtedy dokręć lewy uchwyt.
+## Przyrządy i wymiary, które ustawiają
 
-## Krok 7. FL
-![](instrukcja/07_FL.png)
 
-1. Koło na wał **piastą do silnika**. Dalsza krawędź koła 22,5 mm od czoła silnika. Dokręć wkręty teraz, potem nie ma dostępu. Tak samo dla wszystkich czterech silników.
-2. Silnik do FL: M3x12 z podkładką, 4 szt.
-3. Przyłóż FL z lewej, 33 mm za miejscem docelowym, i przesuń do przodu. Pod stopkę daj 1 mm podkładek.
-
-## Krok 8. T22
-![](instrukcja/08_t022.png)
-
-1. Na stole skręć rolkę z osią M5x40. Między widełkami jest 17,3 mm: rolka 12, dwie podkładki 1 mm i ok. 3 mm regulacji.
-2. Wsuń T22 od środka. Od góry 2 × M5x14 z 1 podkładką, w słupek 1 × M5x16 z łbem kulistym.
-
-## Krok 9. FR, T23, silnik FR
-![](instrukcja/09_FR.png)
-
-Kolejność jest ważna, bo części się zasłaniają:
-
-1. FR bez silnika: z prawej, 30 mm wyżej, opuść.
-2. T23 z rolką od środka. **Szparę przy słupku wypełnij podkładkami**, inaczej T23 ugina się pięć razy bardziej.
-3. Silnik FR z kołem od środka, 4 × M3x12 od dołu.
-
-| Śruby | Szt. | Podkładki |
-|---|---|---|
-| FR z zewnątrz, M5x14 | 3 | 2 |
-| FR od środka, M5x20 | 2 | 4 |
-| T23 w słupek, M5x12 | 2 | 1 |
-| T23 w profil Y, M5x14 | 1 | 2 |
-
-## Krok 10. Górne łożyska Z
-![](instrukcja/10_lozyska_Z.png)
-
-Wsuwaj od środka. Prawe (Z3) dopiero po T23, bo by je zablokowało. Dokręć lekko.
-
-## Krok 11. Ramiona Z
-![](instrukcja/11_ramiona_Z.png)
-
-1. Wklej kołki Ø5×20 w rowki ramion.
-2. Nakrętki Tr8: M5x30 z nakrętką, z przodu 1 podkładka, z tyłu 2.
-3. Ramię do wózka: M3x10 z 2 podkładkami, 4 szt. Dłuższa śruba uszkodzi wózek.
-
-## Krok 12. Śruby Tr8 i sprzęgła
-![](instrukcja/12_sruby_Tr8.png)
-
-1. Wsuń śrubę od góry przez łożysko i wkręć w nakrętkę. Potrzebujesz 41 cm wolnego miejsca nad łożyskiem.
-2. Załóż sprzęgło. **Koniec śruby ma stać na wale silnika**, sprzęgło nie niesie stołu.
-3. Zjedź ramieniem na dół i dokręć mocowanie silnika. Wjedź na górę i dokręć łożysko. Śruba nie może się wyginać.
-4. Koniec śruby wystaje ok. 1 mm nad łożysko.
-
-## Krok 13. Nóżki
-![](instrukcja/13_nozki.png)
-
-1. Połóż ramę na boku.
-2. Śrubę M5x45 włóż od spodu w `nozka_dolna` i zablokuj nakrętką od góry. Wklej wkładkę: guma 3 mm albo TPU 5 mm, 100% wypełnienia.
-3. W `nozka_gorna` wciśnij nakrętkę M5. Przykręć ją 4 × M5x16 z 2 podkładkami.
-4. Na śrubę nakręć drugą nakrętkę (kontrę) i wkręć stopę.
-5. Wypoziomuj trzema nóżkami, czwartą doprowadź do styku. Dokręć kontry. Zakres ok. 10 mm.
-
-## Krok 14. Tylne wsporniki
-![](instrukcja/14_RL_wsporniki.png)
-
-1. **Najpierw wciśnij nakrętki M5 od spodu:** po 2 w każdy wspornik. W nie wchodzą śruby blokady.
-2. Przykręć RL Z i RL W, potem RR Z i RR W: razem 16 × M5x14 z 2 podkładkami. Dociskaj najpierw do profilu Y.
-
-## Krok 15. Sanie z silnikiem
-![](instrukcja/15_sanie.png)
-
-1. Wciśnij nakrętki M5 naciągu w sanie. Przykręć silnik z kołem: M3x12, 4 szt.
-2. Wsuń sanie od przodu. Strzałka pokazuje przód.
-3. Od góry 4 × M5x35 z podkładką (blokada), od tyłu 2 × M5x45 (naciąg). Na razie luźno, wskaźnik na 0.
-4. Prawa strona (RR) tak samo.
-
-## Krok 16. Krańcówki i zderzaki
-![](instrukcja/16_krancowki.png)
-
-1. Uchwyt XY: 2 × M5x14 z 2 podkładkami w bok lewego profilu Y.
-2. Krańcówki: M2,5x16 z nakrętką, po 2.
-3. Cztery `zderzak_tyl_TPU` przyklej przy tylnych wspornikach.
-4. Prowadnica wiązki na górnej tylnej belce: 2 × M5x12, 1 podkładka.
-
-## Krok 17. Stół
-![](instrukcja/17_stol.png)
-
-1. Skręć ramę stołu narożnikami `Z_naroznik_stolu` na płaskim blacie: 8 × M5x12 z podkładką.
-2. Wklej kule w `Z_kula_*`. Przykręć je do ramy: po 1 × M5x12, a z drugiej strony szpilka docisku (krok 18).
-3. Opuść ramę z góry na trzy ramiona. Ma leżeć bez kołysania.
-4. Płyta grzewcza: 4 śruby M3 ze sprężynami. Tulejkę `tulejka_stolu` daj tylko w lewym przednim narożniku.
-
-## Krok 18. Docisk stołu
-![](instrukcja/18_docisk.png)
-
-1. **Przed opuszczeniem ramy:** szpilkę 65 mm wkręć w nakrętkę T na 4,5 mm i zablokuj podkładką i nakrętką w `Z_kula_*`.
-2. Po opuszczeniu ramy szpilka przechodzi przez ramię. Od dołu: sprężyna, podkładka, nakrętka samohamowna.
-3. Ściśnij sprężynę na wadze do **4 kg** i zmierz jej długość. Na taką długość ustaw wszystkie trzy.
-4. Szpilka M5 pasuje do sprężyny z otworem min. 5,5 mm. Do zielonej sprężyny narzędziowej 10×25 użyj M4 i ściśnij ją do 21 mm.
-
-## Krok 19. Głowica
-![](instrukcja/19_glowica.png)
-
-Najpierw przykręć dociski paska (M3x8 z łbem kulistym, 4 na docisk), potem dmuchawy. Mocowania głowicy i BLTouch zostają bez zmian.
-
-## Krok 20. Płaskowniki
-![](instrukcja/20_plaskowniki.png)
-
-Płaskownik stalowy 20×3, otwory Ø5,5. **Zmierz rozstaw na gotowej ramie, zanim wywiercisz drugi otwór.**
-
-| Płaskownik | Długość | Rozstaw otworów | Podkładki |
+| Wymiar ramy | Wartość | Przyrząd | Krok |
 |---|---|---|---|
-| Lewy, przy ramie | 679 mm | 659 mm | 4 pod łbem |
-| Lewy, na dystansie | 679 mm | 659 mm | 3 pod płaskownikiem, 1 pod łbem |
-| Prawy, przy ramie | 679 mm | 659 mm | 4 pod łbem |
-| Prawy, na dystansie | 653 mm | 633 mm | 3 pod płaskownikiem, 1 pod łbem |
-| Tył | 679 mm | 659 mm | 4 pod łbem |
+| Kąty naroży | 90° w trzech płaszczyznach | `narozny_3x90` ×4 | 1 |
+| Przekątna pierścienia | 749,5 mm, różnica do 0,5 | miara | 1 |
+| Przekątna boku | 815,7 mm, różnica do 0,5 | miara | 1 |
+| Górny do środkowego profilu, przód i tył | 100,00 mm | `wysokosc_X_100.00` ×2 | 2 |
+| Górny do środkowego profilu, boki | 118,50 mm | `wysokosc_Y_118.50` ×2 | 2 |
+| Lewy tylny słupek do środkowego | 205,2 mm | `wzorzec_slupka_205.2` **nowy** | 2 |
+| Koniec szyny Y do tylnego słupka | 31,5 mm | `wzorzec_konca_szyny_Y_31.5` **nowy** | 3 |
+| Szyna na środku profilu, też szyny Z | ±0,1 mm | `siodlo_szyny` ×2 | 3, 4 |
+| Rozstaw szyn Y | 510,1 mm | `rozstaw_szyn_A` i `_B` | 3 |
+| Dół szyn Z1 i Z3 / Z2 | 39,5 / 63 mm | `wzorzec_szyn_Z_400` | 4 |
+| Dalsza krawędź koła od silnika | 22,5 mm | `przymiar_kola_22.5` **nowy** | 7 |
+| Długość tulei rolek | 1,6 / 3,6 / 17,3 / 19,4 mm | `szablon_tulei` **nowy** | 6, 8, 9 |
+| Kula tylna od boku ramy stołu | 123,0 mm | `wzorzec_kuli_123.0` **nowy** | 17 |
 
-- Otwory: 30 mm od dołu ramy i 448 mm u góry. Prawy na dystansie ma przedni otwór na 405 mm, bo wyżej jest FR.
-- **Tylny:** od lewego słupka na dole do prawego u góry. Rogi zetnij równo z krawędzią słupka, inaczej zahaczą o płaskowniki boczne.
-- Załóż `zasilacz_dystans_20` (krok 22) przed tylnym płaskownikiem.
-- Dokręcaj, gdy przekątne ramy się zgadzają. Płaskownik utrwala też krzywiznę.
+**Bez przyrządu:** odległość słupków ustala długość profili 490 mm. Uchwyty elektroniki ustaw miarą, wystarczy ±1 mm. Otwory płaskowników wiercisz według gotowej ramy.
 
-## Krok 21. Pętla kabli stołu
-![](instrukcja/21_petla_stolu.png)
+**Najpierw sprawdź same przyrządy** suwmiarką i kątownikiem. Przenoszą błąd drukarki, na której powstały. Brak uzupełnij folią, nadmiar spiłuj.
 
-Oba uchwyty: 2 × M5x12 z 2 podkładkami. Ruchoma część kabli ma 350 mm. Przejedź ręką całe Z.
+`wzorzec_slupka_205.2` ma regulowany koniec: łeb śruby M5x16 z nakrętką w kieszeni i kontrą. Ustaw suwmiarką 205,2 mm i zablokuj kontrę. Śrubę i 2 nakrętki potem odzyskasz.
 
-## Krok 22. Uchwyty elektroniki
-![](instrukcja/22_elektronika_uchwyty.png)
 
-| Część | Śruby | Podkładki |
+
+# P. Druk krok po kroku
+
+
+
+
+## Druk na P2S: ustawienia
+
+Wszystkie części drukujesz na **Bambu Lab P2S** z dyszą 0,4 mm. Pole ma 256 × 256 × 256 mm i **mieszczą się w nim wszystkie części**. Długie listwy rozstawu szyn (292 mm) leżą po przekątnej.
+
+### Jak wydrukować płytę
+1. Otwórz w Bambu Studio plik `.3mf` bez „gcode” w nazwie. Części są ułożone, a ustawienia wpisane.
+2. Sprawdź dyszę 0,4 mm i płytę **Textured PEI**.
+3. Przypisz filament z projektu do swojej szpuli w AMS.
+4. Kliknij „Potnij płytę”, obejrzyj pierwszą warstwę i podpory, drukuj.
+
+### Ustawienia materiałów
+Temperatury są z profilu producenta dla P2S. Nie zmieniałem ich.
+
+| | PLA | ASA | TPU 95A |
+|---|---|---|---|
+| Profil filamentu | Generic PLA | Generic ASA | Generic TPU |
+| Dysza / stół | 220 / 55 °C | 260 / 90 °C | 240 / 35 °C |
+| Chłodzenie części | 100% | 10–80%, profil dobiera sam | 100% |
+| Drzwi i pokrywa | mogą być zamknięte; przy zatorach w dyszy uchyl drzwi | **zamknięte** | dowolnie |
+| Suszenie | zwykle niepotrzebne | 80 °C, 8 h | 65–75 °C, 12–18 h |
+| Brim | automatyczny | 5 mm | automatyczny |
+| Podawanie | AMS | AMS | **szpula zewnętrzna** |
+
+- **ASA od Bambu:** wybierz `Bambu ASA`. Ma wtedy dyszę 270 °C i stół 100 °C.
+- **ASA, przed startem:** nagrzewaj stół 15–20 minut z zamkniętymi drzwiami. P2S nie ma grzałki komory. Po druku poczekaj, aż stół ostygnie, zanim otworzysz drzwi. Zadbaj o wentylację.
+- **Klej:** na Textured PEI zwykle zbędny. Gdy róg się podnosi, daj cienką warstwę kleju w sztyfcie.
+- **TPU 95A nie wkładaj do AMS:** jest za miękkie. Wyjątkiem jest filament opisany „TPU for AMS”.
+- **AMS:** nie wiem, który masz wariant. Sprawdź nazwę na obudowie albo w Studio, bo od niej zależy suszenie w AMS. Jedna płyta to jeden materiał i kolor, więc nic nie idzie na przeładowanie.
+
+### Profile w `druk/profile`
+| Profil | Obrysy, wypełnienie | Do czego |
 |---|---|---|
-| OCTOPUS | 4 × M5x12 | 2 |
-| PI | 2 × M5x12 | 2 |
-| 5V | 2 × M5x14 | 1 pod łbem, 3 pod półką |
-| Zasilacz 24 V, PSU P | 2 × M5x14 | 1 |
-| Zasilacz 24 V, PSU L przez dystans | 2 × M5x30 | 1 |
-| Zasilacz 48 V, PSU P | 2 × M5x20 | 4 pod łbem, 3 pod uchwytem |
-| Zasilacz 48 V, PSU L przez dystans | 2 × M5x35 | 3 pod łbem, 3 pod uchwytem |
+| AWD PLA prototyp | 3, 15% | przymiarka |
+| AWD PLA przyrzady | 4, 40% | przyrządy do ramy |
+| AWD ASA konstrukcja | 6, 60% | mocowania |
+| AWD ASA gantry 70 | 6, 70% | uchwyty gantry |
+| AWD ASA lite 100 | 6, 100% | FR, T22, T23, ramiona Z |
+| AWD ASA lekkie 40 | 4, 40% | elektronika |
+| AWD PLA / ASA zacisk paska | 3 / 4, 100%, warstwa 0,12 | dociski, kliny, tuleje do próby |
 
-Trzy podkładki pod uchwytem robią 3 mm miejsca na tylny płaskownik.
+6 obrysów i min. 60% wypełnienia są z Twojej pracy, a obliczenia sztywności zakładają prawie pełny materiał. Dlatego nie zszedłem niżej w częściach nośnych.
 
-## Krok 23. Elektronika i kable
-![](instrukcja/23_elektronika.png)
+### Skąd te dane
+Pole, temperatury i suszenie: profile w zainstalowanym Bambu Studio 2.9 (wersja 02.09.00.74). Dysza do 300 °C, stół do 110 °C, obsługa ASA i zakaz TPU 95A w AMS: strony producenta, czytane z wyników wyszukiwarki 27.12.2026, bo same strony odrzuciły pobranie: bambulab.com/en/p2s/specs, wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide, bambulab.com/en-us/filament/asa.
 
-- Zasilacz stoi na półce uchwytu i trzyma go taśma lub rzep 20 mm. Nie zasłoń jego wentylatora.
-- Octopus: 4 × M3x8 w tulejki. Pi: 4 × M2,5x10. Płyta wentylatorów: 4 × M5x16 w nakrętki wsunięte w słupki tacy.
-- **Zmierz rezystancję zimnej grzałki stołu.** Poniżej 2,4 Ω potrzebny jest zewnętrzny moduł MOSFET i bezpiecznik 15 A, bo wyjście płyty ma 10 A.
-- Zworki 48 V sprawdź przed włączeniem: tylko gniazda 1, 2, 4 i 9.
-- **230 V:** zleć elektrykowi albo zrób zgodnie z przepisami. PE do zasilaczy, ramy i płyty stołu.
-- Lista wiązek i długości: `raport/ETAP_8_kable_elektronika.md`.
 
-## Krok 24. Paski
-![](instrukcja/24_paski.png)
 
-| Pętla | Wysokość środka paska | Droga |
+## Druk: kolejność płyt
+
+
+Najpierw PLA 1–7: to prototypy. **Zanim przejdziesz do ASA, prześlij mi swoje pomiary.** Poprawka w PLA kosztuje kilka godzin, a w ASA kilka dni.
+
+| Płyta | Zawartość | Szt. | Czas | Filament |
+|---|---|---|---|---|
+| PLA 1 | Szablony belki | 2 | 0:11 | 4 g |
+| PLA 2 | Zacisk paska | 6 | 0:45 | 8 g |
+| PLA 3 | Narożnik ramy, pierwszy z czterech | 1 | 4:50 | 138 g |
+| PLA 4 | Uchwyt krańcówek | 1 | 1:09 | 28 g |
+| PLA 5 | Mocowanie FL | 1 | 2:02 | 49 g |
+| PLA 6 | Komplet RL | 3 | 3:29 | 97 g |
+| PLA 7 | Uchwyty gantry | 2 | 3:29 | 100 g |
+| PLA 8 | Tuleje do próby | 26 | 0:48 | 5 g |
+| PLA 9 | Małe przymiary i szablon tulei | 6 | 5:31 | 142 g |
+| PLA 10 | Narożniki ramy, pozostałe 3 | 3 | 14:30 | 412 g |
+| PLA 11 | Wzorce wysokości i siodła | 6 | 10:05 | 279 g |
+| PLA 12 | Listwy rozstawu szyn, po przekątnej | 2 | 5:44 | 152 g |
+| ASA 1 | Sanie, sprawdzenie skurczu | 2 | 3:52 | 77 g |
+| ASA 2 | Silniki Z1 i Z3 | 2 | 17:15 | 391 g |
+| ASA 3 | Silnik Z2, łożyska Z | 4 | 12:13 | 272 g |
+| ASA 4 | Uchwyty gantry, po pomiarze belki | 2 | 6:10 | 128 g |
+| ASA 5 | Przód XY lity: FR, T22, T23 | 3 | 5:38 | 144 g |
+| ASA 6 | FL, krańcówki, narożniki stołu | 6 | 7:01 | 150 g |
+| ASA 7 | Ramiona Z i gniazda kul, lite | 6 | 11:50 | 354 g |
+| ASA 8 | Nóżki | 8 | 6:54 | 141 g |
+| ASA 9 | Tylne wsporniki RL i RR | 4 | 10:13 | 212 g |
+| ASA 10 | Zacisk paska i podkładki | 40 | 1:26 | 14 g |
+| ASA 11 | Kable | 33 | 3:41 | 87 g |
+| ASA 12 | Uchwyty zasilaczy | 6 | 15:17 | 341 g |
+| ASA 13 | Płyta wentylatorów, Pi, półka 5 V | 3 | 4:40 | 114 g |
+| ASA 14 | Taca Octopus | 1 | 6:57 | 169 g |
+| TPU 1 | Wkładki nóżek i zderzaki | 8 | 2:18 | 32 g |
+
+
+Czas i masa pochodzą z cięcia w Bambu Studio.
+
+| Materiał | Sztuk | Czas | Zużycie | Kup |
+|---|---|---|---|---|
+| PLA | 59 | 53 h | 1,4 kg | 2 kg |
+| ASA | 120 | 113 h | 2,6 kg | 3,1 kg |
+| TPU | 8 | 2 h | 32 g | najmniejsza szpula |
+
+
+
+
+## PLA 1 i PLA 2
+
+### PLA 1. Szablony belki
+
+![](instrukcja/druk/A1_1.png)
+
+
+
+**Plik:** `PLA_1_Szablony_belki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 0:11. **Filament:** 4 g.
+
+**Ustawienia:** warstwa 0,2 mm, 3 obrysy, wypełnienie 15%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `szablon_belki_lewy`, `szablon_belki_prawy`
+
+**Sprawdź:** Przyłóż rantami do końca i boku belki, z obu stron. Zapisz odczyt środka każdego otworu. Długość belki: zaznacz z obu stron kreskę 50 mm, zmierz odległość kresek i dodaj 100 mm.
+
+**Dalej:** Masz 4 odczyty i długość.
+
+
+### PLA 2. Zacisk paska
+
+![](instrukcja/druk/A2_1.png)
+
+
+
+**Plik:** `PLA_2_Zacisk_paska.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 6. **Czas:** 0:45. **Filament:** 8 g.
+
+**Ustawienia:** warstwa 0,12 mm, 3 obrysy, wypełnienie 100%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `docisk_lewy`, `docisk_prawy`, `klin_paska` ×4
+
+**Sprawdź:** Przykręć docisk do płyty głowicy, włóż pasek zębami w rowki i wsuń klin. Zapisz, czy zęby pasują i czy M3 trafia w tulejki.
+
+**Dalej:** Pasek nie wysuwa się przy mocnym pociągnięciu ręką.
+
+
+
+## PLA 3 i PLA 4
+
+### PLA 3. Narożnik ramy, pierwszy z czterech
+
+![](instrukcja/druk/A3_1.png)
+
+
+
+**Plik:** `PLA_3_Naroznik_ramy.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 1. **Czas:** 4:50. **Filament:** 138 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `narozny_3x90`
+
+**Sprawdź:** Zmierz kątownikiem stalowym szczelinę na 100 mm w każdej z 3 płaszczyzn.
+
+**Dalej:** Szczelina najwyżej 0,1 mm. Ten narożnik zostaje jako przyrząd.
+
+
+### PLA 4. Uchwyt krańcówek
+
+![](instrukcja/druk/A4_1.png)
+
+
+
+**Plik:** `PLA_4_Uchwyt_krancowek.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 1. **Czas:** 1:09. **Filament:** 28 g.
+
+**Ustawienia:** warstwa 0,2 mm, 3 obrysy, wypełnienie 15%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `uchwyt_krancowek_XY`
+
+**Sprawdź:** Załóż na lewy profil Y z krańcówkami. Zapisz rozstaw ich otworów (założyłem 9,5 mm).
+
+**Dalej:** Obie krańcówki klikają.
+
+
+
+## PLA 5 i PLA 6
+
+### PLA 5. Mocowanie FL
+
+![](instrukcja/druk/A5_1.png)
+
+
+
+**Plik:** `PLA_5_FL_mocowanie.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 1. **Czas:** 2:02. **Filament:** 49 g.
+
+**Ustawienia:** warstwa 0,2 mm, 3 obrysy, wypełnienie 15%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `FL_mocowanie`
+
+**Sprawdź:** Załóż na lewy przedni róg ramy z silnikiem. Zapisz luz na profilu, przejście M5 i dojście klucza.
+
+**Dalej:** Część leży płasko, silnik wchodzi.
+
+
+### PLA 6. Komplet RL
+
+![](instrukcja/druk/A6_1.png)
+
+
+
+**Plik:** `PLA_6_Komplet_RL.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 3. **Czas:** 3:29. **Filament:** 97 g.
+
+**Ustawienia:** warstwa 0,2 mm, 3 obrysy, wypełnienie 15%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `RL_sanie`, `RL_wspornik_zewn`, `RL_wspornik_wewn`
+
+**Sprawdź:** Załóż na lewy tylny róg i przesuń sanie. Sprawdź gniazda nakrętek M5 i wysokość koła względem paska.
+
+**Dalej:** Sanie chodzą równo na całej podziałce.
+
+
+
+## PLA 7 i PLA 8
+
+### PLA 7. Uchwyty gantry
+
+![](instrukcja/druk/A7_1.png)
+
+
+
+**Plik:** `PLA_7_Uchwyty_gantry_po_szablonie_belki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 3:29. **Filament:** 100 g.
+
+**Ustawienia:** warstwa 0,2 mm, 3 obrysy, wypełnienie 15%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `uchwyt_gantry_lewy_v2`, `uchwyt_gantry_prawy_v2`
+
+**Sprawdź:** **Dopiero po pomiarze belki.** Załóż na wózki z belką i rolkami. Zapisz luz belki, trafienie M5 i wysokość rolek.
+
+**Dalej:** Nic nie trzeba dociskać siłą.
+
+
+### PLA 8. Tuleje do próby
+
+![](instrukcja/druk/A8_1.png)
+
+
+
+**Plik:** `PLA_8_Tuleje_do_proby.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 26. **Czas:** 0:48. **Filament:** 5 g.
+
+**Ustawienia:** warstwa 0,12 mm, 3 obrysy, wypełnienie 100%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `tuleja_1_6` ×4, `tuleja_3_6` ×2, `tuleja_17_3` ×2, `tuleja_19_4` ×2, `tuleja_1_6_plus` ×2, `tuleja_1_6_minus` ×2, `tuleja_3_6_plus` ×2, `tuleja_3_6_minus` ×2, `tuleja_17_3_plus` ×2, `tuleja_17_3_minus` ×2, `tuleja_19_4_plus` ×2, `tuleja_19_4_minus` ×2
+
+**Sprawdź:** Złóż stosy z rozdziału „Tuleje rolek” w uchwytach z płyty 7.
+
+**Dalej:** Rolki kręcą się bez luzu góra–dół. Wtedy tnij rurkę.
+
+
+
+## PLA 9 i PLA 10
+
+### PLA 9. Małe przymiary i szablon tulei
+
+![](instrukcja/druk/A9_1.png)
+
+
+
+**Plik:** `PLA_9_Male_przymiary_i_szablon_tulei.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 6. **Czas:** 5:31. **Filament:** 142 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `wzorzec_szyn_Z_400`, `przymiar_kola_22.5`, `wzorzec_konca_szyny_Y_31.5`, `szablon_tulei`, `wzorzec_kuli_123.0`, `wzorzec_slupka_205.2`
+
+**Sprawdź:** Suwmiarką: 39,5 i 63,0; 22,5; 31,5; 123,0 mm. Otwory szablonu tulei: 1,6 / 3,6 / 17,3 / 19,4 głębokości.
+
+**Dalej:** Odchyłka najwyżej 0,1 mm. Kroki 2, 3, 4, 7, 17.
+
+
+### PLA 10. Narożniki ramy, pozostałe 3
+
+![](instrukcja/druk/A10_1.png)
+
+
+
+**Plik:** `PLA_10_Narozniki_ramy_pozostale_3.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 3. **Czas:** 14:30. **Filament:** 412 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `narozny_3x90` ×3
+
+**Sprawdź:** Kątownik, jak przy pierwszym narożniku.
+
+**Dalej:** Komplet 4 szt. do kroku 1.
+
+
+
+## PLA 11 i PLA 12
+
+### PLA 11. Wzorce wysokości i siodła
+
+![](instrukcja/druk/A11_1.png)
+
+
+
+**Plik:** `PLA_11_Wzorce_wysokosci_i_siodla.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 6. **Czas:** 10:05. **Filament:** 279 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `wysokosc_X_100.00` ×2, `wysokosc_Y_118.50` ×2, `siodlo_szyny` ×2
+
+**Sprawdź:** Suwmiarką: 100,00 i 118,50 mm. Obie sztuki każdej pary muszą być równe.
+
+**Dalej:** Różnica w parze najwyżej 0,05 mm. Kroki 2, 3 i 4.
+
+
+### PLA 12. Listwy rozstawu szyn, po przekątnej
+
+![](instrukcja/druk/A12_1.png)
+
+
+
+**Plik:** `PLA_12_Listwy_rozstawu_szyn_po_przekatnej.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 5:44. **Filament:** 152 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `rozstaw_szyn_A`, `rozstaw_szyn_B`
+
+**Sprawdź:** Skręć obie listwy i zmierz rozstaw: 510,1 mm.
+
+**Dalej:** Odchyłka najwyżej 0,1 mm. Krok 3.
+
+
+
+## ASA 1 i ASA 2
+
+### ASA 1. Sanie, sprawdzenie skurczu
+
+![](instrukcja/druk/B1_1.png)
+
+
+
+**Plik:** `ASA_1_Sanie_sprawdzenie_skurczu.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 3:52. **Filament:** 77 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `RL_sanie`, `RR_sanie`
+
+**Sprawdź:** **Kalibracja skurczu.** Po ostygnięciu zmierz długość sań: model ma 92,8 mm. Skurcz w % = zmierzone / 92,8 × 100. Wpisz go w ustawieniach filamentu jako „Skurcz” i potnij resztę płyt od nowa.
+
+**Dalej:** Sanie wchodzą we wspornik i nakrętka M5 w gniazdo. Krok 15.
+
+
+### ASA 2. Silniki Z1 i Z3
+
+![](instrukcja/druk/B2_1.png)
+
+
+
+**Plik:** `ASA_2_Silniki_Z1_i_Z3.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 17:15. **Filament:** 391 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `Z_silnik_lewy`, `Z_silnik_prawy`
+
+**Sprawdź:** Silnik ma wejść w gniazdo, M5 przechodzi bez wiercenia.
+
+**Dalej:** Krok 5.
+
+
+
+## ASA 3 i ASA 4
+
+### ASA 3. Silnik Z2, łożyska Z
+
+![](instrukcja/druk/B3_1.png)
+
+
+
+**Plik:** `ASA_3_Silnik_Z2_lozyska_Z.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 4. **Czas:** 12:13. **Filament:** 272 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `Z_silnik_tyl`, `Z_lozysko_lewe`, `Z_lozysko_prawe`, `Z_lozysko_tyl`
+
+**Sprawdź:** Łożysko 608 wciska się mocnym naciskiem dłoni.
+
+**Dalej:** Kroki 5 i 10.
+
+
+### ASA 4. Uchwyty gantry, po pomiarze belki
+
+![](instrukcja/druk/B4_1.png)
+
+
+
+**Plik:** `ASA_4_Uchwyty_gantry_po_pomiarze_belki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 2. **Czas:** 6:10. **Filament:** 128 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 70%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `uchwyt_gantry_lewy_v2`, `uchwyt_gantry_prawy_v2`
+
+**Sprawdź:** **Tylko po pomiarze belki i próbie płyty PLA 7.** Zmierz widełki: 34,95 z lewej, 34,90 z prawej.
+
+**Dalej:** Belka wchodzi z równym luzem. Krok 6.
+
+
+
+## ASA 5 i ASA 6
+
+### ASA 5. Przód XY lity: FR, T22, T23
+
+![](instrukcja/druk/B5_1.png)
+
+
+
+**Plik:** `ASA_5_Przod_XY_lity_FR_T22_T23.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 3. **Czas:** 5:38. **Filament:** 144 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 100%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `FR_mocowanie`, `t022_blok`, `t023_blok`
+
+**Sprawdź:** Zmierz widełki T22 i T23: 17,3 mm.
+
+**Dalej:** Stos z tulejami wchodzi bez rozpychania. Kroki 8 i 9.
+
+
+### ASA 6. FL, krańcówki, narożniki stołu
+
+![](instrukcja/druk/B6_1.png)
+
+
+
+**Plik:** `ASA_6_FL_krancowki_narozniki_stolu.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 6. **Czas:** 7:01. **Filament:** 150 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `FL_mocowanie`, `uchwyt_krancowek_XY`, `Z_naroznik_stolu` ×4
+
+**Sprawdź:** Przymiarka jak płyty PLA 4 i 5.
+
+**Dalej:** Kroki 7, 16 i 17.
+
+
+
+## ASA 7 i ASA 8
+
+### ASA 7. Ramiona Z i gniazda kul, lite
+
+![](instrukcja/druk/B7_1.png)
+
+
+
+**Plik:** `ASA_7_Ramiona_Z_i_gniazda_kul_lite.3mf`
+
+**Płyt w pliku:** 2. **Sztuk:** 6. **Czas:** 11:50. **Filament:** 354 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 100%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `Z_ramie_lewe_400`, `Z_ramie_prawe_400`, `Z_ramie_tyl_400`, `Z_kula_lewa`, `Z_kula_prawa`, `Z_kula_tyl`
+
+**Sprawdź:** Kołek Ø5 i kula Ø10 wchodzą w gniazda na lekki wcisk.
+
+**Dalej:** Kroki 11 i 17.
+
+
+### ASA 8. Nóżki
+
+![](instrukcja/druk/B8_1.png)
+
+
+
+**Plik:** `ASA_8_Nozki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 8. **Czas:** 6:54. **Filament:** 141 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `nozka_gorna` ×4, `nozka_dolna` ×4
+
+**Sprawdź:** Nakrętka M5 wchodzi w gniazdo.
+
+**Dalej:** Krok 13.
+
+
+
+## ASA 9 i ASA 10
+
+### ASA 9. Tylne wsporniki RL i RR
+
+![](instrukcja/druk/B9_1.png)
+
+
+
+**Plik:** `ASA_9_Tylne_wsporniki_RL_i_RR.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 4. **Czas:** 10:13. **Filament:** 212 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 60%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `RL_wspornik_zewn`, `RL_wspornik_wewn`, `RR_wspornik_zewn`, `RR_wspornik_wewn`
+
+**Sprawdź:** Przesuń sanie z płyty ASA 1 po wsporniku.
+
+**Dalej:** Krok 14.
+
+
+### ASA 10. Zacisk paska i podkładki
+
+![](instrukcja/druk/B10_1.png)
+
+
+
+**Plik:** `ASA_10_Zacisk_paska_i_podkladki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 40. **Czas:** 1:26. **Filament:** 14 g.
+
+**Ustawienia:** warstwa 0,12 mm, 4 obrysy, wypełnienie 100%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `docisk_lewy`, `docisk_prawy`, `klin_paska` ×4, `zderzak_przod` ×2, `tulejka_stolu`, `plytka_ADXL`, `podkladka_M5_0_4` ×10, `podkladka_M5_0_6` ×10, `podkladka_M5_1_0` ×10
+
+**Sprawdź:** Pasek w rowkach docisku. Podkładki zmierz i posortuj.
+
+**Dalej:** Kroki 3, 18, 19 i 24.
+
+
+
+## ASA 11 i ASA 12
+
+### ASA 11. Kable
+
+![](instrukcja/druk/B11_1.png)
+
+
+
+**Plik:** `ASA_11_Kable.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 33. **Czas:** 3:41. **Filament:** 87 g.
+
+**Ustawienia:** warstwa 0,2 mm, 6 obrysów, wypełnienie 100%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `prowadnica_wiazki_PTFE`, `stol_petla_staly`, `stol_petla_ruchomy`, `wiazka_glowica`, `kotwa_opaski` ×25, `oslona_rowka_200` ×4
+
+**Sprawdź:** Prowadnica wchodzi na profil, a kotwica w rowek.
+
+**Dalej:** Kroki 16, 21 i 23.
+
+
+### ASA 12. Uchwyty zasilaczy
+
+![](instrukcja/druk/B12_1.png)
+
+
+
+**Plik:** `ASA_12_Uchwyty_zasilaczy.3mf`
+
+**Płyt w pliku:** 2. **Sztuk:** 6. **Czas:** 15:17. **Filament:** 341 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `zasilacz_wspornik_L` ×2, `zasilacz_wspornik_P` ×2, `zasilacz_dystans_20` ×2
+
+**Sprawdź:** Przymierz do swoich zasilaczy. Ich wymiary to mój szacunek.
+
+**Dalej:** Krok 22.
+
+
+
+## ASA 13 i ASA 14
+
+### ASA 13. Płyta wentylatorów, Pi, półka 5 V
+
+![](instrukcja/druk/B13_1.png)
+
+
+
+**Plik:** `ASA_13_Plyta_wentylatorow_Pi_polka_5_V.3mf`
+
+**Płyt w pliku:** 2. **Sztuk:** 3. **Czas:** 4:40. **Filament:** 114 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `wentylatory_4x4010`, `plytka_Raspberry_Pi4`, `zasilacz_5V_polka`
+
+**Sprawdź:** Przymierz Raspberry Pi i wentylatory 4010.
+
+**Dalej:** Kroki 22 i 23.
+
+
+### ASA 14. Taca Octopus
+
+![](instrukcja/druk/B14_1.png)
+
+
+
+**Plik:** `ASA_14_Taca_Octopus.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 1. **Czas:** 6:57. **Filament:** 169 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 40%.
+
+**Podpory:** niebieskie na rysunku.
+
+
+
+**Części:** `taca_Octopus_Max_EZ`
+
+**Sprawdź:** Przymierz płytę Octopus.
+
+**Dalej:** Krok 22.
+
+
+
+## TPU 1
+
+### TPU 1. Wkładki nóżek i zderzaki
+
+![](instrukcja/druk/C1_1.png)
+
+
+
+**Plik:** `TPU_1_Wkladki_nozek_i_zderzaki.3mf`
+
+**Płyt w pliku:** 1. **Sztuk:** 8. **Czas:** 2:18. **Filament:** 32 g.
+
+**Ustawienia:** warstwa 0,2 mm, 4 obrysy, wypełnienie 100%.
+
+**Podpory:** brak.
+
+
+
+**Części:** `nozka_wkladka_TPU` ×4, `zderzak_tyl_TPU` ×4
+
+**Sprawdź:** Wkładka ma się uginać pod palcem.
+
+**Dalej:** Kroki 13 i 16.
+
+
+
+# A. Rama i szyny
+
+
+
+
+## 1a. Dolny pierścień i słupki
+
+Potrzebne: 4 profile 490 mm, 4 profile 620 mm, kątowniki z obecnej ramy, klucz 4 mm.
+
+![](instrukcja/01a.png)
+
+Połącz profile ze słupkami na płaskim blacie. Kątowniki dokręć **lekko**.
+
+
+## 1b. Narożniki ustawiają kąty
+
+Potrzebne: 4 × `narozny_3x90`, M5 i nakrętki T z zapasu, wrócą do pudełka, klucz 4 mm.
+
+![](instrukcja/01b.png)
+
+Załóż cztery narożniki od zewnątrz i przykręć je do profili.
+
+
+## 1c. Przekątne pierścienia
+
+Potrzebne: miara 1 m.
+
+![](instrukcja/01c.png)
+
+Obie przekątne mają mieć **749,5 mm**. Liczy się różnica: najwyżej 0,5 mm. Popraw ściskiem po dłuższej.
+
+
+## 1d. Górny pierścień i boki
+
+Potrzebne: 4 × `narozny_3x90` (te same), 4 profile 490 mm, kątowniki, klucz 4 mm.
+
+![](instrukcja/01d.png)
+
+Przełóż narożniki na górę i powtórz pomiar. Potem zmierz przekątne czterech boków: **815,7 mm**, różnica do 0,5 mm.
+
+> **Uwaga:** Kątowniki dokręć na krzyż dopiero teraz.
+
+
+## 2a. Profile środkowe, przód i tył
+
+Potrzebne: 2 × `wysokosc_X_100.00`, 2 profile 490 mm, kątowniki, klucz 4 mm.
+
+![](instrukcja/02a.png)
+
+Wstaw wzorzec między górny a środkowy profil przy obu słupkach. Dociśnij i dokręć.
+
+
+## 2b. Profile środkowe, boki
+
+Potrzebne: 2 × `wysokosc_Y_118.50`, 2 profile 490 mm, kątowniki, klucz 4 mm.
+
+![](instrukcja/02b.png)
+
+Tak samo po bokach, ale wzorcem **118,50**. Te profile wypadają niżej niż w starej ramie.
+
+
+## 2c. Słupek środkowy z tyłu
+
+Potrzebne: 1 × `wzorzec_slupka_205.2`, profil 500 mm, kątowniki, klucz 4 mm.
+
+![](instrukcja/02c.png)
+
+Słupek stoi **przed** tylnym profilem. Wzorzec włóż na dole, potem na górze.
+
+
+## 3a. Lewa szyna Y: baza
+
+Potrzebne: 1 × `wzorzec_konca_szyny_Y_31.5` (wzorzec 31,5), 2 × `siodlo_szyny`, szyna MGN15 400 mm, śruby M3x10 z obecnej, nakrętki T M3, klucz 2,5 mm.
+
+![](instrukcja/03a.png)
+
+Ustaw koniec szyny wzorcem, a środek siodłami. Dokręcaj **od środka na zewnątrz** i przesuwaj siodła razem z kluczem.
+
+
+## 3b. Prawa szyna Y
+
+Potrzebne: 1 × `rozstaw_szyn_A` (rozstaw A), 1 × `rozstaw_szyn_B` (rozstaw B), szyna MGN15 400 mm, śruby M3 i nakrętki T M3, klucz 2,5 mm.
+
+![](instrukcja/03b.png)
+
+Skręć obie listwy w jedną. Ma wejść **bez siły** z przodu, w środku i z tyłu. Wtedy dokręć szynę.
+
+
+## 3c. Zderzaki przednie
+
+Potrzebne: 2 × `zderzak_przod`, 2 × M3x16 niski łeb, 2 × nakrętka T M3, klucz 2 mm.
+
+![](instrukcja/03c.png)
+
+Załóż po jednym za przednim końcem każdej szyny.
+
+> **Uwaga:** Zrób to teraz. Potem zasłonią je mocowania FL i FR.
+
+
+## 4a. Szyny Z z przodu
+
+Potrzebne: 1 × `wzorzec_szyn_Z_400` (klocek 39,5 / 63), 1 × `siodlo_szyny`, 2 szyny MGN15 400 mm, śruby M3, nakrętki T M3, klucz 2,5 mm.
+
+![](instrukcja/04a.png)
+
+Rama stoi na płaskim blacie, **bez nóżek**. Klocek leży na dolnym profilu wysokością 39,5 mm, a szyna stoi na nim. Siodło ustawia ją na środku słupka.
+
+
+## 4b. Szyna Z z tyłu
+
+Potrzebne: 1 × `wzorzec_szyn_Z_400` (klocek 39,5 / 63), 1 × `siodlo_szyny`, szyna MGN15 400 mm, śruby M3, nakrętki T M3, klucz 2,5 mm.
+
+![](instrukcja/04b.png)
+
+Teraz klocek stoi **na blacie** wysokością 63 mm. Dokręć szynę i wyjmij klocek.
+
+
+# B. Oś Z: silniki
+
+
+
+
+## 5a. Silniki do mocowań
+
+Potrzebne: 1 × `Z_silnik_lewy` (Z1), 1 × `Z_silnik_tyl` (Z2), 1 × `Z_silnik_prawy` (Z3), 12 × M3x10 (podkładki: 1), klucz 2,5 mm.
+
+![](instrukcja/05a.png)
+
+Po 4 śruby na silnik. Tak samo Z1, Z2 i Z3.
+
+
+## 5b. Z1 i Z3 do ramy
+
+Potrzebne: 8 × M5x14 (podkładki: 2), 4 × M5x14 łeb kulisty (podkładki: 2), 12 × nakrętka T M5, klucz 4 mm, klucz 3 mm.
+
+![](instrukcja/05b.png)
+
+Wsuń od środka ramy i opuść na profil. Śruby **lekko**: dokręcisz je w kroku 12.
+
+> **Uwaga:** Z boku tylko łeb kulisty. Na zwykły łeb z kluczem brakuje miejsca.
+
+
+## 5c. Z2 z tyłu
+
+Potrzebne: 4 × M5x14 (podkładki: 2), 4 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/05c.png)
+
+2 śruby od góry i 2 od przodu. Też lekko.
+
+
+# C. Napęd XY: gantry i przód
+
+
+
+
+## Tuleje rolek: jak dociąć
+
+
+Tuleje trzymają rolki na wysokości paska. Finalne zrób z **rurki Ø5×7 z aluminium albo mosiądzu** (zewnątrz 7, w środku 5–5,2 mm). Drukowane służą tylko do przymiarki.
+
+| Miejsce | Między widełkami | Stos od dołu |
 |---|---|---|
-| **A, dolna** | ok. 516 mm | zacisk → rolka tył-lewa → RL → T22 → FR → rolka przód-prawa → zacisk |
-| **B, górna** | ok. 533 mm | zacisk → rolka tył-prawa → RR → T23 → FL → rolka przód-lewa → zacisk |
+| T22, T23 | 17,3 | podkładka 1, **tuleja 1,6**, rolka 12, **tuleja 1,6**, podkładka 1 |
+| G1, lewy uchwyt, tył | 34,95 | podkładka 1, rolka 13,5, **tuleja 19,4**, podkładka 1 |
+| G2, lewy uchwyt, przód | 34,95 | podkładka 1, **tuleja 17,3**, rolka 12, **tuleja 3,6**, podkładka 1 |
+| G3, prawy uchwyt, tył | 34,90 | podkładka 1, **tuleja 19,4**, rolka 13,5, podkładka 1 |
+| G4, prawy uchwyt, przód | 34,90 | podkładka 1, **tuleja 3,6**, rolka 12, **tuleja 17,3**, podkładka 1 |
 
-- **Zęby** są po stronie kół silników, T22, T23 i przednich rolek gantry. **Grzbiet** opiera się o tylne rolki gantry. W zacisku zęby patrzą do przodu.
-- **Sprawdź u siebie rolki gantry.** W modelu tylne rolki są zębate, a przednie gładkie, czyli odwrotnie, niż wynika z biegu paska. Nie wiem, jak jest na maszynie. Jeśli tak samo, przy okazji wymiany załóż gładką z tyłu, a zębatą z przodu, o ile pasują szerokością i średnicą.
-- Pasek ma biec na jednej wysokości ±0,3 mm. Koryguj podkładkami rolek T22 i T23.
-- Odcinek od koła do gantry ma być równoległy do szyny: odległość z przodu i z tyłu różni się najwyżej o 0,3 mm. Silnik ma ±2 mm luzu w X.
-- Zakładanie końców: rozdział S3. Potem naciąg: rozdział S1.
+Potrzebujesz: 1,6 mm ×4, 3,6 mm ×2, 17,3 mm ×2, 19,4 mm ×2 i 12 podkładek M5 1 mm. Rurki schodzi 9 cm, z cięciem 10 cm. FL, FR, RL i RR mają koło na wale silnika, więc tulei nie mają.
 
-## Krok 25. Pierwsze uruchomienie
-Trzymaj rękę na wyłączniku.
+### Jak zrobić
+1. Utnij rurkę ok. 0,5 mm dłuższą.
+2. Włóż ją w otwór `szablon_tulei` z właściwym wymiarem i spiłuj do równa z górą. Zdejmij zadziory.
+3. Sprawdź suwmiarką. Dopuść ±0,1 mm.
+4. Ułóż tuleje w szablonie. Służy też jako tacka przy składaniu.
 
-1. Przesuń gantry i stół ręką do końców. Nic nie może ocierać.
+### Jeśli rolka ma inną wysokość
+- Zmierz jej wewnętrzny pierścień: **H**.
+- T22 i T23: każda tuleja ma mieć (17,3 − **H** − 2) / 2.
+- Uchwyty gantry: długą tuleję zostaw. O różnicę zmień krótką albo podkładkę po drugiej stronie rolki.
+- Jeśli podkładka Ø10 ociera o zewnętrzny pierścień, daj między nią a rolkę krótki pierścień z rurki Ø7.
+- Pasek nadal o 0,2 mm za wysoko lub za nisko: `tuleja_*_plus` i `_minus` to te same tuleje dłuższe i krótsze o 0,2 mm. Zamieniaj je parami.
+
+### Dlaczego metal i dlaczego 0,5 Nm
+Oś dokręcona 0,5 Nm ściska stos siłą ok. 500 N. Na tulei z ASA daje to 29 MPa, a ASA pełznie już od 2–3 MPa. Po kilku dniach rolka miałaby luz. Metal tego nie zauważy. Podkładka metalowa rozkłada nacisk na wydruku. Kleju do gwintów nie używaj przy ASA, bo może pękać.
+
+
+
+## 6a. Tuleje i rolki, lewy uchwyt
+
+Potrzebne: 1 × `uchwyt_gantry_lewy_v2` (lewy uchwyt), 2 rolki i 4 podkładki, 1 × `tuleja_19_4` (19,4), 1 × `tuleja_17_3` (17,3), 1 × `tuleja_3_6` (3,6), osie: obecne M5x50, klucz 4 mm.
+
+![](instrukcja/06a.png)
+
+**G1, tył**, od dołu: podkładka, rolka 13,5, tuleja 19,4, podkładka. **G2, przód**, od dołu: podkładka, tuleja 17,3, rolka 12, tuleja 3,6, podkładka.
+
+> **Uwaga:** Najpierw zmierz belkę i rolki. Jeśli rolka ma inną wysokość, patrz „Tuleje: jak dociąć”.
+
+
+## 6b. Tuleje i rolki, prawy uchwyt
+
+Potrzebne: 1 × `uchwyt_gantry_prawy_v2` (prawy uchwyt), 2 rolki i 4 podkładki, 1 × `tuleja_19_4` (19,4), 1 × `tuleja_17_3` (17,3), 1 × `tuleja_3_6` (3,6), osie M5x55, albo obecne M5x50, klucz 4 mm.
+
+![](instrukcja/06b.png)
+
+**G3, tył**, od dołu: podkładka, tuleja 19,4, rolka 13,5, podkładka. **G4, przód**, od dołu: podkładka, tuleja 3,6, rolka 12, tuleja 17,3, podkładka.
+
+> **Uwaga:** Kolejność jest odwrotna niż z lewej. Osie dokręć 0,5 Nm.
+
+
+## 6c. Uchwyty na wózki
+
+Potrzebne: 4 × M3x16 (podkładki: 2–3), prawy uchwyt: obecne śruby M3, klucz 2,5 mm.
+
+![](instrukcja/06c.png)
+
+Najpierw prawy uchwyt, na sztywno. Lewy na razie lekko.
+
+> **Uwaga:** Śruba może wejść w wózek najwyżej 4 mm. Dłuższa go zniszczy.
+
+
+## 6d. Belka z szyną X
+
+Potrzebne: belka karbonowa z szyną X, obecne śruby przelotowe M5, klucz 4 mm.
+
+![](instrukcja/06d.png)
+
+Wsuń belkę i zostaw równy luz z obu końców. Przesuń gantry kilka razy na całej długości i **dopiero wtedy** dokręć lewy uchwyt.
+
+
+## 7a. Koła na wały silników XY
+
+Potrzebne: 1 × `przymiar_kola_22.5` (przymiar koła), 4 silniki XY, 4 koła GT2 20T, klucz do wkrętów koła.
+
+![](instrukcja/07a_ok.png)
+![](instrukcja/07a_zle.png)
+
+Koło nałóż **piastą do silnika**. Postaw przymiar na czole silnika i dosuń koło do jego wargi. Dokręć wkręty.
+
+> **Uwaga:** Zrób to dla wszystkich czterech silników. Po montażu nie ma dojścia do wkrętów.
+
+
+## 7b. Silnik do FL
+
+Potrzebne: 1 × `FL_mocowanie` (FL), 4 × M3x12 (podkładki: 1), klucz 2,5 mm.
+
+![](instrukcja/07b.png)
+
+Wał w dół, śruby od dołu.
+
+
+## 7c. FL na ramę
+
+Potrzebne: 2 × M5x14 (podkładki: 1), 4 × M5x16 (podkładki: 2), 6 × nakrętka T M5, 1 × `podkladka_M5_1_0` (pod stopkę), klucz 4 mm.
+
+![](instrukcja/07c.png)
+
+Przyłóż z lewej, 33 mm za miejscem docelowym, i przesuń do przodu. Pod stopkę daj 1 mm podkładek.
+
+
+## 8a. Rolka T22 na stole
+
+Potrzebne: 1 × `t022_blok` (T22), 2 × `tuleja_1_6` (1,6), 1 × M5x40, 2 × podkładka M5, 1 × nakrętka M5, klucz 4 mm.
+
+![](instrukcja/08a.png)
+
+Od dołu: podkładka, tuleja 1,6, rolka 12, tuleja 1,6, podkładka. Rolka ma się kręcić, ale nie latać w górę i w dół.
+
+> **Uwaga:** Oś tylko 0,5 Nm.
+
+
+## 8b. T22 na ramę
+
+Potrzebne: 2 × M5x14 (podkładki: 1), 1 × M5x16 łeb kulisty, 3 × nakrętka T M5, klucz 4 mm, klucz 3 mm.
+
+![](instrukcja/08b.png)
+
+Wsuń od środka drukarki. Dwie śruby od góry, jedna w słupek.
+
+
+## 9a. FR bez silnika
+
+Potrzebne: 1 × `FR_mocowanie` (FR), 3 × M5x14 (podkładki: 2), 2 × M5x20 (podkładki: 4), 5 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/09a.png)
+
+Przyłóż z prawej, 30 mm wyżej, i opuść. 3 × M5x14 z zewnątrz, 2 × M5x20 od środka.
+
+> **Uwaga:** Kolejność 9a–9d jest ważna. Części się zasłaniają.
+
+
+## 9b. Rolka T23 na stole
+
+Potrzebne: 1 × `t023_blok` (T23), 2 × `tuleja_1_6` (1,6), 1 × M5x40, 2 × podkładka M5, 1 × nakrętka M5, klucz 4 mm.
+
+![](instrukcja/09b.png)
+
+Taki sam stos jak w T22: podkładka, tuleja 1,6, rolka 12, tuleja 1,6, podkładka.
+
+> **Uwaga:** Oś tylko 0,5 Nm.
+
+
+## 9c. T23 na ramę
+
+Potrzebne: 2 × M5x12 (podkładki: 1), 1 × M5x14 (podkładki: 2), 3 × nakrętka T M5, podkładki do wypełnienia szpary przy słupku, klucz 4 mm.
+
+![](instrukcja/09c.png)
+
+Wsuń od środka. 2 × M5x12 w słupek, 1 × M5x14 w profil Y.
+
+> **Uwaga:** Szparę przy słupku wypełnij podkładkami. Bez nich T23 ugina się pięć razy bardziej.
+
+
+## 9d. Silnik FR
+
+Potrzebne: 4 × M3x12 (podkładki: 1), klucz 2,5 mm.
+
+![](instrukcja/09d.png)
+
+Silnik z kołem włóż od środka i z góry. Śruby od dołu.
+
+
+# B. Oś Z: łożyska, ramiona, śruby
+
+
+
+
+## 10. Górne łożyska
+
+Potrzebne: 1 × `Z_lozysko_lewe` (Z1), 1 × `Z_lozysko_tyl` (Z2), 1 × `Z_lozysko_prawe` (Z3), 6 × M5x14 (podkładki: przód 1, tył 2), 6 × nakrętka T M5, 3 × łożysko 608, klucz 4 mm.
+
+![](instrukcja/10.png)
+
+Wciśnij łożyska i wsuń uchwyty od środka. Dokręć lekko.
+
+> **Uwaga:** Z3 dopiero po T23, inaczej T23 nie wejdzie.
+
+
+## 11a. Kołki w ramiona
+
+Potrzebne: 1 × `Z_ramie_lewe_400` (Z1), 1 × `Z_ramie_tyl_400` (Z2), 1 × `Z_ramie_prawe_400` (Z3), 6 × kołek Ø5×20, klej epoksydowy.
+
+![](instrukcja/11a.png)
+
+Po 2 kołki na ramię. Mają leżeć w rowkach na całej długości i na tej samej wysokości.
+
+> **Uwaga:** Okrągłe gniazdo między kołkami zostaje **puste**. Było na magnes, który nie jest potrzebny.
+
+
+## 11b. Nakrętki Tr8
+
+Potrzebne: 6 × M5x30 (podkładki: przód 1, tył 2), 6 × nakrętka M5, 3 × nakrętka Tr8x8, klocek, klucz 4 mm.
+
+![](instrukcja/11b.png)
+
+Po 2 śruby na ramię. Na razie lekko, żeby nakrętka ustawiła się do śruby.
+
+
+## 11c. Ramiona na wózki
+
+Potrzebne: 12 × M3x10 (podkładki: 2), klucz 2,5 mm.
+
+![](instrukcja/11c.png)
+
+Po 4 śruby na wózek.
+
+> **Uwaga:** Koniecznie z 2 podkładkami. Gwint wózka ma tylko 4 mm.
+
+
+## 12a. Śruby Tr8 i sprzęgła
+
+Potrzebne: 3 × śruba Tr8x8 400 mm, 3 × sprzęgło 5/8, klucz do wkrętów sprzęgła.
+
+![](instrukcja/12a.png)
+
+Wsuń śrubę od góry przez łożysko i wkręć w nakrętkę. Nad łożyskiem potrzebujesz 41 cm miejsca.
+
+
+## 12b. Śruba stoi na wale silnika
+
+Potrzebne: klucz 4 mm.
+
+![](instrukcja/12b.png)
+
+Opuść śrubę, aż **stanie na wale**. Wtedy dokręć sprzęgło. Zjedź ramieniem na dół i dokręć mocowanie silnika, wjedź na górę i dokręć łożysko oraz nakrętkę Tr8.
+
+> **Uwaga:** Sprzęgło nie może nieść stołu: rozciągnie się i stół będzie pływał. Śruba nie może się wyginać.
+
+
+# F. Nóżki
+
+
+
+
+## 13a. Stopa na stole
+
+Potrzebne: 4 × `nozka_dolna`, 4 × `nozka_wkladka_TPU` (wkładka), 4 × M5x45, 8 × nakrętka M5, klucz 4 mm, klucz 8 mm.
+
+![](instrukcja/13a.png)
+
+Śruba od spodu, nakrętka blokuje ją w stopie. Wklej wkładkę. Druga nakrętka to kontra, na razie luźna.
+
+
+## 13b. Nóżki do ramy
+
+Potrzebne: 4 × `nozka_gorna` (N), 16 × M5x16 (podkładki: 2), 4 × nakrętka M5, 16 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/13b.png)
+
+Połóż ramę na boku. Wciśnij nakrętkę w `nozka_gorna`, przykręć ją i wkręć stopę.
+
+> **Uwaga:** Wypoziomuj trzema nóżkami, czwartą doprowadź do styku. Potem dokręć kontry.
+
+
+# C. Napęd XY: tył i krańcówki
+
+
+
+
+## 14a. Nakrętki we wsporniki
+
+Potrzebne: 1 × `RL_wspornik_zewn` (RL Z), 1 × `RL_wspornik_wewn` (RL W), 1 × `RR_wspornik_zewn` (RR Z), 1 × `RR_wspornik_wewn` (RR W), 8 × nakrętka M5.
+
+![](instrukcja/14a.png)
+
+Po 2 nakrętki w każdy wspornik, od spodu.
+
+> **Uwaga:** Zrób to przed przykręceniem. Potem od spodu nie ma dojścia.
+
+
+## 14b. Wsporniki RL
+
+Potrzebne: 8 × M5x14 (podkładki: 2), 8 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/14b.png)
+
+RL Z od zewnątrz, RL W od środka. Dociskaj najpierw do profilu Y.
+
+
+## 14c. Wsporniki RR
+
+Potrzebne: 8 × M5x14 (podkładki: 2), 8 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/14c.png)
+
+Prawa strona to lustro lewej.
+
+
+## 15a. Silnik na sanie
+
+Potrzebne: 1 × `RL_sanie` (RL), 1 × `RR_sanie` (RR), 8 × M3x12 (podkładki: 1), 4 × nakrętka M5, klucz 2,5 mm.
+
+![](instrukcja/15a.png)
+
+Wciśnij po 2 nakrętki naciągu w gniazda sań. Przykręć silnik z kołem, wał w dół.
+
+
+## 15b. Kierunek sań
+
+![](instrukcja/15b_ok.png)
+![](instrukcja/15b_zle.png)
+
+Strzałka na saniach patrzy **do przodu drukarki**.
+
+> **Uwaga:** Odwrotnie założone sanie też wejdą, ale nie da się napiąć paska.
+
+
+## 15c. Śruby sań
+
+Potrzebne: 8 × M5x35 (podkładki: 1), 4 × M5x45, klucz 4 mm.
+
+![](instrukcja/15c.png)
+
+Na stronę: 4 śruby blokady od góry i 2 śruby naciągu od tyłu. Wszystkie luźno, wskaźnik na 0. RR tak samo.
+
+
+## 16a. Krańcówki X i Y
+
+Potrzebne: 1 × `uchwyt_krancowek_XY` (XY), 2 × M5x14 (podkładki: 2), 4 × M2.5x16, 4 × nakrętka M2,5, 2 × nakrętka T M5, klucz 4 mm, klucz 2 mm.
+
+![](instrukcja/16a.png)
+
+Uchwyt na bok lewego profilu Y, przy tylnym słupku. Naciśnij obie krańcówki palcem: mają kliknąć.
+
+
+## 16b. Zderzaki i prowadnica wiązki
+
+Potrzebne: 4 × `zderzak_tyl_TPU` (zderzak tylny), 1 × `prowadnica_wiazki_PTFE` (prowadnica), 2 × M5x12 (podkładki: 1), 2 × nakrętka T M5, klucz 4 mm, klej.
+
+![](instrukcja/16b.png)
+
+Zderzaki przyklej przy tylnych wspornikach. Prowadnicę przykręć na górną tylną belkę.
+
+
+# D. Stół
+
+
+
+
+## Jak działa stół
+
+
+**Stół leży na trzech kulach.** Każda kula siedzi w rowku z dwóch kołków. Trzy kule w trzech rowkach mają tylko jedno możliwe położenie, więc stół po zdjęciu wraca dokładnie w to samo miejsce.
+
+**Rowki celują w środek stołu.** Nagrzana rama rośnie. Kule przesuwają się wtedy wzdłuż rowków, a rama się nie wygina.
+
+**Trzy silniki Z poziomują stół.** Podnoszą każdy róg osobno, a kule pozwalają mu się przechylić. Robi to `Z_TILT_ADJUST`.
+
+**Sprężyny trzymają stół na kulach.** Każda ciągnie siłą ok. 4 kg w dół. Bez nich stół podskoczy przy szybkim ruchu.
+
+| Część | Po co |
+|---|---|
+| 3 kule Ø10 w `Z_kula_*` | podpierają ramę stołu |
+| 6 kołków Ø5×20 w ramionach | robią trzy rowki |
+| 3 szpilki M5 ze sprężyną | dociskają stół do kul |
+| 4 śruby M3 ze sprężynami | trzymają płytę grzewczą nad ramą |
+| `tulejka_stolu`, 1 szt. | jeden stały punkt płyty, w lewym przednim rogu |
+
+**Magnesy nie są potrzebne.** Sprężyny trzymają mocniej, a magnes słabnie od ciepła. Gniazda Ø10 w ramionach zostaw puste. Części przez to się nie zmieniły, `Z_kula_*` też nie.
+
+
+
+## 17a. Trzy rowki, jeden środek
+
+![](instrukcja/17a.png)
+
+Tak ma to wyglądać z góry po założeniu kul.
+
+
+## 17b. Kula na dwóch kołkach
+
+![](instrukcja/17b.png)
+
+Kula dotyka obu kołków i **niczego więcej**. Gniazdo pod nią jest puste.
+
+> **Uwaga:** Klej na wierzchu kołka albo kuli podniesie róg stołu. Zetrzyj go od razu.
+
+
+## 17c. Co leży na czym
+
+![](instrukcja/17z.png)
+
+Kolejność od dołu, jeden róg z przodu. Numery to kolejność składania.
+
+
+## 17d. Rama stołu
+
+Potrzebne: 4 × `Z_naroznik_stolu` (narożnik), 8 × M5x12 (podkładki: 1), 8 × nakrętka T M5, profile 2020: 2 × 300 i 2 × 260 mm, klucz 4 mm.
+
+![](instrukcja/17c.png)
+
+Skręć na płaskim blacie. Przekątne **424,3 mm**, różnica najwyżej 0,5 mm.
+
+> **Uwaga:** Połóż ramę na szybie. Jeśli się kołysze, poluzuj i dociśnij jeszcze raz.
+
+
+## 17e. Kule pod ramę
+
+Potrzebne: 1 × `Z_kula_lewa` (lewa), 1 × `Z_kula_prawa` (prawa), 1 × `Z_kula_tyl` (tylna), 1 × `wzorzec_kuli_123.0` (wzorzec 123,0), 3 × kula Ø10, 3 × M5x12 (podkładki: 1), 3 × nakrętka T M5, klucz 4 mm, klej epoksydowy.
+
+![](instrukcja/17d.png)
+
+Wklej kule w gniazda. Dwa przednie uchwyty ustaw równo z rogiem ramy, tylny wzorcem 123,0. Przykręć każdy jedną śrubą.
+
+> **Uwaga:** Przed klejeniem odtłuść kulę i gniazdo.
+
+
+## 17f. Szpilki docisku
+
+Potrzebne: 3 × szpilka M5, 65 mm, 3 × nakrętka T M5, 3 × podkładka M5, 3 × nakrętka M5, klucz 8 mm.
+
+![](instrukcja/17e.png)
+
+Wkręć szpilkę w nakrętkę T na **4,5 mm**. Zablokuj ją podkładką i nakrętką w zagłębieniu `Z_kula_*`.
+
+> **Uwaga:** Zrób to przed opuszczeniem ramy na ramiona.
+
+
+## 17g. Rama na trzy kule
+
+![](instrukcja/17f.png)
+
+Ustaw ramiona na jednej wysokości i opuść ramę prosto w dół. Dociśnij po kolei każdy róg: **nic nie może się kołysać**.
+
+
+## 18a. Sprężyny docisku
+
+Potrzebne: 3 × sprężyna Ø10×25, 3 × podkładka M5, 3 × nakrętka M5 samohamowna, klucz 8 mm.
+
+![](instrukcja/17g.png)
+
+Nałóż na szpilkę od spodu ramienia: sprężynę, podkładkę, nakrętkę samohamowną. Dokręcaj, aż sprężyna będzie miała długość **L**. Wszystkie trzy tak samo.
+
+> **Uwaga:** **L bez wagi:** postaw sprężynę na stole, na nią deseczkę i 4 litry wody (4 kg), zmierz długość. Zielona narzędziowa 10×25 ma wtedy ok. 21 mm. Do niej użyj pręta M4 zamiast M5.
+
+
+## 18b. Gotowy róg
+
+![](instrukcja/18a.png)
+
+Tak wygląda przedni lewy róg. Sprawdź palcem: szpilka nie ociera o ramię.
+
+
+## 18c. Płyta grzewcza
+
+Potrzebne: 1 × `tulejka_stolu`, płyta 310×310, 4 śruby M3, 4 sprężyny, 4 nakrętki M3, klucz 2 mm.
+
+![](instrukcja/17i.png)
+
+Sprężyny między ramą a płytą. Trzy śruby ściśnij o ok. 1/3 sprężyny, czwartą tylko do styku.
+
+> **Uwaga:** Tulejka tylko w **lewym przednim** rogu.
+
+
+## 18d. Jeden punkt stały, trzy ruchome
+
+![](instrukcja/17h_ok.png)
+![](instrukcja/17h_ruch.png)
+
+Z lewej róg z tulejką, z prawej pozostałe trzy. Płyta nagrzana o 80 °C rośnie ok. 0,4 mm i przesuwa się w luźnych otworach.
+
+> **Uwaga:** Tulejka w każdym rogu wygnie płytę przy grzaniu.
+
+
+## Pierwsze poziomowanie stołu
+
+
+Zrób to po pierwszym uruchomieniu, czyli po kroku 25.
+
+1. Zmierz suwmiarką odstęp płyty od ramy w 4 rogach. Różnica najwyżej **0,3 mm**.
+2. Wpisz offset BLTouch w Klipperze: ok. +20 mm w X, 0 w Y. Zmierz dokładnie u siebie.
+3. `G28`, potem `PROBE_CALIBRATE` i kartka papieru. Zapisz: `SAVE_CONFIG`.
+4. `Z_TILT_ADJUST`. Zejście poniżej 0,025 mm oznacza sukces.
+5. Jeszcze raz `G28 Z`, potem `BED_MESH_CALIBRATE` 7×7.
+6. **Duże wydruki:** nagrzej stół, czekaj 15–20 minut i dopiero wtedy powtórz punkty 4 i 5.
+
+Rób `Z_TILT_ADJUST` przed każdym wydrukiem. Siatkę wystarczy odnowić po zmianach mechaniki.
+
+### Typowe błędy
+
+| Objaw | Przyczyna | Co zrobić |
+|---|---|---|
+| `Z_TILT_ADJUST` z każdą próbą gorzej | zła kolejność silników w `printer.cfg` | kolejność: przód-lewy, tył, przód-prawy |
+| Pomiar skacze o więcej niż 0,02 mm | stół nie siedzi na kulach | sprawdź klej na kołkach i sprężyny |
+| Stół kołysze się pod palcem | kołki na różnej wysokości albo za słaba sprężyna | wciśnij kołki do dna rowka, zmierz długość L |
+| Siatka wygląda jak siodło | płyta naciągnięta czterema śrubami | poluzuj czwartą śrubę do styku |
+| Pierwsza warstwa zmienia się po nagrzaniu | siatka zrobiona na zimno | nagrzewaj 15–20 minut przed siatką |
+| Tył opada z tygodnia na tydzień | tylne ramię pełznie | ramię musi mieć 100% wypełnienia; jeśli nie pomaga, zrób je z aluminium |
+| Stół opada po wyłączeniu silników | śruba Tr8x8 nie hamuje sama | normalne; opuść stół na dół przed wyłączeniem |
+
+
+
+# E. Głowica
+
+
+
+
+## 19a. Dociski paska
+
+Potrzebne: 1 × `docisk_lewy` (lewy), 1 × `docisk_prawy` (prawy), 8 × M3x8 łeb kulisty, klucz 2 mm.
+
+![](instrukcja/19a.png)
+
+Po 4 śruby na docisk, 0,4–0,5 Nm.
+
+> **Uwaga:** Zrób to przed założeniem głowicy.
+
+
+## 19b. Głowica
+
+Potrzebne: obecna głowica z BLTouch i jej śruby.
+
+![](instrukcja/19b.png)
+
+Mocowanie głowicy i BLTouch zostaje bez zmian.
+
+
+# F. Płaskowniki
+
+
+
+
+## 20a. Płaskowniki na bokach
+
+Potrzebne: 8 × M5x12 (podkładki: razem 4), 8 × nakrętka T M5, stal 20×3: 3 × 679 mm, 1 × 653 mm, otwory Ø5,5, klucz 4 mm.
+
+![](instrukcja/20a.png)
+
+Na każdym boku jeden płaskownik leży na ramie, a drugi krzyżuje się z nim na 3 podkładkach. Otwory: 30 mm od dołu ramy i 448 mm u góry. Prawy na dystansie ma przedni górny otwór na 405 mm.
+
+> **Uwaga:** Zmierz rozstaw na gotowej ramie, zanim wywiercisz drugi otwór: 659 mm, a w krótszym 633 mm.
+
+
+## 20b. Płaskownik z tyłu
+
+Potrzebne: 2 × M5x12 (podkładki: 4), 2 × nakrętka T M5, stal 20×3, 679 mm, otwory co 659, klucz 4 mm.
+
+![](instrukcja/20b.png)
+
+Od lewego słupka na dole do prawego u góry. Dokręcaj, gdy przekątne ramy się zgadzają.
+
+> **Uwaga:** Najpierw załóż dystanse zasilaczy z kroku 22a. Rogi płaskownika zetnij równo ze słupkiem.
+
+
+# G. Elektronika i kable
+
+
+
+
+## 21. Pętla kabli stołu
+
+Potrzebne: 1 × `stol_petla_staly` (stały), 1 × `stol_petla_ruchomy` (ruchomy), 4 × M5x12 (podkładki: 2), 4 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/21.png)
+
+Ruchoma część kabli ma 350 mm. Przejedź ręką całą wysokość Z: kabel nie może się naciągać.
+
+
+## 22a. Dystanse za płaskownik
+
+Potrzebne: 2 × `zasilacz_dystans_20` (dystans), śruby w kroku 22b.
+
+![](instrukcja/22a.png)
+
+Włóż dystanse na środkowy słupek, zanim założysz tylny płaskownik.
+
+
+## 22b. Uchwyty elektroniki
+
+Potrzebne: 1 × `taca_Octopus_Max_EZ` (OCTOPUS), 1 × `plytka_Raspberry_Pi4` (PI), 1 × `zasilacz_5V_polka` (5V), 2 × `zasilacz_wspornik_L` (PSU L), 2 × `zasilacz_wspornik_P` (PSU P), 6 × M5x12, 4 × M5x14, 2 × M5x20, 2 × M5x30, 2 × M5x35, 16 × nakrętka T M5, klucz 4 mm.
+
+![](instrukcja/22b.png)
+
+
+| Uchwyt | Śruby | Pod łbem | Pod uchwytem |
+|---|---|---|---|
+| OCTOPUS / PI | 4 / 2 × M5x12 | 2 | – |
+| 5V | 2 × M5x14 | 1 | 3 |
+| 24 V: PSU P / PSU L | 2 × M5x14 / 2 × M5x30 | 1 | – / dystans |
+| 48 V: PSU P / PSU L | 2 × M5x20 / 2 × M5x35 | 4 / 3 | 3 / 3 i dystans |
+
+
+
+## 23. Elektronika
+
+Potrzebne: 1 × `wentylatory_4x4010` (FAN), 4 × M5x16, 4 × nakrętka M5, 4 × M3x8, 4 × M2.5x10, taśma lub rzep 20 mm do zasilaczy, klucz 4 mm, klucz 2,5 mm, klucz 2 mm.
+
+![](instrukcja/23.png)
+
+Zasilacz stoi na półce i trzyma go taśma. Nie zasłoń jego wentylatora. Lista kabli: `raport/ETAP_8_kable_elektronika.md`.
+
+> **Uwaga:** **230 V zleć elektrykowi.** PE do zasilaczy, ramy i płyty stołu. Zmierz zimną grzałkę: poniżej 2,4 Ω potrzebny jest moduł MOSFET i bezpiecznik 15 A. Zworki 48 V tylko w gniazdach 1, 2, 4 i 9.
+
+
+# H. Paski
+
+
+
+
+## 24a. Pętla A, dolna
+
+Potrzebne: pasek GT2 9 mm.
+
+![](instrukcja/24a.png)
+
+Zacisk, G1, RL, T22, FR, G4, zacisk. Środek paska ok. 516 mm od dołu ramy.
+
+
+## 24b. Pętla B, górna
+
+Potrzebne: pasek GT2 9 mm.
+
+![](instrukcja/24b.png)
+
+Zacisk, G3, RR, T23, FL, G2, zacisk. Środek paska ok. 533 mm od dołu ramy.
+
+> **Uwaga:** Pasek ma biec na jednej wysokości ±0,3 mm. Różnicę usuń drukowanymi podkładkami 0,4 i 0,6 mm.
+
+
+## 24c. Zęby w zacisku
+
+Potrzebne: 4 × `klin_paska`, 4 opaski 2,5 mm.
+
+![](instrukcja/24c_ok.png)
+![](instrukcja/24c_zle.png)
+
+Z lewej **dobrze**, z prawej **źle**. Włóż pasek zębami w rowki, wsuń klin od tyłu i zaciągnij opaskę wokół klina i paska.
+
+> **Uwaga:** Zęby idą po kołach silników, T22, T23, G2 i G4. Tylne rolki G1 i G3 dotyka grzbiet, więc tam pasuje gładka. W modelu było odwrotnie, sprawdź u siebie.
+
+
+# I. Pierwsze uruchomienie
+
+
+
+
+## 25. Pierwsze uruchomienie
+
+
+**Trzymaj rękę na wyłączniku.**
+
+1. Przesuń gantry i stół ręką do obu końców. Nic nie może ocierać.
 2. `QUERY_ENDSTOPS`: naciśnij każdą krańcówkę palcem.
 3. `BLTOUCH_DEBUG COMMAND=pin_down`, potem `pin_up`, potem `QUERY_PROBE`.
 4. Kierunki, **z paskami zdjętymi z kół**: `STEPPER_BUZZ` dla każdego silnika. Oba silniki jednej pętli (RL i FR, RR i FL) kręcą się w tę samą stronę, patrząc z góry.
 5. Po bazowaniu sprawdź `DUMP_TMC`: prąd czterech silników XY ma być jednakowy.
 6. Ruch o 10 mm przy 20 mm/s, potem bazowanie Y i X.
-7. Poziomowanie: rozdział S7. Zmiany w `printer.cfg`: `printer_cfg_propozycje.txt`.
+7. Naciąg pasków: serwis S1.
+8. Poziomowanie: koniec części D.
+
+Zmiany w `printer.cfg` są w `printer_cfg_propozycje.txt`.
 
 **Limity na start:** `max_accel` 3000, `max_velocity` 300, `square_corner_velocity` 5. Input shaper zmierz na docelowych nóżkach i z płaskownikami.
 
-# Część 2. Serwis
+
+
+# S. Serwis
+
+
+
 
 ## S1. Naciąg pasków
-![](instrukcja/S1_naciag.png)
 
-Jeden klucz 4 mm, nic nie zdejmujesz.
+Potrzebne: klucz 4 mm, telefon z pomiarem częstotliwości.
+
+![](instrukcja/S1_naciag.png)
 
 1. Poluzuj o pół obrotu 4 śruby blokady od góry.
 2. Dokręcaj obie śruby naciągu od tyłu po równo, po ćwierć obrotu.
-3. Szarpnij **przedni poprzeczny odcinek** paska (507 mm w pętli A, 512 mm w pętli B) i zmierz częstotliwość: **50 Hz**. Sanie RL napinają pętlę A, RR pętlę B.
-4. Obie pętle mają się różnić najwyżej o 1 Hz. Powyżej 55 Hz nie napinaj.
-5. Dokręć blokadę i zmierz jeszcze raz.
+3. Szarpnij **przedni poprzeczny odcinek** paska: ma dać **50 Hz**. Sanie RL napinają pętlę A, RR pętlę B.
+4. Dokręć blokadę i zmierz jeszcze raz.
 
-**Z przyszłą pleksą:** śruby naciągu są nad tylną środkową belką, w górnym polu tyłu. Zostaw tam zdejmowany panel albo 4 otwory Ø10: X ok. −38, 26, 480 i 544 mm od osi lewego słupka, wysokość ok. 539 mm (RL) i 556 mm (RR). Otwory przy −38 i 544 wypadają poza ramą, więc trafiają w nakładkę przy silniku. Do blokady potrzebna jest zdejmowana góra komory.
+> **Uwaga:** Pętle mogą różnić się najwyżej o 1 Hz. Powyżej 55 Hz nie napinaj.
+
+
+## S1b. Co dzieje się w środku
+
+![](instrukcja/S1b.png)
+
+Śruba ciągnie nakrętkę w saniach, więc sanie z silnikiem jadą do tyłu. Wspornik stoi.
+
+> **Uwaga:** Z przyszłą pleksą zostaw za śrubami zdejmowany panel albo 4 otwory Ø10.
+
+
+## S2. Podziałka
 
 ![](instrukcja/S2_podzialka.png)
 
-**Podziałka:** rowek na saniach pokazuje, o ile mm je przesunąłeś. Kreski parzyste (0, 2, 4, 6, 8) są u góry, nieparzyste niżej. Zapisz odczyt obu stron po udanym naciągu. Do miejsca, w którym pasek trzyma częstotliwość, wrócisz wtedy bez zgadywania. Jeśli kończy się skala, skróć pasek w zacisku.
+Rowek na saniach pokazuje przesunięcie w milimetrach. Zapisz odczyt obu stron po udanym naciągu. Gdy kończy się skala, skróć pasek w zacisku.
+
 
 ## S3. Wymiana paska
+
+Potrzebne: 4 × `klin_paska`, opaski 2,5 mm, taśma, klucz 4 mm.
+
 ![](instrukcja/S3_klin_paska.png)
 
-1. Zapisz podziałkę, poluzuj blokadę, wykręć śruby naciągu i dosuń sanie do 0.
-2. Przetnij opaski 2,5 mm i wysuń kliny na boki. Pasek jest wolny. Głowica i dociski zostają.
-3. Nowy pasek sklej taśmą ze starym koniec do końca i przeciągnij całą pętlę. Zęby jak w kroku 24.
-4. Włóż koniec paska zębami w rowki docisku, wsuń klin za pasek, zaciągnij opaskę wokół klina i paska.
-5. Ustaw naciąg (S1), potem zmierz input shaper od nowa.
+1. Zapisz podziałkę, poluzuj blokadę i dosuń sanie do 0.
+2. Przetnij opaski i wysuń kliny. Głowica i dociski zostają.
+3. Sklej nowy pasek ze starym i przeciągnij całą pętlę. Zęby jak w kroku 24c.
+4. Naciąg według S1, potem nowy pomiar input shapera.
+
 
 ## S4. Wymiana rolki
+
+Potrzebne: klucz 4 mm.
+
 ![](instrukcja/S4_rolka_T23.png)
 
-- **T23:** poluzuj pasek. Wykręć oś M5x40 od góry krótkim ramieniem klucza i wyjmij rolkę. Nad osią jest ok. 45 mm miejsca.
-- **T22:** odkręć 3 śruby, wyjmij blok do środka i wymień rolkę na stole.
-- **Rolki gantry:** poluzuj pasek i wyjmij oś rolki z uchwytu.
-- Zapamiętaj kolejność podkładek, bo ustawia wysokość paska.
+- **T23:** poluzuj pasek, wykręć oś od góry, wyjmij rolkę.
+- **T22:** odkręć 3 śruby, wyjmij blok i wymień rolkę na stole.
+- **Gantry:** poluzuj pasek i wyjmij oś z uchwytu.
+
+> **Uwaga:** Ułóż tuleje i podkładki w `szablon_tulei`, w kolejności wyjmowania. Ustawiają wysokość paska.
+
 
 ## S5. Wymiana silnika
-![](instrukcja/S5_silnik_FR.png)
 
-Zawsze najpierw wyłącz zasilanie, odłącz przewód i poluzuj pasek.
+Potrzebne: klucz 4 mm, klucz 2,5 mm.
+
+![](instrukcja/S5_silnik_FR.png)
 
 | Silnik | Co odkręcić |
 |---|---|
-| FR | 4 × M3 od dołu, silnik wychodzi do środka |
+| FR (rysunek) | 4 × M3 od dołu, silnik wychodzi do środka |
 | FL | T22 (3 śruby), potem 4 × M3 od dołu |
-| RL, RR | 4 śruby blokady i 2 naciągu, sanie wychodzą do przodu razem z silnikiem |
-| Z1, Z2, Z3 | sprzęgło, śruby mocowania, silnik wychodzi razem z mocowaniem do środka |
+| RL, RR | 4 śruby blokady i 2 naciągu, sanie wychodzą do przodu z silnikiem |
+| Z1, Z2, Z3 | sprzęgło i śruby mocowania, silnik wychodzi z mocowaniem do środka |
 
-Koło na nowym wale ustaw jak w kroku 7.
+> **Uwaga:** Najpierw wyłącz zasilanie, odłącz przewód i poluzuj pasek. Koło ustaw przymiarem z kroku 7a.
+
 
 ## S6. Elektronika
+
+Potrzebne: klucz 4 mm.
+
 ![](instrukcja/S6_plyta_wentylatorow.png)
 
-- Wyłącz zasilanie i odczekaj, aż zgasną diody.
-- Płyta wentylatorów: 4 × M5x16. Zdejmujesz ją bez odpinania sterowników. Zostaw zapas przewodu wentylatorów.
-- Karta SD w Pi jest od lewej strony drukarki, USB od środka.
-- Bezpieczniki daj obok zasilaczy, w zasięgu ręki od tyłu.
+Płytę wentylatorów zdejmujesz bez odpinania sterowników. Zostaw zapas przewodu.
 
-## S7. Poziomowanie stołu
-1. Rama stołu leży na trzech kulach bez kołysania.
-2. Płyta: trzy śruby M3 ściśnij o ok. 1/3 sprężyny, czwartą podprowadź do styku. Różnica wysokości nad ramą najwyżej 0,3 mm.
-3. `PROBE_CALIBRATE`, `Z_TILT_ADJUST`, `BED_MESH_CALIBRATE` 7×7.
-4. **Duże wydruki:** nagrzej stół i czekaj 15–20 min. Potem bazowanie, `Z_TILT_ADJUST`, ponowne bazowanie Z i siatka na gorąco.
-5. Jeśli `Z_TILT_ADJUST` nie schodzi poniżej 0,025 mm: sprawdź kule, docisk i kolejność silników w `printer.cfg` (przód-lewy, tył, przód-prawy).
+> **Uwaga:** Wyłącz zasilanie i odczekaj, aż zgasną diody.
 
-## S8. Przegląd
+
+## S7. Przegląd i objawy
+
+
 | Kiedy | Co sprawdzić |
 |---|---|
 | Po dobie i po 5 h druku | wszystkie M5 w wydrukach, blokada sań, naciąg |
 | Co 50 h | naciąg 50 Hz, odczyt podziałki, wkręty kół |
 | Co 100 h | luz wałów silników XY: porusz kołem na boki, nie może stukać; rolki; pył z paska |
-| Co 200 h | trzy sprężyny docisku tej samej długości, smar w wózkach i na śrubach Tr8 |
+| Co 200 h | długość trzech sprężyn docisku, smar w wózkach i na śrubach Tr8 |
 | Po każdej zmianie mechaniki | input shaper od nowa |
 
 Terminy to moja propozycja, nie dane producentów.
@@ -363,93 +1824,19 @@ Terminy to moja propozycja, nie dane producentów.
 | Fala na ścianie co 2 mm | koła, rolki T22 i T23, wysokość paska |
 | Warstwa przesunięta | wkręty kół, naciąg, prąd silników |
 | Echo przy rogach | naciąg, płaskowniki, nowy pomiar input shapera |
-| Nierówna pierwsza warstwa | docisk stołu, kule, siatka zrobiona na zimno |
+| Nierówna pierwsza warstwa | tabela błędów w części D |
 
-# Część 3. Listy
+### Śruby inne niż M5 i dlaczego
 
-## Śruby M5
-Łeb walcowy DIN 912, klucz 4 mm.
-
-| Śruba | Potrzeba | Kup z zapasem | Gdzie |
-|---|---|---|---|
-| M5x12 | 35 | 40 | T23 2, kule 3, narożniki stołu 8, prowadnica 2, płaskowniki 10, taca 4, Pi 2, pętla stołu 4 |
-| M5x14 | 48 | 55 | RL i RR 16, FR 3, T23 1, FL 2, T22 2, silniki Z 12, łożyska Z 6, krańcówki 2, zasilacz 24 V 2, półka 5 V 2 |
-| M5x14 ISO 7380 | 4 | 6 | Z1 i Z3 z boku |
-| M5x16 | 24 | 30 | FL 4, nóżki 16, płyta wentylatorów 4 |
-| M5x16 ISO 7380 | 1 | 2 | T22 w słupek |
-| M5x20 | 4 | 6 | FR 2, zasilacz 48 V 2 |
-| M5x30 | 8 | 10 | nakrętki Tr8 6, zasilacz 24 V 2 |
-| M5x35 | 10 | 12 | blokada sań 8, zasilacz 48 V 2 |
-| M5x40 | 2 | 3 | osie T22 i T23 |
-| M5x45 | 8 | 10 | naciąg 4, nóżki 4 |
-| Nakrętka M5 | 35 | 45 | – |
-| Nakrętka M5 samohamowna | 3 | 4 | docisk stołu |
-| Nakrętka T M5, obrotowa | 119 | 130 | – |
-| Podkładka M5, 1 mm | ok. 280 | 300 | – |
-
-Bez śrub samych kątowników ramy: użyj obecnych. Do przyrządów użyj tych samych śrub i nakrętek T, zanim trafią do części.
-
-M5x14 z łbem walcowym bywa trudniej dostępna. Zamiennik: M5x16 i **2 podkładki więcej**.
-
-## Wyjątki od M5
 | Śruba | Szt. | Dlaczego |
 |---|---|---|
-| M3x12 | 16 | gwint silników XY |
-| M3x10 | 24 | silniki Z 12, wózki Z 12 (gwint 4 mm) |
-| M3 do szyn | obecne | otwory szyn MGN |
-| M3x16 | 4 | lewy uchwyt gantry na wózku; prawy: obecne śruby |
+| M3x12 / M3x10 | 16 / 24 | gwint silników i wózków Z |
+| M3x16 | 4 | lewy uchwyt gantry na wózku |
 | M3x8 ISO 7380 | 8 | tulejki w płycie głowicy |
-| M3x16 z niskim łbem | 2 | zderzaki przednie |
-| M2,5x16 | 4 | krańcówki |
-| M3x8, M2,5x10 | 4 + 4 | Octopus i Raspberry Pi |
-| M3x16 lub M3x18 | 12–16 | wentylatory 4010 |
-| Pręt M4 zamiast M5 | 3 | tylko przy zielonej sprężynie docisku |
+| M3x16 niski łeb | 2 | zderzaki przednie |
+| M2,5x16 / M2,5x10 | 4 / 4 | krańcówki / Raspberry Pi |
+| M3x8 | 4 | Octopus |
+| M3x16 lub M3x18 | 12–16 | wentylatory 4010, nie ma ich na rysunku śrub |
 
-## Pozostałe zakupy
-3 × śruba Tr8x8 400 mm, 3 × łożysko 608, 3 × kula Ø10, 6 × kołek Ø5×20, 3 × sprężyna Ø10×25, pręt gwintowany, 5 × płaskownik 20×3 po 1 m, guma 3 mm albo TPU, filament ASA ok. 3,3 kg. Pełna lista: `LISTA_CZESCI.md`.
-
-## Pliki do druku
-ASA: warstwa 0,2 mm, pierwsza 0,15 mm, 6 obrysów, 7 warstw góra i dół, żyroid, brim 5–8 mm, zamknięta komora. **Pliki STL i 3MF są już ustawione do druku, nie obracaj ich.** Masa to pełna bryła jednej sztuki.
-
-| Folder | Plik | Kod | Szt. | Wypełnienie | Leży na stole | Podpory | Masa |
-|---|---|---|---|---|---|---|---|
-| parts_v2 | FL_mocowanie | FL | 1 | 60% | górą w dół | małe | 73 g |
-| parts_v2 | FR_mocowanie | FR | 1 | 100% | górą w dół | małe | 63 g |
-| parts_v2 | t022_blok | T22 | 1 | 100% | na boku | **tak** | 43 g |
-| parts_v2 | t023_blok | T23 | 1 | 100% | na boku | małe | 40 g |
-| parts_v2 | RL_sanie, RR_sanie | RL, RR | po 1 | 60% | spodem | małe | 46 g |
-| parts_v2 | RL_wspornik_zewn, RR_wspornik_zewn | RL Z, RR Z | po 1 | 60% | na boku | **tak** | 81, 77 g |
-| parts_v2 | RL_wspornik_wewn, RR_wspornik_wewn | RL W, RR W | po 1 | 60% | na boku | małe | 51, 63 g |
-| parts_v2 | uchwyt_gantry_lewy_v2, _prawy_v2 | – | po 1 | 70% | jak w pliku | **tak** | 63 g. **WSTRZYMANE do pomiaru belki** |
-| os_Z | Z_silnik_lewy, _tyl, _prawy | Z1, Z2, Z3 | po 1 | 60% | górą w dół | małe | 251, 177, 251 g |
-| os_Z | Z_lozysko_lewe, _tyl, _prawe | Z1, Z2, Z3 | po 1 | 60% | górą w dół | sprawdź | 59, 47, 59 g |
-| os_Z | Z_kula_lewa, _prawa, _tyl | – | po 1 | 100% | płasko | małe | 10 g |
-| os_Z | Z_naroznik_stolu | – | 4 | 60% | płasko | nie | 14 g |
-| os_Z_400 | Z_ramie_lewe_400, _tyl_400, _prawe_400 | Z1, Z2, Z3 | po 1 | 100% | spodem | małe | 100, 142, 100 g |
-| pasek_X | docisk_lewy, docisk_prawy | – | po 1 | 100%, warstwa 0,1–0,15 | płasko | nie | 2 g |
-| pasek_X | klin_paska | – | 4 | 100%, warstwa 0,1–0,15 | na boku | nie | 1 g |
-| krancowki | uchwyt_krancowek_XY | XY | 1 | 60% | na boku | **tak** | 45 g |
-| elektronika | taca_Octopus_Max_EZ | OCTOPUS | 1 | 30% | tyłem | małe | 236 g |
-| elektronika | wentylatory_4x4010 | FAN | 1 | 30% | płasko | nie | 60 g |
-| elektronika | plytka_Raspberry_Pi4 | PI | 1 | 30% | płasko | nie | 47 g |
-| elektronika | zasilacz_5V_polka | 5V | 1 | 40% | płasko | nie | 40 g |
-| elektronika | zasilacz_wspornik_L, _P | PSU L, PSU P | po 2 | 60% | płasko | małe | 123 g |
-| elektronika | zasilacz_dystans_20 | – | 2 | 60% | płasko | nie | 24 g |
-| kable | stol_petla_staly, stol_petla_ruchomy, wiazka_glowica | – | po 1 | 60% | jak w pliku | małe | 15, 8, 7 g |
-| kable | kotwa_opaski | – | 25 | 100% | jak w pliku | nie | 1 g |
-| kable | oslona_rowka_200 | – | wg potrzeb | 100% | płasko | nie | 4 g |
-| nozki | nozka_gorna | N | 4 | 60% | płasko | nie | 28 g |
-| nozki | nozka_dolna | – | 4 | 60% | wąską stroną w dół | sprawdź | 17 g |
-| nozki | nozka_wkladka_TPU | – | 4 | 100%, **TPU 95A** | płasko | nie | 7 g |
-| dodatki | zderzak_przod | – | 2 | 100% | płasko | nie | 1 g |
-| dodatki | zderzak_tyl_TPU | – | 4 | 100%, **TPU** | płasko | nie | – |
-| dodatki | prowadnica_wiazki_PTFE | – | 1 | 60% | jak w pliku | nie | 20 g |
-| dodatki | tulejka_stolu, plytka_ADXL | – | po 1 | 100% | płasko | nie | 1, 3 g |
-| dodatki | podkladka_M5_0_4, _0_6, _1_0 | – | po 10 | 100% | płasko | nie | – |
-
-**Najpierw, z dowolnego filamentu:** `dodatki/szablon_belki_lewy` i `_prawy`, a z folderu `przyrzady`: `narozny_3x90` ×4, `wysokosc_X_100.00` ×2, `wysokosc_Y_118.50` ×2, `siodlo_szyny` ×2, `rozstaw_szyn_A` i `_B`, `wzorzec_szyn_Z_400` ×1. Wypełnienie 40%.
-
-**Opcjonalnie:** `elektronika/wentylatory_dystans_5` ×4 (wtedy M5x20 u góry i M5x25 na dole zamiast M5x16), `kable/przepust_polowka_*`, `kable/dystans_pleksi_15`, `zastrzaly` (złącza do ścinków 2020, z płaskownikami niepotrzebne).
-
-**Nie drukuj:** niczego z folderu `nieaktualne` ani plików `oslona_230V_*_wzor`, dopóki nie znasz wymiarów zasilaczy.
+M5x14 z łbem walcowym bywa trudniej dostępna. Zamiennik: M5x16 i **2 podkładki więcej**.
 

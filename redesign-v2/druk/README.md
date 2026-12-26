@@ -18,6 +18,44 @@ Razem ok. 16 godzin i 425 g PLA. Układ na płycie i podpory (niebieskie) widać
 
 **Nr 7 drukuj dopiero po zmierzeniu belki szablonem z nr 1.** Jeśli otwory wypadają inaczej niż 7,05 i 20,05 mm z lewej oraz 7,35 i 20,35 mm z prawej, podaj mi odczyt i poprawię uchwyty.
 
+## Przyrządy, części ASA i TPU
+
+Pełny opis każdej płyty z rysunkiem: `../DRUK_KROK_PO_KROKU.md`.
+
+| Płyta | Zawartość | Szt. | Czas | Filament |
+|---|---|---|---|---|
+| PLA 1 | Szablony belki | 2 | 0:11 | 4 g |
+| PLA 2 | Zacisk paska | 6 | 0:45 | 8 g |
+| PLA 3 | Narożnik ramy, pierwszy z czterech | 1 | 4:50 | 138 g |
+| PLA 4 | Uchwyt krańcówek | 1 | 1:09 | 28 g |
+| PLA 5 | Mocowanie FL | 1 | 2:02 | 49 g |
+| PLA 6 | Komplet RL | 3 | 3:29 | 97 g |
+| PLA 7 | Uchwyty gantry | 2 | 3:29 | 100 g |
+| PLA 8 | Tuleje do próby | 26 | 0:48 | 5 g |
+| PLA 9 | Małe przymiary i szablon tulei | 6 | 5:31 | 142 g |
+| PLA 10 | Narożniki ramy, pozostałe 3 | 3 | 14:30 | 412 g |
+| PLA 11 | Wzorce wysokości i siodła | 6 | 10:05 | 279 g |
+| PLA 12 | Listwy rozstawu szyn, po przekątnej | 2 | 5:44 | 152 g |
+| ASA 1 | Sanie, sprawdzenie skurczu | 2 | 3:52 | 77 g |
+| ASA 2 | Silniki Z1 i Z3 | 2 | 17:15 | 391 g |
+| ASA 3 | Silnik Z2, łożyska Z | 4 | 12:13 | 272 g |
+| ASA 4 | Uchwyty gantry, po pomiarze belki | 2 | 6:10 | 128 g |
+| ASA 5 | Przód XY lity: FR, T22, T23 | 3 | 5:38 | 144 g |
+| ASA 6 | FL, krańcówki, narożniki stołu | 6 | 7:01 | 150 g |
+| ASA 7 | Ramiona Z i gniazda kul, lite | 6 | 11:50 | 354 g |
+| ASA 8 | Nóżki | 8 | 6:54 | 141 g |
+| ASA 9 | Tylne wsporniki RL i RR | 4 | 10:13 | 212 g |
+| ASA 10 | Zacisk paska i podkładki | 40 | 1:26 | 14 g |
+| ASA 11 | Kable | 33 | 3:41 | 87 g |
+| ASA 12 | Uchwyty zasilaczy | 6 | 15:17 | 341 g |
+| ASA 13 | Płyta wentylatorów, Pi, półka 5 V | 3 | 4:40 | 114 g |
+| ASA 14 | Taca Octopus | 1 | 6:57 | 169 g |
+| TPU 1 | Wkładki nóżek i zderzaki | 8 | 2:18 | 32 g |
+
+**Nie drukuj ASA, dopóki nie zapiszesz pomiarów z PLA 1–7.** Płyta ASA 4 czeka na pomiar belki. Po płycie ASA 1 zmierz skurcz i potnij resztę od nowa.
+
+TPU 95A idzie ze szpuli zewnętrznej, nie z AMS.
+
 ## Jak wydrukować
 1. Otwórz w Bambu Studio plik **`.3mf` bez „gcode” w nazwie** (Plik → Otwórz projekt). Ma już ułożone części i ustawienia.
 2. Sprawdź trzy rzeczy:
@@ -27,7 +65,7 @@ Razem ok. 16 godzin i 425 g PLA. Układ na płycie i podpory (niebieskie) widać
 3. Kliknij „Potnij płytę” i obejrzyj pierwszą warstwę oraz podpory.
 4. Drukuj.
 
-Plik `.gcode.3mf` to ta sama płyta już pocięta, do podglądu. Do druku lepszy jest projekt, bo Studio dopasuje go do Twojej szpuli i AMS.
+Plik `.gcode.3mf` to ta sama płyta już pocięta, do podglądu. Do druku lepszy jest projekt, bo Studio dopasuje go do Twojej szpuli i AMS. W repozytorium są tylko podglądy PLA 1–7.
 
 ## Profile
 Leżą w `profile/`. Projekty mają je w sobie, więc import jest potrzebny tylko do własnych części: Plik → Importuj → Importuj konfiguracje.
@@ -36,6 +74,8 @@ Leżą w `profile/`. Projekty mają je w sobie, więc import jest potrzebny tylk
 |---|---|---|
 | `AWD PLA prototyp` | 0.20mm Standard @BBL P2S | 3 obrysy, wypełnienie 15%, gyroid |
 | `AWD PLA przyrzady` | 0.20mm Standard @BBL P2S | 4 obrysy, 7 warstw góra i dół, 40%, gyroid |
+| `AWD ASA konstrukcja` | 0.20mm Standard @BBL P2S | 6 obrysów, 7 warstw góra i dół, 60%, gyroid, brim 5 mm |
+| `AWD ASA gantry 70`, `AWD ASA lite 100`, `AWD ASA lekkie 40` | jw. | wypełnienie 70%, 100% i 40% (lekkie: 4 obrysy) |
 | `AWD PLA zacisk paska` | 0.12mm High Quality @BBL P2S | 3 obrysy, 100% |
 
 - Temperatury, chłodzenie i prędkości są z profilu producenta: PLA 220 °C, stół 55 °C.

@@ -1,0 +1,12 @@
+OK   narozny_3x90: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 145157/145205/145205, nawis >45st 1145 mm2, podstawa 7914 mm2, grubosc min 4.50, udzial scian <1.6 mm 0.0%
+OK   przymiar_kola_22.5: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 4513/4513/4513, nawis >45st 68 mm2, podstawa 349 mm2, grubosc min 0.45, udzial scian <1.6 mm 0.2%
+OK   rozstaw_szyn_A: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 99904/99905/99905, nawis >45st 53 mm2, podstawa 3339 mm2, grubosc min 6.00, udzial scian <1.6 mm 0.0%
+OK   rozstaw_szyn_B: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 99386/99387/99387, nawis >45st 144 mm2, podstawa 3339 mm2, grubosc min 4.26, udzial scian <1.6 mm 0.0%
+OK   siodlo_szyny: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 31798/31798/31798, nawis >45st 84 mm2, podstawa 659 mm2, grubosc min 0.95, udzial scian <1.6 mm 1.4%
+OK   wysokosc_X_100.00: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 60755/60757/60757, nawis >45st 104 mm2, podstawa 612 mm2, grubosc min 6.50, udzial scian <1.6 mm 0.0%
+OK   wysokosc_Y_118.50: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 72077/72079/72079, nawis >45st 104 mm2, podstawa 612 mm2, grubosc min 6.00, udzial scian <1.6 mm 0.0%
+OK   wzorzec_konca_szyny_Y_31.5: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 5650/5650/5650, nawis >45st 0 mm2, podstawa 472 mm2, grubosc min 1.04, udzial scian <1.6 mm 0.2%
+OK   wzorzec_kuli_123.0: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 22494/22494/22494, nawis >45st 28 mm2, podstawa 1128 mm2, grubosc min 1.09, udzial scian <1.6 mm 0.2%
+OK   wzorzec_slupka_205.2: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 93262/93263/93263, nawis >45st 71 mm2, podstawa 7848 mm2, grubosc min 1.09, udzial scian <1.6 mm 0.7%
+OK   wzorzec_szyn_Z_400: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 37317/37317/37317, nawis >45st 0 mm2, podstawa 2488 mm2, grubosc min 15.00, udzial scian <1.6 mm 0.0%
+BLEDOW 0

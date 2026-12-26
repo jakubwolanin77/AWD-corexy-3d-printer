@@ -12,24 +12,26 @@ PB=[
 ('A5','Mocowanie FL','PLA',15,.2,3,[(p2+'FL_mocowanie',1,m_)]),
 ('A6','Komplet RL','PLA',15,.2,3,[(p2+'RL_sanie',1,m_),(p2+'RL_wspornik_zewn',1,T_),(p2+'RL_wspornik_wewn',1,m_)]),
 ('A7','Uchwyty gantry','PLA',15,.2,3,[(p2+'uchwyt_gantry_lewy_v2',1,T_),(p2+'uchwyt_gantry_prawy_v2',1,T_)]),
-('B1','Małe przymiary i szablon tulei','PLA',40,.2,4,[(pr+'wzorzec_szyn_Z_400',1,n_),(pr+'przymiar_kola_22.5',1,n_),(pr+'wzorzec_konca_szyny_Y_31.5',1,n_),(tu+'szablon_tulei',1,n_),(pr+'wzorzec_kuli_123.0',1,n_),(pr+'wzorzec_slupka_205.2',1,n_)]),
-('B2','Narożniki ramy','PLA',40,.2,4,[(pr+'narozny_3x90',3,m_)]),
-('B3','Wzorce wysokości i siodła','PLA',40,.2,4,[(pr+'wysokosc_X_100.00',2,n_),(pr+'wysokosc_Y_118.50',2,n_),(pr+'siodlo_szyny',2,n_)]),
-('B4','Listwy rozstawu szyn','PLA',40,.2,4,[(pr+'rozstaw_szyn_A',1,n_),(pr+'rozstaw_szyn_B',1,n_)]),
-('B5','Mocowania silników Z','ASA',60,.2,6,[(oz+'Z_silnik_lewy',1,m_),(oz+'Z_silnik_prawy',1,m_),(oz+'Z_silnik_tyl',1,m_)]),
-('B6','Uchwyty gantry, po pomiarze belki','ASA',70,.2,6,[(p2+'uchwyt_gantry_lewy_v2',1,T_),(p2+'uchwyt_gantry_prawy_v2',1,T_)]),
-('B7','Przód XY pełny','ASA',100,.2,6,[(p2+'FR_mocowanie',1,m_),(p2+'t022_blok',1,T_),(p2+'t023_blok',1,m_)]),
-('B8','FL, sanie, narożniki stołu','ASA',60,.2,6,[(p2+'FL_mocowanie',1,m_),(p2+'RL_sanie',1,m_),(p2+'RR_sanie',1,m_),(oz+'Z_naroznik_stolu',4,n_)]),
-('B9','Górne łożyska Z i krańcówki','ASA',60,.2,6,[(oz+'Z_lozysko_lewe',1,m_),(oz+'Z_lozysko_prawe',1,m_),(oz+'Z_lozysko_tyl',1,m_),(kr+'uchwyt_krancowek_XY',1,T_)]),
-('B10','Ramiona Z i gniazda kul','ASA',100,.2,6,[(o4+'Z_ramie_lewe_400',1,m_),(o4+'Z_ramie_prawe_400',1,m_),(o4+'Z_ramie_tyl_400',1,m_),(oz+'Z_kula_lewa',1,m_),(oz+'Z_kula_prawa',1,m_),(oz+'Z_kula_tyl',1,m_)]),
-('B11','Nóżki','ASA',60,.2,6,[(no_+'nozka_gorna',4,n_),(no_+'nozka_dolna',4,m_)]),
-('B12','Tylne wsporniki','ASA',60,.2,6,[(p2+'RL_wspornik_zewn',1,T_),(p2+'RL_wspornik_wewn',1,m_),(p2+'RR_wspornik_zewn',1,T_),(p2+'RR_wspornik_wewn',1,m_)]),
-('B13','Zacisk paska i drobne','ASA',100,.12,4,[(px+'docisk_lewy',1,n_),(px+'docisk_prawy',1,n_),(px+'klin_paska',4,n_),(do+'zderzak_przod',2,n_),(do+'tulejka_stolu',1,n_),(do+'plytka_ADXL',1,n_),(do+'podkladka_M5_0_4',10,n_),(do+'podkladka_M5_0_6',10,n_),(do+'podkladka_M5_1_0',10,n_)]),
-('B14','Kable','ASA',100,.2,4,[(do+'prowadnica_wiazki_PTFE',1,n_),(ka+'stol_petla_staly',1,m_),(ka+'stol_petla_ruchomy',1,m_),(ka+'wiazka_glowica',1,m_),(ka+'kotwa_opaski',25,n_),(ka+'oslona_rowka_200',4,n_)]),
-('B15','Uchwyty zasilaczy','ASA',60,.2,4,[(el+'zasilacz_wspornik_L',2,m_),(el+'zasilacz_wspornik_P',2,m_),(el+'zasilacz_dystans_20',2,n_),(el+'zasilacz_5V_polka',1,n_)]),
-('B16','Płyta wentylatorów i Raspberry Pi','ASA',30,.2,4,[(el+'wentylatory_4x4010',1,n_),(el+'plytka_Raspberry_Pi4',1,n_)]),
-('B17','Taca Octopus','ASA',30,.2,4,[(el+'taca_Octopus_Max_EZ',1,m_)]),
-('B18','Części z TPU','TPU',100,.2,4,[(no_+'nozka_wkladka_TPU',4,n_),(do+'zderzak_tyl_TPU',4,n_)]),
+('A8','Tuleje do próby','PLA',100,.12,3,[(tu+'tuleja_1_6',4,n_),(tu+'tuleja_3_6',2,n_),(tu+'tuleja_17_3',2,n_),(tu+'tuleja_19_4',2,n_)]+[(tu+f'tuleja_{q}_{z}',2,n_) for q in('1_6','3_6','17_3','19_4') for z in('plus','minus')]),
+('A9','Małe przymiary i szablon tulei','PLA',40,.2,4,[(pr+'wzorzec_szyn_Z_400',1,n_),(pr+'przymiar_kola_22.5',1,n_),(pr+'wzorzec_konca_szyny_Y_31.5',1,n_),(tu+'szablon_tulei',1,n_),(pr+'wzorzec_kuli_123.0',1,n_),(pr+'wzorzec_slupka_205.2',1,n_)]),
+('A10','Narożniki ramy, pozostałe 3','PLA',40,.2,4,[(pr+'narozny_3x90',3,m_)]),
+('A11','Wzorce wysokości i siodła','PLA',40,.2,4,[(pr+'wysokosc_X_100.00',2,n_),(pr+'wysokosc_Y_118.50',2,n_),(pr+'siodlo_szyny',2,n_)]),
+('A12','Listwy rozstawu szyn, po przekątnej','PLA',40,.2,4,[(pr+'rozstaw_szyn_A',1,n_),(pr+'rozstaw_szyn_B',1,n_)]),
+('B1','Sanie, sprawdzenie skurczu','ASA',60,.2,6,[(p2+'RL_sanie',1,m_),(p2+'RR_sanie',1,m_)]),
+('B2','Silniki Z1 i Z3','ASA',60,.2,6,[(oz+'Z_silnik_lewy',1,m_),(oz+'Z_silnik_prawy',1,m_)]),
+('B3','Silnik Z2, łożyska Z','ASA',60,.2,6,[(oz+'Z_silnik_tyl',1,m_),(oz+'Z_lozysko_lewe',1,m_),(oz+'Z_lozysko_prawe',1,m_),(oz+'Z_lozysko_tyl',1,m_)]),
+('B4','Uchwyty gantry, po pomiarze belki','ASA',70,.2,6,[(p2+'uchwyt_gantry_lewy_v2',1,T_),(p2+'uchwyt_gantry_prawy_v2',1,T_)]),
+('B5','Przód XY lity: FR, T22, T23','ASA',100,.2,6,[(p2+'FR_mocowanie',1,m_),(p2+'t022_blok',1,T_),(p2+'t023_blok',1,m_)]),
+('B6','FL, krańcówki, narożniki stołu','ASA',60,.2,6,[(p2+'FL_mocowanie',1,m_),(kr+'uchwyt_krancowek_XY',1,T_),(oz+'Z_naroznik_stolu',4,n_)]),
+('B7','Ramiona Z i gniazda kul, lite','ASA',100,.2,6,[(o4+'Z_ramie_lewe_400',1,m_),(o4+'Z_ramie_prawe_400',1,m_),(o4+'Z_ramie_tyl_400',1,m_),(oz+'Z_kula_lewa',1,m_),(oz+'Z_kula_prawa',1,m_),(oz+'Z_kula_tyl',1,m_)]),
+('B8','Nóżki','ASA',60,.2,6,[(no_+'nozka_gorna',4,n_),(no_+'nozka_dolna',4,m_)]),
+('B9','Tylne wsporniki RL i RR','ASA',60,.2,6,[(p2+'RL_wspornik_zewn',1,T_),(p2+'RL_wspornik_wewn',1,m_),(p2+'RR_wspornik_zewn',1,T_),(p2+'RR_wspornik_wewn',1,m_)]),
+('B10','Zacisk paska i podkładki','ASA',100,.12,4,[(px+'docisk_lewy',1,n_),(px+'docisk_prawy',1,n_),(px+'klin_paska',4,n_),(do+'zderzak_przod',2,n_),(do+'tulejka_stolu',1,n_),(do+'plytka_ADXL',1,n_),(do+'podkladka_M5_0_4',10,n_),(do+'podkladka_M5_0_6',10,n_),(do+'podkladka_M5_1_0',10,n_)]),
+('B11','Kable','ASA',100,.2,6,[(do+'prowadnica_wiazki_PTFE',1,n_),(ka+'stol_petla_staly',1,m_),(ka+'stol_petla_ruchomy',1,m_),(ka+'wiazka_glowica',1,m_),(ka+'kotwa_opaski',25,n_),(ka+'oslona_rowka_200',4,n_)]),
+('B12','Uchwyty zasilaczy','ASA',40,.2,4,[(el+'zasilacz_wspornik_L',2,m_),(el+'zasilacz_wspornik_P',2,m_),(el+'zasilacz_dystans_20',2,n_)]),
+('B13','Płyta wentylatorów, Pi, półka 5 V','ASA',40,.2,4,[(el+'wentylatory_4x4010',1,n_),(el+'plytka_Raspberry_Pi4',1,n_),(el+'zasilacz_5V_polka',1,n_)]),
+('B14','Taca Octopus','ASA',40,.2,4,[(el+'taca_Octopus_Max_EZ',1,m_)]),
+('C1','Wkładki nóżek i zderzaki','TPU',100,.2,4,[(no_+'nozka_wkladka_TPU',4,n_),(do+'zderzak_tyl_TPU',4,n_)]),
 ]
 BED=256; GAP=12; E=9
 def pack(items,bed):       # polki; items: (plik,podpory,w,h)
@@ -58,7 +60,7 @@ def flat(d,n):
 def ustaw(code,name,mat,inf,lay,wal,sup):
     mc=flat('machine',MACH); mc['curr_bed_type']='Textured PEI Plate'; prc=flat('process',PROC[lay]); fi=flat('filament',FIL[mat])
     if mat=='PLA': nm='AWD PLA zacisk paska' if lay==.12 else 'AWD PLA prototyp' if inf==15 else 'AWD PLA przyrzady'
-    elif mat=='ASA': nm='AWD ASA zacisk paska' if lay==.12 else 'AWD ASA lite 100' if inf==100 else 'AWD ASA elektronika' if inf==30 else 'AWD ASA konstrukcja'
+    elif mat=='ASA': nm='AWD ASA zacisk paska' if lay==.12 else 'AWD ASA lite 100' if inf==100 else 'AWD ASA lekkie 40' if inf==40 else 'AWD ASA gantry 70' if inf==70 else 'AWD ASA konstrukcja'
     else: nm='AWD TPU'
     dif={'sparse_infill_density':f'{inf}%','sparse_infill_pattern':'gyroid' if inf<100 else 'zig-zag','wall_loops':str(wal)}
     if mat!='PLA' or inf>15: dif.update({'top_shell_layers':'7','bottom_shell_layers':'7'})
@@ -79,6 +81,7 @@ def gplyt(f):
         o[i]=(int(re.search(r'key="prediction" value="(\d+)"',q).group(1))/3600,float(re.search(r'key="weight" value="([\d.]+)"',q).group(1)),'support_used" value="true' in q,re.findall(r'warning msg="([^"]+)"',q))
     return o
 PNAZ={'A1':'1 Szablony belki','A2':'2 Zacisk paska','A3':'3 Naroznik ramy','A4':'4 Uchwyt krancowek','A5':'5 FL mocowanie','A6':'6 Komplet RL','A7':'7 Uchwyty gantry, po szablonie belki'}
+for c_,n__,*_ in PB: PNAZ.setdefault(c_,f'{c_[1:]} {n__}')
 import unicodedata
 def asc(t): return re.sub(r'[^A-Za-z0-9]+','_',unicodedata.normalize('NFKD',t.replace('ł','l').replace('Ł','L')).encode('ascii','ignore').decode()).strip('_')
 def main():
@@ -90,7 +93,7 @@ def main():
             m=trimesh.load(f+'.stl',force='mesh'); m.merge_vertices()
             if 'rozstaw_szyn' in f: m.apply_transform(trimesh.transformations.rotation_matrix(np.pi/4,[0,0,1]))
             m.apply_translation(-m.bounds[0]); ms[f]=m; it+=[(f,s,*m.extents[:2])]*n
-        if code=='B4': P=[{'it':[(it[0][0],n_,5,33,0,0,0),(it[1][0],n_,33,5,0,0,0)]}]
+        if code=='A12': P=[{'it':[(it[0][0],n_,5,33,0,0,0),(it[1][0],n_,33,5,0,0,0)]}]
         else: P=pack(it,BED)
         X[code]=dict(name=name,mat=mat,inf=inf,lay=lay,wal=wal,bed=BED,L=L,vol=sum(ms[f].volume*n for f,n,_ in L),plates=[]); plates=[]; od=f'{O}/obj/{code}'; os.makedirs(od,exist_ok=True)
         for i,q in enumerate(P):
@@ -110,7 +113,7 @@ def main():
                 o=ob[p]; o['count']=1; o['pos_x'].append(float((m.bounds[0][0]+m.bounds[1][0])/2)); o['pos_y'].append(float((m.bounds[0][1]+m.bounds[1][1])/2)); o['pos_z'].append(0.)
             for o in ob.values(): o['filaments']=[1]; o.pop('assemble_index')
             plates.append(dict(plate_name=PNAZ.get(code,f'{code} {i+1}/{len(P)} {name}'),need_arrange=False,objects=list(ob.values()))); X[code]['plates'].append([(f,s,m.bounds.tolist()) for f,s,r,m in al])
-        lst=f'{O}/{code}_lista.json'; json.dump({'plates':plates},open(lst,'w')); F=ustaw(code,name,mat,inf,lay,wal,any(s!=n_ for _,_,s in L)); bn=f"{PRJ}/{mat}/{'PLA_'+asc(PNAZ[code]) if code in PNAZ else code+'_'+asc(name)}"; g=bn+'.gcode.3mf'
+        lst=f'{O}/{code}_lista.json'; json.dump({'plates':plates},open(lst,'w')); F=ustaw(code,name,mat,inf,lay,wal,any(s!=n_ for _,_,s in L)); bn=f"{PRJ}/{mat}/{mat}_{asc(PNAZ[code])}"; g=bn+'.gcode.3mf'
         r=uruchom(F,lst,g,'--slice','0'); 
         r2=uruchom(F,lst,bn+'.3mf'); X[code]['plik']=bn
         if not os.path.exists(g): print('BLAD',code,r,flush=True); continue

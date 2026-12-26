@@ -1,0 +1,12 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @BBL P2S",
+    "name": "AWD TPU",
+    "print_settings_id": "AWD TPU",
+    "version": "2.9.0.74",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "zig-zag",
+    "wall_loops": "4",
+    "top_shell_layers": "7",
+    "bottom_shell_layers": "7"
+}

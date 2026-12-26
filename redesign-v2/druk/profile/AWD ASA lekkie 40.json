@@ -1,0 +1,13 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @BBL P2S",
+    "name": "AWD ASA lekkie 40",
+    "print_settings_id": "AWD ASA lekkie 40",
+    "version": "2.9.0.74",
+    "sparse_infill_density": "40%",
+    "sparse_infill_pattern": "gyroid",
+    "wall_loops": "4",
+    "top_shell_layers": "7",
+    "bottom_shell_layers": "7",
+    "brim_type": "outer_only"
+}

@@ -1,0 +1,75 @@
+OK   bryla tuleja_1_6
+  tuleja_1_6: 7.0 x 7.0 x 1.6 mm, 0.0 g
+OK   bryla tuleja_1_6_plus
+  tuleja_1_6_plus: 7.0 x 7.0 x 1.8 mm, 0.0 g
+OK   bryla tuleja_1_6_minus
+  tuleja_1_6_minus: 7.0 x 7.0 x 1.4 mm, 0.0 g
+OK   bryla tuleja_3_6
+  tuleja_3_6: 7.0 x 7.0 x 3.6 mm, 0.1 g
+OK   bryla tuleja_3_6_plus
+  tuleja_3_6_plus: 7.0 x 7.0 x 3.8 mm, 0.1 g
+OK   bryla tuleja_3_6_minus
+  tuleja_3_6_minus: 7.0 x 7.0 x 3.4 mm, 0.1 g
+OK   bryla tuleja_17_3
+  tuleja_17_3: 7.0 x 7.0 x 17.3 mm, 0.3 g
+OK   bryla tuleja_17_3_plus
+  tuleja_17_3_plus: 7.0 x 7.0 x 17.5 mm, 0.3 g
+OK   bryla tuleja_17_3_minus
+  tuleja_17_3_minus: 7.0 x 7.0 x 17.1 mm, 0.3 g
+OK   bryla tuleja_19_4
+  tuleja_19_4: 7.0 x 7.0 x 19.4 mm, 0.4 g
+OK   bryla tuleja_19_4_plus
+  tuleja_19_4_plus: 7.0 x 7.0 x 19.6 mm, 0.4 g
+OK   bryla tuleja_19_4_minus
+  tuleja_19_4_minus: 7.0 x 7.0 x 19.2 mm, 0.4 g
+OK   T22: widelki 17.31, stos 17.20, luz 0.11, srodek rolki 515.87 wobec 515.92 (-0.05)
+OK   T22 wysokosc paska
+OK   T23: widelki 17.30, stos 17.20, luz 0.10, srodek rolki 532.55 wobec 532.60 (-0.05)
+OK   T23 wysokosc paska
+OK   G1: widelki 34.95, stos 34.90, luz 0.05, srodek rolki 516.05 wobec 515.95 (+0.10)
+OK   G1 wysokosc paska
+OK   G2: widelki 34.95, stos 34.90, luz 0.05, srodek rolki 532.60 wobec 532.60 (+0.00)
+OK   G2 wysokosc paska
+OK   G3: widelki 34.90, stos 34.90, luz -0.00, srodek rolki 532.40 wobec 532.60 (-0.20)
+OK   G3 wysokosc paska
+OK   G4: widelki 34.90, stos 34.90, luz -0.00, srodek rolki 515.85 wobec 515.90 (-0.05)
+OK   G4 wysokosc paska
+OK   kolizje podkladka T22 0: brak 
+OK   kolizje tuleja T22 1: brak 
+OK   kolizje tuleja T22 3: brak 
+OK   kolizje podkladka T22 4: brak 
+OK   kolizje podkladka T23 0: brak 
+OK   kolizje tuleja T23 1: brak 
+OK   kolizje tuleja T23 3: brak 
+OK   kolizje podkladka T23 4: brak 
+OK   kolizje podkladka G1 0: brak 
+OK   kolizje tuleja G1 2: brak pasek 2.2 mm
+OK   kolizje podkladka G1 3: brak 
+OK   kolizje podkladka G2 0: brak 
+OK   kolizje tuleja G2 1: brak 
+OK   kolizje tuleja G2 3: brak 
+OK   kolizje podkladka G2 4: brak 
+OK   kolizje podkladka G3 0: brak 
+OK   kolizje tuleja G3 1: brak pasek 2.0 mm
+OK   kolizje podkladka G3 3: brak 
+OK   kolizje podkladka G4 0: brak 
+OK   kolizje tuleja G4 1: brak 
+OK   kolizje tuleja G4 3: brak 
+OK   kolizje podkladka G4 4: brak 
+OK   bryla szablon_tulei
+  szablon_tulei: 64.0 x 30.0 x 22.4 mm, 25.5 g
+OK   bryla wzorzec_slupka_205.2
+  wzorzec_slupka_205.2: 196.2 x 40.0 x 12.1 mm, 99.8 g
+OK   bryla wzorzec_konca_szyny_Y_31.5
+  wzorzec_konca_szyny_Y_31.5: 31.5 x 15.0 x 12.0 mm, 6.0 g
+OK   bryla wzorzec_kuli_123.0
+  wzorzec_kuli_123.0: 129.0 x 24.0 x 20.0 mm, 24.1 g
+OK   bryla przymiar_kola_22.5
+  przymiar_kola_22.5: 27.0 x 28.5 x 14.0 mm, 4.8 g
+OK   przymiar slupek kolizje: brak
+OK   przymiar szyna Y kolizje: brak
+OK   przymiar kula tyl kolizje: brak
+czolo silnika RL 579.92 kolo [509.42 529.42]
+OK   przymiar siodlo na szynie Z1 kolizje: brak
+OK   przymiar siodlo na szynie Z2 kolizje: brak
+BLEDOW 0

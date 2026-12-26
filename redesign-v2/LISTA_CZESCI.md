@@ -12,11 +12,12 @@
 | Sprężyna Ø10×25: zielona narzędziowa ISO 10243 albo do stołu drukarki | 3 (+2) | docisk stołu do kul | może, po próbie na wadze |
 | Pręt gwintowany, 3 odcinki po 65 mm; M4 do sprężyny zielonej, M5 do innej | 1 m | docisk stołu | nie ma |
 | Nakrętka samohamowna M5 (lub M4) | 3 | docisk stołu | nie ma |
-| Magnes neodymowy Ø10×5, min. 100 °C (np. N35SH) | 3 | opcjonalnie, sprężyny wystarczą | nie ma, niepotrzebne |
+| **Rurka Ø5×7 mm, aluminium albo mosiądz** (w środku 5–5,2) | 10 cm | tuleje rolek: 1,6 ×4, 3,6 ×2, 17,3 ×2, 19,4 ×2 | nie ma |
 | Śruba M3x8 z łbem kulistym (ISO 7380) | 8 | docisk paska na karetce X; gwint M3 to założenie | nie ma |
 | Podkładki regulacyjne M5: **wydrukuj** `podkladka_M5_*` 0,4 / 0,6 / 1,0 | po 10 | wysokość rolek, szpary przy słupkach | nie ma |
-| Filament ASA | ok. 3,3 kg | części drukarki (masa pełnych brył, realnie mniej) | nie ma |
-| Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania | nie ma |
+| Filament ASA | 3,1 kg | części drukarki: 2,6 kg z cięcia i 20% zapasu | nie ma |
+| Filament PLA | 2 kg | prototypy i przyrządy, z cięcia 1,4 kg | nie ma |
+| TPU 95A | 32 g | wkładki nóżek i zderzaki; zamiast wkładek guma 3 mm | nie ma |
 
 **Opcjonalnie, ciężkie wydruki:** płyta aluminiowa 310×310×5–6 mm oraz 4 tulejki aluminiowe M3 ok. 13,8 mm zamiast sprężyn. Sprawdź najpierw moc grzałki.
 
@@ -47,9 +48,10 @@ Komplet dla całej drukarki, razem z elektroniką, nóżkami i płaskownikami. M
 | M5x35, DIN 912 | 10 | 12 |
 | M5x40, DIN 912 | 2 | 3 |
 | M5x45, DIN 912 | 8 | 10 |
-| Nakrętka M5 | 35 | 45 |
+| Nakrętka M5 | 39 | 45 |
 | Nakrętka T M5 do profilu 2020, obrotowa lub wkładana z góry | 119 | 130 |
-| Podkładka M5, 1 mm | ok. 280 | 300 |
+| Podkładka M5, 1 mm (DIN 125) | ok. 280 | 300 |
+| w tym na osie rolek; wymiennie DIN 988 5×10×1 | 12 | 14 |
 | M3x10 | 24 | 30 |
 | M3x12 | 16 | 20 |
 | M3x16 | 4 | 6 |
@@ -96,13 +98,17 @@ Część z tych śrub masz z obecnej drukarki, więc najpierw policz swoje. Śru
 | Wentylatory 4010 elektroniki | 3–4 | Ty, z obecnej drukarki, więc napięcie pasuje | tylko na wyjściu 12 V |
 
 ## 4. Odpada
+- Magnesy pod kule: trzymają sprężyny, gniazda zostają puste
 - 3 śruby Tr8 350 mm
 - Stare mocowania 4 silników XY, 3 silników Z i 3 mocowania stołu
 - Oba stare uchwyty gantry (nowe mają ścianki min. 2 mm przy rolkach)
 - Płaskownik 20×260×5 pod stołem
 - Stary uchwyt krańcówek, sonda KlickyNG z dokiem i uchwytem
 
-## 5. Do wydruku z ASA (ok. 3,3 kg pełnych brył)
+## 5. Do wydruku z ASA (2,6 kg)
+
+Gotowe płyty: `druk/ASA`, kolejność w `DRUK_KROK_PO_KROKU.md`.
+
 | Folder | Części |
 |---|---|
 | `parts_v2` | 10 mocowań XY |

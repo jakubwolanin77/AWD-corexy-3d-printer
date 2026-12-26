@@ -1,0 +1,8 @@
+OK   docisk_lewy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 2073/2074/2074, nawis >45st 93 mm2, podstawa 438 mm2, grubosc min 0.55, udzial scian <1.6 mm 13.7%
+OK   docisk_prawy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 2073/2074/2074, nawis >45st 93 mm2, podstawa 438 mm2, grubosc min 0.55, udzial scian <1.6 mm 13.1%
+OK   podkladka_paska: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 265/265/265, nawis >45st 0 mm2, podstawa 143 mm2, grubosc min 1.85, udzial scian <1.6 mm 0.0%
+OK   pasowanie docisk_lewy: pasek 9 mm w kanale z=522.7
+OK   pasowanie docisk_lewy: pasek 9 mm w kanale z=539.4
+OK   pasowanie docisk_prawy: pasek 9 mm w kanale z=522.7
+OK   pasowanie docisk_prawy: pasek 9 mm w kanale z=539.4
+BLEDOW 0

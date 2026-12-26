@@ -1,0 +1,40 @@
+s=open('zaxis.py',encoding='utf-8').read()
+def r(a,b,m=1):
+    global s
+    assert s.count(a)>=1,a[:60]; s=s.replace(a,b)
+r("PROFILE_DROP=12.75; NOZZLE=497.45","PROFILE_DROP=18.50; NOZZLE=491.70")
+r("def fuse(L)","""def sl(d,p,ax_,h,al,a=2.0):
+    b=ax_.cross(al); o=p-al*a-b*(d/2); q=[o,o+al*(2*a),o+al*(2*a)+b*d,o+b*d]
+    return cy(d,h,p-al*a,ax_).fuse([cy(d,h,p+al*a,ax_),Part.Face(Part.makePolygon(q+q[:1])).extrude(ax_*h)])
+def fuse(L)""")
+# fasolki silnikow
+r("for x,y in((0,-485),(0,-420),(38,-510.1),(88,-510.1)): c+=[cy(D5,40,V(x,y,15)),cy(HEAD5,40,V(x,y,27.5))]","for x,y,al in((0,-485,X),(0,-420,X),(38,-510.1,Y),(88,-510.1,Y)): c+=[sl(D5,V(x,y,15),Z,40,al),sl(10.8,V(x,y,27.5),Z,40,al)]")
+r("c+=[cy(D5,12,V(9,y,10),X)]","c+=[sl(D5,V(9,y,10),X,12,Z)]")
+r("c+=[cy(D5,40,V(x,-.2,15)),cy(HEAD5,40,V(x,-.2,27.5)),cy(D5,12,V(x,-20,10),Y)]","c+=[sl(D5,V(x,-.2,15),Z,40,Y),sl(10.8,V(x,-.2,27.5),Z,40,Y),sl(D5,V(x,-20,10),Y,12,Z)]")
+# nakretka: fasolki w X w ramionach
+r("c.append(cy(D5,14,V(x,w0-2,nb+NUT_BZ),Y))","c.append(sl(D5,V(x,w0-2,nb+NUT_BZ),Y,14,X,1.0))")
+# gorne lozyska przednie: z dala od nog FL/FR
+r("(10.15,-447),(sx,sy-r+.02),(sx,sy+r-.02),(10.15,-402)","(10.15,-447),(sx,sy-r+.02),(sx,sy+r-.02),(10.15,-396)")
+r("box(10.15,-432.5,zh0,18.15,-402,Zp-.5),pxz([(17,zh0+1),(58,zh0+1),(58,zh0+8),(17,zh0+58)],-430,-422)","box(10.15,-427.5,zh0,18.15,-396,Zp-.5),pxz([(17,zh0+1),(58,zh0+1),(58,zh0+8),(17,zh0+52)],-427.5,-419.5)")
+r("for y in(-425.5,-409): c.append(fuse([cy(D5,12,V(9,y,Zp-11.5),X),cy(D5,12,V(9,y,Zp-8.5),X),box(9,y-D5/2,Zp-11.5,21,y+D5/2,Zp-8.5)]))","for y in(-420.5,-403): c.append(sl(D5,V(9,y,Zp-10),X,12,Z))")
+r("os.path.join(W,'parts_C','*.step')","os.path.join(W,'parts_v2','*.step')")
+r("    mind=9;mw=''\n","    mind=9;mw='';LU={}\n")
+r("elif zt==ntmax and('NEW' in a or a=='stol') and s.BoundBox.isValid():","elif zt in(ntmin,ntmax) and('NEW' in a or 'NEW' in b or 'XY' in b or a=='stol') and not a.startswith(('nakretka','wozek Z')):")
+r("                        if dd<mind and","                        if dd<3 and dd<LU.get((a,b),9): LU[(a,b)]=dd\n                        if dd<mind and")
+r("    rep.P('najmniejszy luz przy stole u gory","    for k_,v_ in sorted(LU.items(),key=lambda e:e[1]): rep.P('  LUZ %.2f: %s - %s'%(v_,*k_))\n    rep.P('najmniejszy luz przy stole u gory/dole")
+r("'layout_Z.FCStd'","'layout_Z_v2.FCStd'")
+r("s=sh(n).copy(); s.translate(V(0,dy,fz-N[n]['bbox'][2])); mv_","b_=N[n]['bbox']; s=box(*b_); s.translate(V(0,dy,fz-b_[2])); mv_")
+r('ntmax=zh0-2.0; ntmin=cp1+1.5+NUT[2]','ntmax=zh0-3.0; ntmin=cp1+3.0+NUT[2]')
+r("dd=s.distToShape(st[b])[0]","_q=s.distToShape(st[b]); dd=_q[0]")
+r("LU[(a,b)]=dd\n","LU[(a,b)]=dd; print('>> gdzie',a,b,round(dd,2),[round(w,1) for w in _q[1][0][0]],[round(w,1) for w in _q[1][0][1]])\n")
+r("box(235.35,-29.8,zh0,243.35,-10.6,zh0+55)","box(235.35,-29.8,zh0,246.0,-10.6,zh0+55)"); r("(-10.6,zh0+1)],243,251)","(-10.6,zh0+1)],245.2,253.2)"); r("[(244,-54),","[(246,-54),"); r("(262,-10.5),(244,-10.5)]","(262,-10.5),(246,-10.5)]")
+r("c.append(box(sx-NUT[0]/2-.3,w1-.01,nb-1,sx+NUT[0]/2+.3,w1+20,5))","c+=[box(sx-NUT[0]/2-.3,w1-.01,nb-1,sx+NUT[0]/2+.3,w1+20,5),cy(14.2,60,V(sx,sy,nb-1))]")
+r("c.append(box(xa+.2,yc+5.5,nb-1,xb-.2,w0+.01,5))","c+=[box(xa+.2,yc+5.5,nb-1,xb-.2,w0+.01,5),cy(14.2,60,V(sx,sy,nb-1))]")
+r("(-439.0-by,-134.1-by)","(-274.4-158.4-by,-274.4+137.3-by)")
+r("rep.P('zasieg dyszy Y","rep.P('stol',[round(v,1) for v in N['Body104']['bbox']]); rep.P('zasieg dyszy Y")
+r('(26.2,-527),(34.2,-527)','(26.2,-529),(34.2,-529)'); r('box(26.2,-527,nb','box(26.2,-529,nb')
+open('zaxis2.py','w',encoding='utf-8').write(s)
+c=open('belt_clamp.py',encoding='utf-8').read()
+c=c.replace("if 'Toolhead' in r['parents'] or","if ('Toolhead' in r['parents'] and all(r['bbox'][i]<(284,-252,551)[i] and r['bbox'][i+3]>(229,-262,511)[i] for i in range(3)) and r['name']!='Part__Feature866_solid') or")
+c=c.replace("d=min((s.distToShape(o)[0],m) for m,o in head.items() if m.startswith(('4010','product')) and s.BoundBox.isValid())","fr=min(r['bbox'][4]*-1 for r in R if 'Toolhead' in r['parents'] and r['bbox'][0]<284 and r['bbox'][3]>229 and r['bbox'][2]<551 and r['bbox'][5]>511 and r['bbox'][4]<-255); d=(YF+fr,'najblizsza czesc glowicy (po gabarycie)')")
+open('belt_clamp.py','w',encoding='utf-8').write(c)

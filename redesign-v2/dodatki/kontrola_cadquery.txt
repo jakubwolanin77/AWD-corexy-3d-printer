@@ -1,0 +1,8 @@
+OK   plytka_ADXL: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3228/3228/3228, nawis >45st 0 mm2, podstawa 807 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
+OK   prowadnica_wiazki_PTFE: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 18350/18356/18356, nawis >45st 144 mm2, podstawa 1890 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.5%
+OK   szablon_belki_lewy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 1501/1501/1501, nawis >45st 0 mm2, podstawa 1079 mm2, grubosc min 0.35, udzial scian <1.6 mm 61.5%
+OK   szablon_belki_prawy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 1500/1500/1500, nawis >45st 0 mm2, podstawa 1078 mm2, grubosc min 0.05, udzial scian <1.6 mm 61.3%
+OK   tulejka_stolu: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 60/60/60, nawis >45st 0 mm2, podstawa 10 mm2, grubosc min 0.80, udzial scian <1.6 mm 88.5%
+OK   zderzak_przod: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 795/796/796, nawis >45st 0 mm2, podstawa 222 mm2, grubosc min 1.90, udzial scian <1.6 mm 0.0%
+OK   zderzak_tyl_TPU: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 246/246/246, nawis >45st 0 mm2, podstawa 62 mm2, grubosc min 4.00, udzial scian <1.6 mm 0.0%
+BLEDOW 0

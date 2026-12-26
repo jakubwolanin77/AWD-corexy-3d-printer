@@ -1,0 +1,34 @@
+# Skręcenie ramy na nowo – kolejność (wersja 2)
+
+## Zanim zaczniesz
+- **Sprawdź przyrządy.** Drukuje je krzywa drukarka, więc przenoszą jej błąd kąta i skali.
+  - Kąty narożnika sprawdź kątownikiem stalowym. Dopuść najwyżej 0,1 mm szczeliny na 100 mm.
+  - Wysokość wzorców zmierz suwmiarką: 118,50 i 100,00 mm. Brak uzupełnij folią albo popraw `SHRINK` w `jigs.py`.
+- Pracuj na płaskim blacie (szyba, płyta kamienna).
+- Sprawdź, czy słupki mają jednakową długość (620), a poziome jednakową (490). Różnicy ponad 0,2 mm nie da się wyprostować skręcaniem.
+
+## Kolejność
+1. **Dolny pierścień.** Połącz profile z 4 słupkami. Załóż narożniki `narozny_3x90` od zewnątrz, dociśnij i skręć śrubami M5 z nakrętkami T. Kątowniki ramy dokręć tylko lekko.
+2. **Przekątne dolne.** Zmierz obie po zewnętrznych narożach: **749,5 mm**. Różnica między nimi najwyżej 0,5 mm. Liczy się różnica, nie sama wartość. Popraw ściskiem po dłuższej przekątnej i dokręć.
+3. **Górny pierścień.** Przełóż narożniki na górę i powtórz pomiar 749,5 mm.
+4. **Przekątne czterech boków** po zewnętrznych narożach: **815,7 mm**, różnica najwyżej 0,5 mm. Dopiero teraz dokręć wszystkie kątowniki do końca, na krzyż.
+5. **Środkowy profil przedni i tylny.** Wstaw `wysokosc_X_100.00` między górny a środkowy profil przy obu słupkach, dociśnij profil do wzorca i dokręć. Góra profilu wypada 500 mm od dołu ramy.
+6. **Środkowy profil lewy i prawy.** Tak samo z `wysokosc_Y_118.50`. Góra profilu wypada 481,5 mm od dołu ramy, czyli 18,5 mm niżej niż dotąd.
+7. **Pierwsza szyna Y (lewa).** Połóż ją na górze profilu, koniec 31,5 mm od przedniej ściany tylnego słupka (Y −41,5). Załóż 2 siodła `siodlo_szyny` i dokręcaj M3 od środka na zewnątrz, przesuwając siodła.
+8. **Druga szyna Y (prawa).** Wycentruj ją siodłem i lekko przykręć.
+9. **Równoległość.** Skręć obie listwy `rozstaw_szyn` śrubami M5 na lewej i prawej szynie z przodu (nominalnie 510,1 mm między osiami). Zablokuj, przenieś na środek i na tył. Ma wchodzić bez siły. Popraw prawą szynę i dokręć.
+10. **Skręcenie płaszczyzn.** Przyłóż prostą listwę w poprzek obu szyn z przodu i z tyłu. Popatrz wzdłuż, czy listwy są równoległe. Gantry ma przesuwać się ręką jednakowo lekko na całej długości.
+11. Zdejmij przyrządy i przejdź do montażu XY.
+
+## Montaż XY z regulacją
+Profil Y jest bazą. Części dociskaj najpierw do niego. Jeśli przy słupku albo pod stopką FL zostaje szpara, wsuń tam podkładki. Nie dociągaj części śrubą na siłę.
+
+1. **Koła na silnikach.** Koło nakładaj **piastą do silnika**. Środek paska ma być 16,0 mm od czoła silnika, czyli dalsza krawędź koła 22,5 mm od czoła. Dokręć wkręty przed włożeniem silnika, bo piasta chowa się w otworze płyty.
+2. **Lewy uchwyt gantry v2.** Przykręć go lekko do wózka czterema M3x16 (fasolki ±1,5 mm w X). Prawy uchwyt v2 przykręć do wózka na sztywno. Przełóż rolki, wsuń belkę i ustaw ją równo między ściankami gniazd. Przesuń gantry kilka razy na całej długości i dopiero wtedy dokręć lewy uchwyt.
+3. **Rolki t022 i t023.** Widełki mają 17,3 mm: rolka 12, dwie podkładki 1 mm i ok. 3 mm podkładek regulacyjnych. Przekładaj podkładki z góry na dół, aż pasek będzie na wysokości kół (±0,3 mm). t023 ma też regulację ±2 mm w X.
+4. **FL i FR.** Pod stopkę FL daj 1 mm podkładek. Fasolki pozwalają na ±2 mm.
+5. **Tył z saniami.** Silniki mają ±2 mm w X. Ustaw je tak, żeby odcinki paska między kołem a gantry były równoległe do szyny: odległość paska od szyny z przodu i z tyłu ma się różnić najwyżej o 0,3 mm.
+6. Przed włączeniem przesuń gantry ręką do obu końców i sprawdź, czy pasek nigdzie nie ociera.
+
+## Napinanie paska
+Poluzuj 4 śruby M5 pod saniami. Dokręcaj obie śruby napinające po równo, aż pasek osiągnie 45–55 Hz (wartość z pracy), a obie pętle będą takie same. Zablokuj 4 śruby M5.

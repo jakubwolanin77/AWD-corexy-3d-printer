@@ -1,0 +1,26 @@
+OK   siodlo na szynie bez kolizji
+OK   rozstaw A na szynach bez kolizji
+OK   rozstaw B na szynach bez kolizji
+OK   2 sruby M5 przechodza przez obie listwy
+OK   rozstaw A x B, zakladka 46 mm
+OK   bryla narozny_3x90
+OK   STL narozny_3x90
+PRZYRZAD narozny_3x90 | 4 szt. | druk 107.0 x 107.0 x 107.0 | 155 g/szt. | nawisy 487 mm2
+OK   bryla wysokosc_Y_118.50
+OK   STL wysokosc_Y_118.50
+PRZYRZAD wysokosc_Y_118.50 | 2 szt. | druk 38.0 x 30.0 x 118.5 | 77 g/szt. | nawisy 39 mm2
+OK   bryla wysokosc_X_100.00
+OK   STL wysokosc_X_100.00
+PRZYRZAD wysokosc_X_100.00 | 2 szt. | druk 38.0 x 30.0 x 100.0 | 65 g/szt. | nawisy 39 mm2
+OK   bryla siodlo_szyny
+OK   STL siodlo_szyny
+PRZYRZAD siodlo_szyny | 2 szt. | druk 34.2 x 33.0 x 50.0 | 34 g/szt. | nawisy 84 mm2
+OK   bryla rozstaw_szyn_A
+OK   STL rozstaw_szyn_A
+PRZYRZAD rozstaw_szyn_A | 1 szt. | druk 292.0 x 22.0 x 30.0 | 107 g/szt. | nawisy 0 mm2
+OK   bryla rozstaw_szyn_B
+OK   STL rozstaw_szyn_B
+PRZYRZAD rozstaw_szyn_B | 1 szt. | druk 292.0 x 22.0 x 30.0 | 106 g/szt. | nawisy 96 mm2
+MASA kompletu 1187 g
+PRZEKATNE: pierscien 530x530 po zewn. 749.5; otwor 490x490 693.0; bok 530x620 po zewn. 815.7
+WYNIK bledow 0

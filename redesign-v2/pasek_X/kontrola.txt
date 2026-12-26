@@ -1,0 +1,26 @@
+podkladka grubosc 1.85, kolejnosc y: dno -252.10 grzbiet -253.82 lad -254.45 przod -258.30; zebow w zacisku ok. 7
+scianka za rowkiem zeba 3.00 mm, pod lbem M3 3.40 mm
+luz do glowicy lewy 0.35 najblizsza czesc glowicy (po gabarycie)
+OK   leb sruby MGN9 lewy 247.7 523.8
+OK   leb sruby MGN9 lewy 247.7 538.8
+OK   leb sruby MGN9 lewy 263.7 523.8
+OK   leb sruby MGN9 lewy 263.7 538.8
+luz do glowicy prawy 0.35 najblizsza czesc glowicy (po gabarycie)
+OK   leb sruby MGN9 prawy 247.7 523.8
+OK   leb sruby MGN9 prawy 247.7 538.8
+OK   leb sruby MGN9 prawy 263.7 523.8
+OK   leb sruby MGN9 prawy 263.7 538.8
+OK   pasek miesci sie, z 522.7
+OK   pasek miesci sie, z 522.7
+OK   pasek miesci sie, z 539.4
+OK   pasek miesci sie, z 539.4
+OK   bryla docisk_lewy 1
+OK   STL docisk_lewy
+CZESC docisk_lewy | 1 szt. | druk 14.8 x 38.3 x 5.6 | 2 g/szt. | nawisy 93 mm2 | 4x M3x8 z lbem kulistym ISO 7380
+OK   bryla docisk_prawy 1
+OK   STL docisk_prawy
+CZESC docisk_prawy | 1 szt. | druk 14.8 x 38.3 x 5.6 | 2 g/szt. | nawisy 93 mm2 | 4x M3x8 z lbem kulistym ISO 7380
+OK   bryla podkladka_paska 1
+OK   STL podkladka_paska
+CZESC podkladka_paska | 4 szt. | druk 14.6 x 9.8 x 1.9 | 0 g/szt. | nawisy 0 mm2 | 
+MASA 6 g | BLEDOW 0

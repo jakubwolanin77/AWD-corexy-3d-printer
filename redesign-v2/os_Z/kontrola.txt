@@ -1,0 +1,56 @@
+SRUBA Z 64.0..414.0 sprzeglo 51.5..76.5 gniazdo od 403.0
+SKOK Z 287.5 mm; gora stolu 205.7..493.2 (dysza 491.70); gora stolu nad nakretka 93.2
+OK   otwor stolu 0 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 1 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 2 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+OK   otwor stolu 3 nad naroznikiem, odchylka 0.70 mm (otwor fi5, sruba M3)
+  LUZ 2.70: NEW Z_ramie_tyl - NEW Z_lozysko_tyl
+  LUZ 3.00: NEW Z_ramie_tyl - sprzeglo T
+najmniejszy luz przy stole u gory/dole 2.70 mm: NEW Z_ramie_tyl - NEW Z_lozysko_tyl
+OK   wozki Z na szynach, 82.6..428.9
+UGIECIE stary plaskownik 20x5, rozpietosc 240, sila srodkowa 1 N: stal 0.0069 mm, alu 0.0197 mm
+UGIECIE nowa rama, wydruk 2 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0.0212 mm; tylne naroza (wspornik 130, F/4) 0.0170 mm
+UGIECIE nowa rama, wydruk 5 kg + 2.5 kg stolu: przod (belka 280, F/2 w srodku) 0.0353 mm; tylne naroza (wspornik 130, F/4) 0.0283 mm
+ORIGIN lewy przedni rog stolu = X0 Y0; kule (z_positions): lewy przod 14.3, 15.0; tyl 154.2, 295.0; prawy przod 296.0, 15.0
+stol [99.9, -455.4, 334.4, 409.9, -145.4, 337.4]
+zasieg dyszy Y 8.7..304.4
+OK   bryla Z_ramie_lewe 1
+OK   STL Z_ramie_lewe
+CZESC Z_ramie_lewe | 1 szt. | druk 100.6 x 117.0 x 75.1 | 149 g/szt. | nawisy 40 mm2 | 4x M3x10, 2x M5x25+nakretka
+OK   bryla Z_ramie_prawe 1
+OK   STL Z_ramie_prawe
+CZESC Z_ramie_prawe | 1 szt. | druk 100.6 x 117.0 x 75.1 | 149 g/szt. | nawisy 40 mm2 | jw.
+OK   bryla Z_ramie_tyl 1
+OK   STL Z_ramie_tyl
+CZESC Z_ramie_tyl | 1 szt. | druk 78.2 x 114.3 x 75.1 | 175 g/szt. | nawisy 40 mm2 | 4x M3x10, 2x M5x25+nakretka
+OK   bryla Z_silnik_lewy 1
+OK   STL Z_silnik_lewy
+CZESC Z_silnik_lewy | 1 szt. | druk 112.3 x 115.8 x 45.0 | 252 g/szt. | nawisy 592 mm2 | 4x M3x10, 6x M5x12+nakretka T
+OK   bryla Z_silnik_prawy 1
+OK   STL Z_silnik_prawy
+CZESC Z_silnik_prawy | 1 szt. | druk 112.3 x 115.8 x 45.0 | 252 g/szt. | nawisy 592 mm2 | jw.
+OK   bryla Z_silnik_tyl 1
+OK   STL Z_silnik_tyl
+CZESC Z_silnik_tyl | 1 szt. | druk 56.8 x 151.2 x 45.0 | 177 g/szt. | nawisy 181 mm2 | 4x M3x10, 4x M5x12+nakretka T
+OK   bryla Z_lozysko_lewe 1
+OK   STL Z_lozysko_lewe
+CZESC Z_lozysko_lewe | 1 szt. | druk 79.2 x 56.2 x 78.0 | 47 g/szt. | nawisy 0 mm2 | 2x M5x12+nakretka T, 608
+OK   bryla Z_lozysko_prawe 1
+OK   STL Z_lozysko_prawe
+CZESC Z_lozysko_prawe | 1 szt. | druk 79.3 x 56.2 x 78.0 | 47 g/szt. | nawisy 0 mm2 | jw.
+OK   bryla Z_lozysko_tyl 1
+OK   STL Z_lozysko_tyl
+CZESC Z_lozysko_tyl | 1 szt. | druk 40.1 x 117.8 x 55.0 | 52 g/szt. | nawisy 37 mm2 | 2x M5x12+nakretka T, 608
+OK   bryla Z_kula_lewa 1
+OK   STL Z_kula_lewa
+CZESC Z_kula_lewa | 1 szt. | druk 37.0 x 37.0 x 10.0 | 10 g/szt. | nawisy 111 mm2 | 2x M5x12+nakretka T, kula 10
+OK   bryla Z_kula_prawa 1
+OK   STL Z_kula_prawa
+CZESC Z_kula_prawa | 1 szt. | druk 37.0 x 37.0 x 10.0 | 10 g/szt. | nawisy 111 mm2 | jw.
+OK   bryla Z_kula_tyl 1
+OK   STL Z_kula_tyl
+CZESC Z_kula_tyl | 1 szt. | druk 54.0 x 20.0 x 10.0 | 10 g/szt. | nawisy 111 mm2 | jw.
+OK   bryla Z_naroznik_stolu 1
+OK   STL Z_naroznik_stolu
+CZESC Z_naroznik_stolu | 4 szt. | druk 43.9 x 43.9 x 19.0 | 14 g/szt. | nawisy 0 mm2 | 2x M5x12+nakretka T, M3 + sprezyna
+MASA 1387 g | BLEDOW 0

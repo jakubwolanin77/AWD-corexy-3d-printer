@@ -1,0 +1,2 @@
+OK   uchwyt_krancowek_XY: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 42376/42378/42378, nawis >45st 1211 mm2, podstawa 1430 mm2, grubosc min 0.85, udzial scian <1.6 mm 0.3%
+BLEDOW 0

@@ -1,0 +1,26 @@
+OK   zderzak_przod_lewy lapie wozek ok. 1,5 mm za krancem programowym, pole 59 mm2
+OK   zderzak_przod_prawy lapie wozek ok. 1,5 mm za krancem programowym, pole 59 mm2
+OK   zderzak_tyl_0 lapie wozek ok. 1,5 mm za krancem programowym, pole 62 mm2
+OK   zderzak_tyl_2 lapie wozek ok. 1,5 mm za krancem programowym, pole 62 mm2
+OK   bryla zderzak_przod 1
+OK   STL zderzak_przod
+CZESC zderzak_przod | 2 szt. | druk 14.8 x 17.0 x 4.0 | 1 g/szt. | nawisy 0 mm2 | 1x M3x16 z niskim lbem (przez otwor szyny) + nakretka T M3
+OK   bryla zderzak_tyl_TPU 1
+OK   STL zderzak_tyl_TPU
+CZESC zderzak_tyl_TPU | 4 szt. | druk 11.0 x 5.6 x 4.0 | 0 g/szt. | nawisy 0 mm2 | przykleic do wspornikow tylnych na wysokosci wozka; TPU
+OK   bryla prowadnica_wiazki_PTFE 1
+OK   STL prowadnica_wiazki_PTFE
+CZESC prowadnica_wiazki_PTFE | 1 szt. | druk 40.0 x 50.0 x 23.9 | 20 g/szt. | nawisy 36 mm2 | 2x M5x12 + podkladka + nakretka T, opaski 2,5 mm
+OK   bryla plytka_ADXL 1
+OK   STL plytka_ADXL
+CZESC plytka_ADXL | 1 szt. | druk 34.0 x 26.0 x 4.0 | 3 g/szt. | nawisy 0 mm2 | 2x M3x10, 2 opaski
+OK   bryla szablon_belki_lewy 1
+OK   STL szablon_belki_lewy
+CZESC szablon_belki_lewy | 1 szt. | druk 54.0 x 24.0 x 5.0 | 2 g/szt. | nawisy 0 mm2 | proba przed drukiem uchwytow
+OK   bryla szablon_belki_prawy 1
+OK   STL szablon_belki_prawy
+CZESC szablon_belki_prawy | 1 szt. | druk 54.0 x 24.0 x 5.0 | 2 g/szt. | nawisy 0 mm2 | proba przed drukiem uchwytow
+OK   bryla tulejka_stolu 1
+OK   STL tulejka_stolu
+CZESC tulejka_stolu | 1 szt. | druk 4.8 x 4.8 x 6.0 | 0 g/szt. | nawisy 0 mm2 | punkt staly plyty grzewczej, lewy przedni naroznik
+MASA 29 g | BLEDOW 0

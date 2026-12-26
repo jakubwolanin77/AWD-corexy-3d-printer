@@ -1,0 +1,54 @@
+PROPOZYCJE ZMIAN DO printer.cfg (po montazu mechaniki v2). Oryginalu nie zmienilem.
+
+UKLAD: ponizsze liczby zakladaja, ze X0 Y0 dyszy = lewy przedni rog stolu 310x310.
+Po zbazowaniu podjedz dysza nad ten rog i odczytaj wspolrzedne (x0, y0). Dodaj x0 do kazdego X, y0 do kazdego Y.
+
+[stepper_x]
+  position_endstop: 0, position_min: 0, position_max: 310.
+  Mechanicznie jest miejsce do ok. 314 (z zapasem 20 mm na BLTouch obok glowicy) lub 334 (bez niego).
+[stepper_y]
+  Dotad: position_endstop 265, position_max 265.
+  Z modelu: position_endstop: 304, position_max: 304, position_min: 9 (wzgledem przedniego rogu stolu).
+  Po montazu zmierz: styk zderzaka ma wypasc 1-2 mm za position_min i position_max.
+
+[stepper_z]
+  Dotad: position_max 270. Skok mechaniczny z modelu 287,5 mm.
+  Propozycja: position_max: 280, dopiero gdy sprawdzisz recznie, ze stol zjezdza tak nisko bez kolizji.
+
+[bltouch]   zamiast [probe]; piny sa w Twoim pliku zakomentowane: sensor_pin ^PB15, control_pin PB14. Sprawdz z okablowaniem.
+  x_offset: OX   # CZEKA NA POMIAR, ok. +20 (sonda po prawej stronie glowicy)
+  y_offset: OY   # CZEKA NA POMIAR, ok. 0
+  z_offset: z PROBE_CALIBRATE
+  stow_on_each_sample: True (domyslne, zostaw na poczatek; przejazdy z wysunietym trzpieniem sa mniej bezpieczne)
+  probe_with_touch_mode: False (domyslne; wlacz tylko, gdy dokumentacja Twojej wersji sondy to dopuszcza)
+  Usun: [probe] od Klicky, makra ATTACH_PROBE, DETACH_PROBE, _CHECK_PROBE_CONNECTION, _KLICKY_VARIABLES
+  i PROBE_ZNACZNIK_*, a takze ich wywolania w LEVEL_BED, starcie wydruku i bazowaniu.
+  endstop_pin osi Z: probe:z_virtual_endstop zostaje.
+
+[z_tilt]   kolejnosc jak dotad: stepper_z = przod-lewy, stepper_z1 = tyl, stepper_z2 = przod-prawy
+z_positions:            # srodki kul, nie zaleza od sondy
+    14.3, 15.0
+    154.2, 295.0
+    296.0, 15.0
+points:                 # polozenie DYSZY = kula minus offset, przyciete do 0..310 i 9..304
+    wzor: 14.3-OX, 15-OY / 154.2-OX, 295-OY / 296-OX, 15-OY
+    OX=+20, OY=0:   0, 15  / 134, 295 / 276, 15
+    OX=-20, OY=0:  34, 15  / 174, 295 / 310, 15
+  retries 8 i retry_tolerance 0.025 zostaw.
+
+[bed_mesh]              # polozenie SONDY
+  wzor: mesh_min X = max(10, OX),  Y = max(10, 9+OY);  mesh_max X = min(300, 310+OX),  Y = min(300, 304+OY)
+  OX=+20, OY=0: mesh_min 20, 10   mesh_max 300, 300
+  OX=-20, OY=0: mesh_min 10, 10   mesh_max 290, 300
+  Dla OY rownego +/-10: OY=+10 daje min Y 19, OY=-10 daje max Y 294.
+  probe_count: 7, 7     # dotad 5, 5
+  horizontal_move_z: co najmniej 10; dotychczasowe 15 w z_tilt jest dobre (trzpien wystaje ok. 5 mm pod dysze)
+
+[homing_override] i [stepper_x]/[stepper_y1] run_current 0.100
+  Zostaw. 0.100 A to prad silnika pomocniczego przy bazowaniu, makro podnosi go potem do 1.100 A.
+
+DO ZROBIENIA PRZED PIERWSZYM RUCHEM
+  1. Krancowki: uchwyt krancowki_XY, X wciska plyta glowicy, Y wciska lewy uchwyt gantry. Sprawdz QUERY_ENDSTOPS, naciskajac palcem.
+  2. Kierunki 4 silnikow XY sprawdz pojedynczo (STEPPER_BUZZ), z paskami zdjetymi.
+  3. Input shaper zmierz od nowa.
+  4. Przy pierwszym bazowaniu trzymaj reke na wylaczniku.

@@ -1,0 +1,9 @@
+# Przeprojektowanie drukarki, wersja 2 (w toku)
+
+- `LISTA_CZESCI.md`: co dokupić, poszukać, wykorzystać ponownie
+- `parts_v2`, `os_Z`, `pasek_X`, `krancowki`, `dodatki`: części do druku (STEP, STL, 3MF)
+- `przyrzady`: przyrządy do ustawienia ramy i kolejność montażu
+- `raport`: raporty etapów i widoki całej drukarki
+- `skrypty`: skrypty FreeCAD i Python, z których powstały części; ścieżki i dane wejściowe są lokalne
+
+**Uchwytów gantry nie drukuj przed pomiarem otworów w belce karbonowej.** Części nie są jeszcze sprawdzone fizycznie.

@@ -1,6 +1,6 @@
 # Etap 9: co wziąć ze starych Anetów
 
-Model nie jest podany, więc przyjąłem **Anet A8**. Ilości są na jedną drukarkę, z instrukcji Aneta. Zmierz każdą część przed użyciem.
+Są dwie rozebrane drukarki i mało z nich zostało. Modelu nie znam, więc przyjąłem **Anet A8**. Ilości to stan fabryczny jednej drukarki, czyli **podpowiedź, co może się znaleźć**. Nic koniecznego od nich nie zależy, wszystko da się kupić.
 
 ## 1. Brać
 | Z Aneta A8 | Ile jest | Do czego u nas | Warunek |
@@ -21,7 +21,7 @@ Model nie jest podany, więc przyjąłem **Anet A8**. Ilości są na jedną druk
 |---|---|
 | Silniki NEMA17, 40 mm, ok. 0,4 Nm | zapas do osi Z. Najpierw odczytaj prąd: spotyka się wersje 0,9 A i 1,68 A. Nie do XY |
 | Wentylatory 4010 i dmuchawa 5015, 12 V | Twoje obecne już pasują. Anetowe tylko na wyjściu ze zworką ustawioną na **12 V** (Octopus ma wybór 5/12/24 V) |
-| Pręty M8, 2 × 400 i 1 × 150 mm | usztywnienie ramy, patrz niżej |
+| Pręty M8 i nakrętki M8 | **nóżki, etap 11**: 4 odcinki po 50 mm i 16 nakrętek |
 
 ## 3. Nie brać
 | Część | Powód |
@@ -35,18 +35,7 @@ Model nie jest podany, więc przyjąłem **Anet A8**. Ilości są na jedną druk
 | Śruby M5 | Anet ich nie ma |
 
 ## 4. Warianty, które policzyłem
-**Pręty M8 zamiast płaskowników 20×3**
-
-| | Przekrój | Kołysanie w Y |
-|---|---|---|
-| bez usztywnień | – | ok. 20 Hz |
-| płaskowniki 20×3, na krzyż | 60 mm² | ok. 50 Hz |
-| pręty M8, na krzyż | 36,6 mm² | ok. 41 Hz [S] |
-| pręt M8, jedna przekątna na bok | 36,6 mm² | ok. 32 Hz [S] |
-
-- Wartości dla prętów przeliczyłem z proporcji przekrojów, bez podatności końców. Realnie będzie mniej.
-- Przekątna ma ok. 70 cm, więc trzeba łączyć dwa pręty 400 mm złączką M8. Na krzyż potrzeba 8 prętów, czyli czterech Anetów.
-- **Zalecam płaskowniki**: są sztywniejsze i płaskie, więc mniej przeszkodzą pod pleksą. Pręty mają sens, jeśli chcesz nic nie kupować. Plików do druku to nie zmienia.
+**Pręty M8 zamiast płaskowników 20×3:** na krzyż dają tyle samo, 35 Hz zamiast 12 Hz na nóżkach (`ETAP_10_dostepnosc_i_scinki.md`). Trzeba jednak 8 prętów i złączek, a płaskowniki kosztują ok. 28 zł i są płaskie, więc łatwiej założyć pleksę. **Zalecam płaskowniki.**
 
 **Kołki Ø5 z prętów Ø8:** zmieniłyby się wszystkie ramiona i wysokość kul, a hartowany pręt trzeba ciąć szlifierką. Sześć gotowych kołków to drobny wydatek, więc nie zmieniam projektu.
 
@@ -57,14 +46,13 @@ Model nie jest podany, więc przyjąłem **Anet A8**. Ilości są na jedną druk
 | Łożysko 608 | 3 |
 | Kula stalowa Ø10 | 3 |
 | Kołek Ø5×20 | 6 |
-| Pręt lub wkręt M5x60 i nakrętka samohamowna M5 | po 3 |
-| Sprężyna 1,2 × Ø10 × 25 mm | 3, tylko gdy anetowe nie przejdą próby |
+| Pręt gwintowany (3 × 65 mm) i nakrętka samohamowna | po 3 |
+| Sprężyna Ø10×25 mm | 3, tylko gdy anetowe nie przejdą próby |
 | Śruba M3x8 z łbem kulistym | 8 |
-| Podkładki regulacyjne M5 | wg listy |
 | Śruby i nakrętki T M5, których nie masz | wg `LISTA_CZESCI.md` |
 | Tulejka gwintowana M3 | 8 |
 | Moduł MOSFET 24 V, min. 25 A, bezpiecznik 15 A z oprawką, bezpiecznik termiczny | po 1, gdy stół bierze ponad 10 A |
-| Filament ASA | ok. 2,7 kg pełnych brył |
+| Filament ASA | ok. 3,3 kg pełnych brył |
 
 ## 6. Inne modele
 - **A6:** śruby T8 mają 318 mm, też za krótkie. Pręty M8 400 mm × 2, 4 sprężyny.

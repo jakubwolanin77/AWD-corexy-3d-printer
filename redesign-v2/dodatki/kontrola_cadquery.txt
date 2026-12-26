@@ -1,4 +1,7 @@
 OK   plytka_ADXL: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 3228/3228/3228, nawis >45st 0 mm2, podstawa 807 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
+OK   podkladka_M5_0_4: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 23/23/23, nawis >45st 0 mm2, podstawa 56 mm2, grubosc min 0.40, udzial scian <1.6 mm 85.4%
+OK   podkladka_M5_0_6: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 34/34/34, nawis >45st 0 mm2, podstawa 56 mm2, grubosc min 0.60, udzial scian <1.6 mm 79.8%
+OK   podkladka_M5_1_0: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 56/56/56, nawis >45st 0 mm2, podstawa 56 mm2, grubosc min 1.00, udzial scian <1.6 mm 71.1%
 OK   prowadnica_wiazki_PTFE: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 18350/18356/18356, nawis >45st 144 mm2, podstawa 1890 mm2, grubosc min 1.56, udzial scian <1.6 mm 0.5%
 OK   szablon_belki_lewy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 1501/1501/1501, nawis >45st 0 mm2, podstawa 1079 mm2, grubosc min 0.35, udzial scian <1.6 mm 61.5%
 OK   szablon_belki_prawy: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 1500/1500/1500, nawis >45st 0 mm2, podstawa 1078 mm2, grubosc min 0.05, udzial scian <1.6 mm 61.3%

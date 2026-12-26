@@ -1,0 +1,3 @@
+OK   zastrzal_zlacze_A: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 24159/24159/24159, nawis >45st 24 mm2, podstawa 3096 mm2, grubosc min 5.00, udzial scian <1.6 mm 0.0%
+OK   zastrzal_zlacze_B: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 24159/24159/24159, nawis >45st 24 mm2, podstawa 3096 mm2, grubosc min 5.00, udzial scian <1.6 mm 0.0%
+BLEDOW 0

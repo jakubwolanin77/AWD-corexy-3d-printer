@@ -40,12 +40,14 @@ def pi():     # USB do srodka ramy (X rosnie), USB-C zasilania do gory
     for z in(262,282): s=s.cut(slot(2.6,4,14,z,0,30,'z')).cut(slot(2.6,4,118,z,0,30,'z')).cut(slot(2.6,4,111,z,0,30,'z'))
     return s.cut(slot(26,16,64,273,0,30))
 XC=367.5      # srodek zasilacza w poziomie, miedzy slupkami 225 i 510
-def zas(z=0,strona=1):        # strona 1: slupek 510; otwory zasilacza M4 150 x 50
-    s=box(XC+60,10,z-36,520,18,z+36).edges('|Y').fillet(4)
-    for q in(-25,25): s=s.cut(slot(4.5,18,XC+75,z+q,0,30)).cut(slot(9,18,XC+75,z+q,0,13.4))
+def zas(z=0,strona=1):        # uchwyt uniwersalny: polka od dolu i tasma/opaska 20 mm; M4 opcjonalnie. strona 1: slupek 510
+    s=box(XC+58,10,z-73,520,18,z+75).edges('|Y').fillet(4).union(box(XC+58,10,z-66,XC+128,44,z-60)).union(box(XC+58,10,z-72,XC+64,30,z-60))
+    s=s.union(box(XC+122,10,z-72,XC+128,30,z-60))
+    for q in range(17,72,9): s=s.cut(box(XC+82,0,z+q,XC+104,30,z+q+4))
+    s=s.cut(box(XC+82,0,z-71,XC+104,30,z-66.8))
+    for q in(-25,8): s=s.cut(slot(4.5,14,XC+74,z+q,0,30)).cut(slot(9,14,XC+74,z+q,0,13.4))
     for q in(-26,26): s=s.cut(slot(5.4,3,510.1,z+q,0,30,'z'))
-    for q in(-25,25): s=s.cut(slot(2.6,4,XC+98,z+q,0,30,'z')).cut(slot(2.6,4,XC+106,z+q,0,30,'z'))
-    return s if strona>0 else s.rotate((XC,0,z),(XC,1,z),180)
+    return s if strona>0 else s.mirror('YZ',(XC,0,0))
 def dystans(z=0):
     s=box(216.2,-10,z-34,234.2,10,z+34).edges('|Y').fillet(3)
     for q in(-26,26): s=s.cut(slot(5.4,3,225.2,z+q,-20,30,'z'))
@@ -62,17 +64,17 @@ def oslona(Wz,Hz,L=60,n=2):   # nasadka na koniec z zaciskami, dlawiki PG7 (otwo
     for q in(.25,.75): s=s.cut(box((Wz+2*t)*q-3,-1,L-9,(Wz+2*t)*q+3,Hz+3*t+2,L-6.5))   # szczeliny na opaske dookola obudowy
     return s
 P['taca_Octopus_Max_EZ']=(taca(),('X',90)); P['wentylatory_4x4010']=(went(),('X',90)); P['plytka_Raspberry_Pi4']=(pi(),('X',90))
-P['zasilacz_wspornik']=(zas(),('X',90)); P['zasilacz_dystans_20']=(dystans(),('X',90)); P['zasilacz_5V_polka']=(z5(),('X',90))
+P['zasilacz_wspornik_P']=(zas(),('X',90)); P['zasilacz_wspornik_L']=(zas(0,-1),('X',90)); P['wentylatory_dystans_5']=(box(-5,-5,0,5,5,5).cut(cyl(3.4,9,(0,0,-1))),None); P['zasilacz_dystans_20']=(dystans(),('X',90)); P['zasilacz_5V_polka']=(z5(),('X',90))
 P['oslona_230V_LRS600_wzor']=(oslona(124,41),None); P['oslona_230V_LRS350_wzor']=(oslona(115,30),None)
 if __name__=='__main__':
     save(P,OUT); E=cq.exporters.export
-    for n,s in dict(zw24P=zas(122),zw24L=zas(122,-1),zw48P=zas(262),zw48L=zas(262,-1),dy24=dystans(122),dy48=dystans(262)).items(): E(s,f'cache/swiat/{n}.step')
-    for n in('zasilacz_wspornik','zasilacz_dystans_20','oslona_230V_LRS600_wzor','oslona_230V_LRS350_wzor','kotwa_opaski','oslona_rowka_200','przepust_polowka_13','przepust_polowka_8','dystans_pleksi_15'):
+    for n,s in dict(zw24P=zas(110),zw24L=zas(110,-1),zw48P=zas(262),zw48L=zas(262,-1),dy24=dystans(110),dy48=dystans(262)).items(): E(s,f'cache/swiat/{n}.step')
+    for n in('zasilacz_wspornik_P','zasilacz_wspornik_L','wentylatory_dystans_5','zasilacz_dystans_20','oslona_230V_LRS600_wzor','oslona_230V_LRS350_wzor','kotwa_opaski','oslona_rowka_200','przepust_polowka_13','przepust_polowka_8','dystans_pleksi_15'):
         if os.path.exists(f'cache/swiat/{n}.step'): os.remove(f'cache/swiat/{n}.step')
     # atrapy
     y=10+G+ST; oct_=box(XB-160,y,ZB,XB,y+PCB,ZB+100).union(box(XB-18,y+PCB,ZB+12.6,XB,y+PCB+14.1,ZB+89)).union(box(XB-150,y+PCB,ZB+94,XB-22.5,y+PCB+12,ZB+100)).union(box(XB-55,y+PCB,ZB,XB-14.5,y+PCB+14.2,ZB+10.6))
     for x,z in((31,79),(49.8,79),(68.6,79),(87.3,79),(105.9,79),(124.5,79),(142.7,79),(106.5,43.5),(122.7,45),(138.7,46.8)): oct_=oct_.union(box(XB-x-9.5,y+PCB,ZB+z-9.5,XB-x+9.5,y+PCB+29,ZB+z+9.5))
     f=None
     for bx,by in WENT: x,z=bw(bx,by); q=box(x-20,y+PCB+H_WENT+4,z-20,x+20,y+PCB+H_WENT+14,z+20); f=q if f is None else f.union(q)
-    A=dict(Octopus=oct_,went4010=f,Pi=box(30,23,246,115,24.6,302).union(box(95,24.6,250,118,41,300)),PSU24=box(XC-112.5,18,60,XC+112.5,59,184),PSU48=box(XC-107.5,18,204.5,XC+107.5,48,319.5),PSU5=box(400,15,370,480,45,420))
+    A=dict(Octopus=oct_,went4010=f,Pi=box(30,23,246,115,24.6,302).union(box(95,24.6,250,118,41,300)),PSU24=box(XC-112.5,18,50,XC+112.5,59,174),PSU48=box(XC-107.5,18,202,XC+107.5,48,317),PSU5=box(400,15,370,480,45,420))
     for n,s in A.items(): E(s,f'cache/swiat/atrapa_{n}.step')

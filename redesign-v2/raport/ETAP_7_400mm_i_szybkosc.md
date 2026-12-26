@@ -179,6 +179,8 @@ Poprzednio założyłem, że cała siła bramy od razu przyspiesza ramę o masie
 - **Twój wariant awaryjny 60 N siły bramy:** docisk 40 N wystarcza z wydrukiem do ok. 0,5–1 kg, 60 N do ok. 2 kg.
 - **Serii zygzaków trafiających w rezonans żaden docisk nie utrzyma.** To długie serie krótkich, równych linii, np. wąskie wypełnienie. Pomagają płaskowniki na bokach i mniejsze przyspieszenie wypełnienia. Tłumienie jest założeniem, więc wartości w tej kolumnie są orientacyjne.
 
+> Kupna sprężyna może być inna (`ETAP_10_dostepnosc_i_scinki.md`). Liczy się 40 N, czyli 4 kg na wadze.
+
 ### Docisk w projekcie
 Przy każdej kuli, 18 mm obok, z ramy stołu schodzi szpilka M5. Przechodzi z luzem 2 mm przez ramię, a sprężyna pod ramieniem ciągnie stół w dół.
 

@@ -3,7 +3,9 @@ OK   oslona_230V_LRS600_wzor: STL szczelna True, 3MF szczelna True, objetosc STE
 OK   plytka_Raspberry_Pi4: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 44135/44137/44137, nawis >45st 0 mm2, podstawa 8107 mm2, grubosc min 2.45, udzial scian <1.6 mm 0.0%
 OK   taca_Octopus_Max_EZ: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 201362/201368/201368, nawis >45st 0 mm2, podstawa 35787 mm2, grubosc min 1.44, udzial scian <1.6 mm 0.1%
 OK   wentylatory_4x4010: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 44928/44945/44945, nawis >45st 0 mm2, podstawa 11236 mm2, grubosc min 1.95, udzial scian <1.6 mm 0.0%
+OK   wentylatory_dystans_5: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 455/455/455, nawis >45st 0 mm2, podstawa 91 mm2, grubosc min 3.30, udzial scian <1.6 mm 0.0%
 OK   zasilacz_5V_polka: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 37333/37334/37334, nawis >45st 0 mm2, podstawa 7467 mm2, grubosc min 4.50, udzial scian <1.6 mm 0.0%
 OK   zasilacz_dystans_20: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 22761/22762/22762, nawis >45st 0 mm2, podstawa 1138 mm2, grubosc min 3.80, udzial scian <1.6 mm 0.0%
-OK   zasilacz_wspornik: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 49616/49617/49617, nawis >45st 257 mm2, podstawa 6054 mm2, grubosc min 1.63, udzial scian <1.6 mm 0.0%
+OK   zasilacz_wspornik_L: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 115264/115265/115265, nawis >45st 221 mm2, podstawa 12808 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
+OK   zasilacz_wspornik_P: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 115264/115265/115265, nawis >45st 221 mm2, podstawa 12808 mm2, grubosc min 2.00, udzial scian <1.6 mm 0.0%
 BLEDOW 0

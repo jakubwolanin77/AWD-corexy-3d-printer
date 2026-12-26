@@ -8,7 +8,7 @@ Oparte na schemacie z pracy (Załącznik 1, rys. 81, rozdz. 4.5) i `printer.cfg`
 - **Zalecenie:** zewnętrzny moduł MOSFET na 24 V DC, min. 25 A ciągłe z radiatorem. BED-OUT tylko nim steruje, a prąd stołu płynie z zasilacza przez osobny bezpiecznik 15 A.
 - Najpierw zmierz rezystancję zimnej grzałki. 24 V podzielone przez omy to prąd: powyżej 2,4 Ω mieścisz się w 10 A.
 - `max_power` w Klipperze tego nie rozwiązuje: ogranicza średnią moc, a w impulsie płynie pełny prąd.
-- Dodaj **bezpiecznik termiczny** na spodzie stołu, w szereg z grzałką. Temperatura zadziałania powyżej Twojej maksymalnej, prąd min. 15 A DC.
+- Dodaj **bezpiecznik termiczny** na spodzie stołu, w szereg z grzałką, na min. 15 A prądu stałego. Popularny KSD9700 ma tylko 5 A, patrz `ETAP_10_dostepnosc_i_scinki.md`.
 
 ## 2. Gdzie co jest
 W modelu CAD nie było elektroniki, więc zaproponowałem miejsce: **za tyłem ramy**, poza przyszłą komorą. Wszystko trzyma się na śrubach M5 i nakrętkach T, bez wiercenia.
@@ -20,16 +20,16 @@ W modelu CAD nie było elektroniki, więc zaproponowałem miejsce: **za tyłem r
 | Octopus Max EZ | prawa góra; zasilanie płyty wychodzi w stronę zasilaczy, USB na zewnątrz | `taca_Octopus_Max_EZ` |
 | Wentylatory 4010, 3–4 szt. | nad sterownikami, dmuchają na radiatory, wylot bokami i przez okno | `wentylatory_4x4010` |
 | Raspberry Pi 4 | pod Octopusem, USB do środka, zasilanie od góry | `plytka_Raspberry_Pi4` |
-| Zasilacz 24 V | lewy dół | `zasilacz_wspornik` ×2, `zasilacz_dystans_20` |
+| Zasilacz 24 V | lewy dół | `zasilacz_wspornik_P`, `_L`, `zasilacz_dystans_20` |
 | Zasilacz 48 V | lewy środek | jak wyżej |
 | Zasilacz 5 V do Pi | lewa góra, na opaskach | `zasilacz_5V_polka` |
 
 **Wentylatory:** TMC5160 siedzą w gniazdach 1, 2, 4 i 9. Obsadź trzy miejsca: skrajne od strony zasilania, środkowe w górnym rzędzie i to w dolnym. Czwarte jest opcjonalne. Rozstaw otworów 32 mm to typowa wartość dla 4010, sprawdź na swoich.
 
 **Zanim wydrukujesz:**
-- Zmierz wysokość płyty ze sterownikami. Założyłem najwyżej 29 mm nad laminatem [S], wentylatory są na 40 mm.
-- Zmierz zasilacze. Wsporniki pasują do otworów M4 150 × 50 mm z regulacją ±9 mm wzdłuż. Tak mają Mean Well LRS-600 i LRS-350. Inny rozstaw poprawisz w `mke.py`.
-- Śruby M4 mogą wejść w zasilacz **najwyżej 3 mm**. M4x8 z podkładką wchodzi na 2,6 mm.
+- Wysokość płyty ze sterownikami to szacunek. Założyłem najwyżej 29 mm nad laminatem [S], wentylatory są na 40 mm.
+- Zasilaczy nie trzeba mierzyć. Wspornik ma półkę i szczeliny na taśmę 20 mm, a zakres wymiarów jest w `ETAP_10_dostepnosc_i_scinki.md`, rozdz. 4.
+- Jeśli użyjesz śrub, M4 mogą wejść w zasilacz **najwyżej 3 mm**. M4x8 z podkładką wchodzi na 2,6 mm.
 - `oslona_230V_*_wzor` to **wzory** pod LRS. Nie drukuj, dopóki nie znasz wymiarów i miejsca wentylatora w zasilaczu.
 - Wersja 80 lub 120 mm: zmień `WENT`, średnicę i rozstaw w `mke.py` (71,5 i 105 mm).
 
@@ -132,7 +132,7 @@ Pomiar w całym ruchu, względem zewnętrznych płaszczyzn profili (530 × 530 �
 | Taca (4), Pi (2), półka 5 V (2), uchwyty pętli (4) | 12 × M5x12, po 2 podkładki, nakrętka T |
 | Wsporniki zasilaczy do słupka zewnętrznego | 4 × M5x14, 1 podkładka, nakrętka T |
 | Wsporniki zasilaczy do słupka środkowego, przez dystans | 4 × M5x35, 2 podkładki, nakrętka T |
-| Zasilacze | 8 × M4x8 z podkładką |
+| Zasilacze | 4 taśmy lub rzepy 20 mm; opcjonalnie M4x8 z podkładką |
 | Octopus | 4 × M3x8 + tulejka gwintowana M3 |
 | Płyta wentylatorów | 4 × M3x10 + tulejka gwintowana M3 |
 | Wentylatory | 4 na sztukę: M3x16 lub M3x18 + nakrętka |

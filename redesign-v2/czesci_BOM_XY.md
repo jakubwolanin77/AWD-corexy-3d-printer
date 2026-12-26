@@ -13,7 +13,7 @@ ASA, 0,2 mm, 6 obrysów, żyroid min. 60%, a `FR`, `t022`, `t023` 100%. Pliki ST
 | M5x14 + podkładka + nakrętka T | 4 | FL do profilu przedniego 2, t022 z góry 2 |
 | M5x16 + 2 podkładki + nakrętka T | 4 | FL do profilu Y i słupka |
 | M5x16 z łbem kulistym (ISO 7380) + podkładka + nakrętka T | 1 | t022 do słupka |
-| M5x18 + 2 podkładki + nakrętka T | 2 | FR od środka |
+| M5x20 + 4 podkładki + nakrętka T (dawniej M5x18 + 2) | 2 | FR od środka |
 | M5x25 + podkładka + nakrętka | 8 | blokada sań |
 | M5x45 + nakrętka | 4 | napinanie |
 | M5x40 + nakrętka + 2 podkładki 1 mm | 2 | osie t022, t023 |

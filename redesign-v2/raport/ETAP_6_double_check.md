@@ -145,7 +145,7 @@ Każdą śrubę sprawdziłem na siatkach złożenia: grubość materiału, ile w
 | FL do profilu Y i słupka | M5x16 | 2 | 4 |
 | FL do profilu przedniego (+ 1 mm podkładek pod stopką) | M5x14 | 1 | 2 |
 | FR z zewnątrz | M5x14 | 2 | 3 |
-| FR od środka | M5x18 | 2 | 2 |
+| FR od środka | M5x20 (dawniej M5x18 i 2 podkładki) | 2 | 4 |
 | t022 z góry | M5x14 | 1 | 2 |
 | t022 do słupka | **M5x16 z łbem kulistym (ISO 7380)** | 1 | 1 |
 | t023 do słupka / do profilu Y | M5x12 / M5x14 | 1 / 2 | 2 / 1 |

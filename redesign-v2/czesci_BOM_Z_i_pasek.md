@@ -13,8 +13,8 @@ ASA, 0,2 mm, 6 obrysów. Ramiona: wypełnienie 100%, mocowania silników min. 60
 | Kołek stalowy Ø5×20 | 6 | rowki V w ramionach, wklejane |
 | Magnes Ø10×5, odporny na min. 100 °C (np. N35SH) | 3 | **teraz opcjonalny**, stół trzymają sprężyny |
 | M3x8 z łbem kulistym (ISO 7380) | 8 | docisk paska; zwykły imbus będzie wystawał w stronę dmuchaw |
-| Sprężyna naciskowa, drut 1,2, Ø10, długość 25 mm (ok. 5 N/mm) | 3 | docisk stołu do kul, weź 1–2 na zapas |
-| Wkręt bez łba M5x60 lub pręt M5 ucięty na 60 mm | 3 | szpilka docisku |
+| Sprężyna Ø10×25, patrz `raport/ETAP_10_dostepnosc_i_scinki.md` | 3 | docisk stołu do kul, weź 1–2 na zapas |
+| Pręt gwintowany ucięty na 65 mm: M5, a do zielonej sprężyny M4 | 3 | szpilka docisku |
 | Nakrętka samohamowna M5 | 3 | regulacja docisku |
 | Sprężyny pod stół M3 | 4 | mogą zostać obecne |
 
@@ -26,7 +26,7 @@ ASA, 0,2 mm, 6 obrysów. Ramiona: wypełnienie 100%, mocowania silników min. 60
 | M5x14 + 2 podkładki + nakrętka T | 18 | mocowania silników 16, tylne łożysko 2 |
 | M5x14 + podkładka + nakrętka T | 4 | przednie łożyska |
 | M5x12 + podkładka + nakrętka T | 11 | kule 3, narożniki stołu 8 |
-| szpilka M5x60 + nakrętka T, nakrętka M5, nakrętka samohamowna, 3 podkładki | 3 kpl. | docisk przy każdej kuli |
+| szpilka 65 mm + nakrętka T, nakrętka M5, nakrętka samohamowna, 3 podkładki | 3 kpl. | docisk przy każdej kuli |
 | M5x30 + nakrętka, podkładka z przodu 1, z tyłu 2 | 6 | klocki nakrętek Tr8 |
 
 ## Montaż osi Z
@@ -45,7 +45,7 @@ ASA, 0,2 mm, 6 obrysów. Ramiona: wypełnienie 100%, mocowania silników min. 60
 7. **Docisk stołu**, przy każdej kuli:
    - Zanim położysz ramę: wkręć szpilkę w nakrętkę T na ok. 4,5 mm, tak żeby nie oparła się o dno rowka. Zablokuj ją podkładką i nakrętką M5 w dużym zagłębieniu klocka `Z_kula_*`. Ta nakrętka trzyma też klocek.
    - Szpilka przechodzi z luzem 2 mm przez otwór w ramieniu. Od dołu załóż sprężynę, podkładkę i nakrętkę samohamowną.
-   - Dokręcaj, aż sprężyna skróci się **z 25 do 17 mm**, czyli do ok. 40 N. Sprawdź na wadze kuchennej: ściśnięta do 17 mm ma pokazać ok. 4 kg.
+   - Długość ustal na wadze kuchennej: ściskaj sprężynę, aż waga pokaże **4 kg**, i zmierz ją. Na tyle dokręć nakrętkę. Zielona narzędziowa 10 N/mm: z 25 do **21 mm**. Sprężyna nie może być ściśnięta do końca.
    - Wszystkie trzy ustaw jednakowo, potem zrób `Z_TILT_ADJUST` i siatkę stołu.
    - Żeby zdjąć stół, odkręć trzy nakrętki samohamowne.
 

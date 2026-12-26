@@ -1,0 +1,4 @@
+OK   nozka_dolna: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 14508/14478/14478, nawis >45st 1237 mm2, podstawa 367 mm2, grubosc min 2.70, udzial scian <1.6 mm 0.0%
+OK   nozka_gorna: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 23975/23973/23973, nawis >45st 0 mm2, podstawa 2325 mm2, grubosc min 3.35, udzial scian <1.6 mm 0.0%
+OK   nozka_wkladka_TPU: STL szczelna True, 3MF szczelna True, objetosc STEP/STL/3MF 5982/5976/5976, nawis >45st 0 mm2, podstawa 1255 mm2, grubosc min 3.50, udzial scian <1.6 mm 0.0%
+BLEDOW 0

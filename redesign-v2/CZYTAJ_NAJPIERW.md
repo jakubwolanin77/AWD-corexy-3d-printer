@@ -13,7 +13,10 @@ Trzy `Z_lozysko_*` zmieniły się **jeszcze raz** 26.12 (etap 7), bo wózek Z mi
 - Foldery `elektronika` i `kable`, opis w `raport/ETAP_8_kable_elektronika.md`.
 - **Stół według pracy bierze 12,5 A, a wyjście płyty ma 10 A ciągłe.** Zmierz rezystancję grzałki, zanim podłączysz ją prosto do płyty.
 - Kolejność: rama i osie, potem taca, Pi i zasilacze, potem pętla stołu i silniki, na końcu wiązka głowicy. Przed włączeniem przejedź ręcznie całe X, Y i Z.
-- Części z Anetów: `raport/ETAP_9_czesci_z_Aneta.md`.
+- Uchwyty zasilaczy: drukuj `zasilacz_wspornik_P` i `_L`. Wcześniejszego `zasilacz_wspornik` nie używaj.
+- Części z Anetów: `raport/ETAP_9_czesci_z_Aneta.md`. Sklepy, ceny i zamienniki: `raport/ETAP_10_dostepnosc_i_scinki.md`.
+- **Nóżki:** folder `nozki`, opis w `raport/ETAP_11_nozki.md`. Załóż je po ustawieniu ramy przyrządami, przed pomiarem input shapera.
+- **Płaskowniki 20×3 na bokach są teraz zalecane:** podnoszą kołysanie z 12 do 35 Hz.
 
 ## Śruby Tr8 400 mm: wybrany wariant
 - **Drukuj ramiona z `os_Z_400`.** Ramion z `os_Z_350` nie drukuj, pasują tylko do starych śrub.

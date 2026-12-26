@@ -9,6 +9,12 @@ Trzy `Z_lozysko_*` zmieniły się **jeszcze raz** 26.12 (etap 7), bo wózek Z mi
 
 **Zmienione przy docisku stołu (26.12):** wszystkie ramiona Z (`os_Z_400`, `os_Z_350`) i trzy `Z_kula_*`. Wcześniejszych nie drukuj.
 
+## Elektronika i kable (nowe)
+- Foldery `elektronika` i `kable`, opis w `raport/ETAP_8_kable_elektronika.md`.
+- **Stół według pracy bierze 12,5 A, a wyjście płyty ma 10 A ciągłe.** Zmierz rezystancję grzałki, zanim podłączysz ją prosto do płyty.
+- Kolejność: rama i osie, potem taca, Pi i zasilacze, potem pętla stołu i silniki, na końcu wiązka głowicy. Przed włączeniem przejedź ręcznie całe X, Y i Z.
+- Części z Anetów: `raport/ETAP_9_czesci_z_Aneta.md`.
+
 ## Śruby Tr8 400 mm: wybrany wariant
 - **Drukuj ramiona z `os_Z_400`.** Ramion z `os_Z_350` nie drukuj, pasują tylko do starych śrub.
 - Reszta osi Z jest w `os_Z`.

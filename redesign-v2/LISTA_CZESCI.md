@@ -3,80 +3,87 @@
 Źródła: **praca** = praca inżynierska, **model** = złożenie CAD, **cfg** = printer.cfg, **założenie** = przyjąłem, sprawdź.
 
 ## 1. Dokupić
-| Część | Szt. | Do czego |
-|---|---|---|
-| **Śruba trapezowa Tr8x8 (skok 8 mm, 4-zwojna), 400 mm** | 3 | oś Z; prosta, z gładkim lub sfazowanym końcem. Nie bierz Tr8x2 ani 450 mm |
-| Łożysko 608 (8×22×7) | 3 | górne podparcie śrub Tr8 |
-| Kula stalowa Ø10 | 3 | podparcie stołu |
-| Kołek stalowy Ø5×20 | 6 | rowki V pod kule |
-| Sprężyna naciskowa 1,2 × Ø10 × 25 mm, ok. 5 N/mm | 3 (+2) | docisk stołu do kul |
-| Wkręt bez łba M5x60 lub pręt M5 | 3 | docisk stołu |
-| Nakrętka samohamowna M5 | 3 | docisk stołu |
-| Magnes neodymowy Ø10×5, min. 100 °C (np. N35SH) | 3 | opcjonalnie, sprężyny wystarczą |
-| Śruba M3x8 z łbem kulistym (ISO 7380) | 8 | docisk paska na karetce X; gwint M3 to założenie |
-| Podkładki regulacyjne M5: 0,2 / 0,5 / 1 mm | po 10 | wysokość rolek, szpary przy słupkach |
-| Filament ASA | ok. 2,2 kg | części drukarki (masa pełnych brył, realnie mniej) |
-| Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania |
+| Część | Szt. | Do czego | Z Aneta A8 |
+|---|---|---|---|
+| **Śruba trapezowa Tr8x8 (skok 8 mm, 4-zwojna), 400 mm** | 3 | oś Z; prosta, z gładkim lub sfazowanym końcem. Nie bierz Tr8x2 ani 450 mm | nie, 345 mm za krótkie |
+| Łożysko 608 (8×22×7) | 3 | górne podparcie śrub Tr8 | nie ma w spisie |
+| Kula stalowa Ø10 | 3 | podparcie stołu | nie ma |
+| Kołek stalowy Ø5×20 | 6 | rowki V pod kule | nie ma |
+| Sprężyna naciskowa 1,2 × Ø10 × 25 mm, ok. 5 N/mm | 3 (+2) | docisk stołu do kul | może, po próbie na wadze |
+| Wkręt bez łba M5x60 lub pręt M5 | 3 | docisk stołu | nie ma |
+| Nakrętka samohamowna M5 | 3 | docisk stołu | nie ma |
+| Magnes neodymowy Ø10×5, min. 100 °C (np. N35SH) | 3 | opcjonalnie, sprężyny wystarczą | nie ma, niepotrzebne |
+| Śruba M3x8 z łbem kulistym (ISO 7380) | 8 | docisk paska na karetce X; gwint M3 to założenie | nie ma |
+| Podkładki regulacyjne M5: 0,2 / 0,5 / 1 mm | po 10 | wysokość rolek, szpary przy słupkach | nie ma |
+| Filament ASA | ok. 2,7 kg | części drukarki (masa pełnych brył, realnie mniej) | nie ma |
+| Dowolny filament (PETG, ASA) | ok. 1,2 kg | przyrządy do ramy, tylko na czas składania | nie ma |
 
 **Opcjonalnie, ciężkie wydruki:** płyta aluminiowa 310×310×5–6 mm oraz 4 tulejki aluminiowe M3 ok. 13,8 mm zamiast sprężyn. Sprawdź najpierw moc grzałki.
 
 **Opcjonalnie, usztywnienie ramy:** 4 płaskowniki stalowe 20×3 mm, na krzyż na lewym i prawym boku, ok. 70 cm każdy (dotnij po przymiarce), oraz 8 śrub M5 z nakrętkami T. Obliczenia: `raport/ETAP_5_sztywnosc.md`.
 
+**Elektronika i kable (etap 8):** 8 tulejek gwintowanych M3, moduł MOSFET 24 V min. 25 A, bezpiecznik 15 A z oprawką i bezpiecznik termiczny stołu, jeśli stół bierze ponad 10 A. Do tego przewody z listy wiązek, `raport/ETAP_8_kable_elektronika.md`, rozdz. 4.
+
+**Najkrótsza lista zakupów po odjęciu Anetów:** `raport/ETAP_9_czesci_z_Aneta.md`, rozdz. 5.
+
 ## 2. Poszukać u siebie (drobnica)
 Długości poprawione w etapie 6. Miejsca i liczba podkładek: `raport/ETAP_6_double_check.md`, rozdział 5.
 
-| Część | Szt. |
-|---|---|
-| M5x12 | 15 |
-| M5x14 | 48 |
-| M5x16 | 4 |
-| M5x16 z łbem kulistym, ISO 7380 (t022) | 1 |
-| M5x18 | 2 |
-| M5x25 | 8 |
-| M5x30 | 6 |
-| M5x40 | 2 |
-| M5x45 | 4 |
-| Nakrętka M5 | 23 |
-| Nakrętka T M5 do profilu 2020, **obrotowa lub wkładana z góry** | 75 |
-| Podkładka M5, 1 mm | 150 |
-| M3x10 | 26 |
-| M3x12 | 16 |
-| M3x16 | 4 |
-| Podkładka M3 | 70 |
-| M3x16 z niskim łbem + nakrętka T M3 (zderzaki przednie) | 2 |
-| M2,5x16 + nakrętka (krańcówki) | 4 |
-| Opaski zaciskowe | 20 |
-| Klej epoksydowy (kule, kołki, magnesy) | 1 |
+| Część | Szt. | Z Aneta A8 |
+|---|---|---|
+| M5x12 | 15 | nie ma |
+| M5x14 | 48 | nie ma |
+| M5x16 | 4 | nie ma |
+| M5x16 z łbem kulistym, ISO 7380 (t022) | 1 | nie ma |
+| M5x18 | 2 | nie ma |
+| M5x25 | 8 | nie ma |
+| M5x30 | 6 | nie ma |
+| M5x40 | 2 | nie ma |
+| M5x45 | 4 | nie ma |
+| Nakrętka M5 | 23 | nie ma |
+| Nakrętka T M5 do profilu 2020, **obrotowa lub wkładana z góry** | 75 | nie ma |
+| Podkładka M5, 1 mm | 150 | nie ma |
+| M3x10 | 26 | nie; M3x12 tylko tam, gdzie jest miejsce |
+| M3x12 | 16 | 15 szt. |
+| M3x16 | 4 | M3x18 z dodatkową podkładką |
+| Podkładka M3 | 70 | nie ma |
+| M3x16 z niskim łbem + nakrętka T M3 (zderzaki przednie) | 2 | nie ma |
+| M2,5x16 + nakrętka (krańcówki) | 4 | nie ma |
+| Opaski zaciskowe | 20 | ok. 10 szt. |
+| Klej epoksydowy (kule, kołki, magnesy) | 1 | nie ma |
+
+**Dodatkowo do elektroniki i kabli:** M5x12 ×12, M5x14 ×4, M5x35 ×4, nakrętki T M5 ×20, podkładki M5 ×36, M4x8 z podkładką ×8, M3x8 ×4, M3x10 ×4, M3x16 lub M3x18 z nakrętką ×16, M2,5x10 ×4.
 
 Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do części.
 
 ## 3. Wykorzystać ponownie
-| Część | Szt. | Źródło |
-|---|---|---|
-| Profile 2020: 620 mm ×4, 490 mm ×12, 500 mm ×1 | 17 | model |
-| Kątowniki ramy | wszystkie obecne | praca |
-| Rama stołu 2020: 300 mm ×2, 260 mm ×2 | 4 | praca, model |
-| Stół aluminiowy 310×310×3, mata magnetyczna, płyta robocza | 1 kpl. | praca, model |
-| Śruby M3 ze sprężynami pod płytą grzewczą | 4 | praca; w modelu są 3 sprężyny, brakującą dołóż |
-| Silniki XY NEMA17, 48 mm, 0,59 Nm | 4 | praca |
-| Silniki Z NEMA17 | 3 | praca; długość 40 mm z modelu, sprawdź |
-| Koła GT2 20T, otwór 5 mm | 4 | praca, model |
-| Rolki t022 i t023 (Ø18×12, otwór 5) | 2 | model |
-| Rolki gantry: 2 zębate T20, 2 łożyskowe | 4 | model |
-| Pasek GT2 9 mm (włókno szklane) | 2 pętle | praca; długość sprawdź przy montażu |
-| Szyny MGN15 osi Y, 400 mm, z wózkami H | 2 | model, Twoja odpowiedź |
-| Szyny MGN15 osi Z, 400 mm, z wózkami | 3 | praca, model; wózki H (otwory 25×25) to założenie |
-| Szyna i wózek osi X | 1 | model (MGN9H) |
-| Belka karbonowa 20×20 | 1 | Ty; model ma 500 mm |
-| Sprzęgła 5/8 mm | 3 | praca, model |
-| Nakrętki kasujące luz (klocek 34×33×12) | 3 | praca, model; zostają, jeśli gładko wkręcają się na nowe śruby |
-| Płyta głowicy z tulejkami gwintowanymi | 1 | model, Twoja odpowiedź |
-| Głowica Dragon Burner, Dragon HF, Sherpa Mini | 1 | praca, model |
-| BLTouch z obecnym mocowaniem | 1 | Ty |
-| Krańcówki X i Y | 2 | cfg; rozstaw otworów 9,5 mm to założenie |
-| ADXL345 | 1 | cfg |
-| Octopus Max EZ, 4× TMC5160, 4× TMC2209, Raspberry Pi 4 | 1 kpl. | praca; README podaje Octopus Pro |
-| Zasilacze 24 V 600 W i 48 V 250 W | 2 | praca |
+| Część | Szt. | Źródło | Z Aneta A8 |
+|---|---|---|---|
+| Profile 2020: 620 mm ×4, 490 mm ×12, 500 mm ×1 | 17 | model | nie ma |
+| Kątowniki ramy | wszystkie obecne | praca | nie ma |
+| Rama stołu 2020: 300 mm ×2, 260 mm ×2 | 4 | praca, model | nie ma |
+| Stół aluminiowy 310×310×3, mata magnetyczna, płyta robocza | 1 kpl. | praca, model | nie ma |
+| Śruby M3 ze sprężynami pod płytą grzewczą | 4 | praca; w modelu są 3 sprężyny, brakującą dołóż | sprężyny: tak, ta sama wysokość |
+| Silniki XY NEMA17, 48 mm, 0,59 Nm | 4 | praca | nie, za słabe |
+| Silniki Z NEMA17 | 3 | praca; długość 40 mm z modelu, sprawdź | zapas, sprawdź prąd |
+| Koła GT2 20T, otwór 5 mm | 4 | praca, model | nie, 6 mm |
+| Rolki t022 i t023 (Ø18×12, otwór 5) | 2 | model | nie ma |
+| Rolki gantry: 2 zębate T20, 2 łożyskowe | 4 | model | nie ma |
+| Pasek GT2 9 mm (włókno szklane) | 2 pętle | praca; długość sprawdź przy montażu | nie, 6 mm |
+| Szyny MGN15 osi Y, 400 mm, z wózkami H | 2 | model, Twoja odpowiedź | nie ma |
+| Szyny MGN15 osi Z, 400 mm, z wózkami | 3 | praca, model; wózki H (otwory 25×25) to założenie | nie ma |
+| Szyna i wózek osi X | 1 | model (MGN9H) | nie ma |
+| Belka karbonowa 20×20 | 1 | Ty; model ma 500 mm | nie ma |
+| Sprzęgła 5/8 mm | 3 | praca, model | zapas, 2 szt. |
+| Nakrętki kasujące luz (klocek 34×33×12) | 3 | praca, model; zostają, jeśli gładko wkręcają się na nowe śruby | nie |
+| Płyta głowicy z tulejkami gwintowanymi | 1 | model, Twoja odpowiedź | nie ma |
+| Głowica Dragon Burner, Dragon HF, Sherpa Mini | 1 | praca, model | nie ma |
+| BLTouch z obecnym mocowaniem | 1 | Ty | nie ma |
+| Krańcówki X i Y | 2 | cfg, Ty; rozstaw otworów 9,5 mm to założenie | zapas, 3 szt. |
+| ADXL345 | 1 | cfg | nie ma |
+| Octopus Max EZ, 4× TMC5160, 4× TMC2209, Raspberry Pi 4 | 1 kpl. | praca; README podaje Octopus Pro | nie |
+| Zasilacze 24 V 600 W i 48 V 250 W oraz 5 V do Pi | 3 | praca, Ty; wymiary do zmierzenia | nie, 12 V |
+| Wentylatory 4010 elektroniki | 3–4 | Ty, z obecnej drukarki, więc napięcie pasuje | tylko na wyjściu 12 V |
 
 ## 4. Odpada
 - 3 śruby Tr8 350 mm
@@ -94,6 +101,8 @@ Do przyrządów użyj tych samych śrub M5 i nakrętek T, zanim trafią do czę�
 | `os_Z_400` | 3 ramiona |
 | `pasek_X` | 2 dociski, podkładka ×4 |
 | `krancowki` | uchwyt krańcówek X/Y |
+| `elektronika` | taca Octopusa, płyta wentylatorów, płytka Pi, półka 5 V, wspornik zasilacza ×4, dystans ×2 (ok. 0,45 kg). Osłony `_wzor` dopiero po pomiarze |
+| `kable` | siodło głowicy, 2 uchwyty pętli stołu, kotwy opasek ×25, osłony rowka i przepusty według potrzeb |
 | `dodatki` | zderzak przedni ×2, prowadnica wiązki i PTFE, płytka ADXL, tulejka stołu |
 
 Z TPU: `zderzak_tyl_TPU` ×4. Z dowolnego filamentu: `szablon_belki_lewy`, `szablon_belki_prawy`, przyrządy z folderu `przyrzady`.

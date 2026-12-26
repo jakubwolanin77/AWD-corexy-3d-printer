@@ -10,3 +10,5 @@
 - `skrypty`: skrypty FreeCAD i Python, z których powstały części; ścieżki i dane wejściowe są lokalne
 
 **Uchwytów gantry nie drukuj przed pomiarem otworów w belce karbonowej.** Części nie są jeszcze sprawdzone fizycznie.
+
+- `elektronika/`, `kable/`: mocowania płyty, Raspberry Pi, zasilaczy, wentylatorów i prowadzenie wiązek (`raport/ETAP_8_kable_elektronika.md`).

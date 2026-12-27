@@ -2,7 +2,20 @@
 
 Pocięte w Bambu Studio 2.9 profilem producenta dla P2S. Czas i masa pochodzą z wyniku cięcia. **Nic nie było jeszcze drukowane.**
 
-## Prototypy PLA: drukuj po kolei
+> **Teraz drukuj tylko `POMIARY/`.** Mocowania (PLA 2–12, ASA, TPU) czekają na dopasowanie projektu do pomiarów.
+
+## Najpierw: pomiar obecnej drukarki
+
+| Nr | Plik w `POMIARY/` | Części | Czas | Filament | Podpory |
+|---|---|---|---|---|---|
+| 1 | `POMIARY_1_Male_przyrzady_do_pomiaru` | linijka od zera, sprawdzian rolek, sprawdzian rowka, 4 szablony wózków | 1:32 | 43 g | brak |
+| 2 | `POMIARY_2_Szablony_belki` | szablon lewy i prawy (to samo co PLA 1) | 0:11 | 4 g | brak |
+
+**Masz już wydrukowaną PLA 1? Pomiń płytę 2, to te same szablony.** Zostaje jedna płyta: `POMIARY_1`.
+
+Jak mierzyć: `../POMIARY_STANU_OBECNEGO.pdf`. Wyniki: `../ARKUSZ_POMIAROW.csv`.
+
+## Prototypy PLA: po dopasowaniu projektu
 
 | Nr | Plik w `PLA/` | Części | Czas | Filament | Podpory |
 |---|---|---|---|---|---|
@@ -16,7 +29,7 @@ Pocięte w Bambu Studio 2.9 profilem producenta dla P2S. Czas i masa pochodzą z
 
 Razem ok. 16 godzin i 425 g PLA. Układ na płycie i podpory (niebieskie) widać w `rysunki/`.
 
-**Nr 7 drukuj dopiero po zmierzeniu belki szablonem z nr 1.** Jeśli otwory wypadają inaczej niż 7,05 i 20,05 mm z lewej oraz 7,35 i 20,35 mm z prawej, podaj mi odczyt i poprawię uchwyty.
+**Pliki z tej tabeli zmienią się po pomiarach.** Poczekaj na nową wersję.
 
 ## Przyrządy, części ASA i TPU
 

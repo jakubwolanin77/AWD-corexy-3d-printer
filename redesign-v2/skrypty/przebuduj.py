@@ -1,5 +1,5 @@
 # Przebudowa calego projektu z pomiarow (Etap 14). Biezacych plikow nie rusza: liczy w kopii przebudowa/.
-#   python przebuduj.py --arkusz POMIARY_formularz.csv    wczytaj wypelniony arkusz do pomiary.json i pokaz decyzje
+#   python przebuduj.py --arkusz [plik.xlsx]    wczytaj wypelniony arkusz do pomiary.json i pokaz decyzje
 #   python przebuduj.py --decyzje                         tylko decyzje (POMIARY_DECYZJE.md)
 #   python przebuduj.py --buduj [cad] [kontrole] [plyty] [dok]    przebuduj w kopii (bez nazw: wszystko)
 #   python przebuduj.py --porownaj                        roznice bryl: kopia wobec biezacych plikow
@@ -11,18 +11,26 @@ def liczba(t):
     if re.search(r'\d[./-]\d+[./-]\d|\d[ .-]*(sty|lut|mar|kwi|maj|cze|lip|sie|wrz|pa[zź]|lis|gru)',str(t).lower()): return None   # Excel zamienil liczbe na date
     m=re.search(r'[-−+]?\d+(?:[.,]\d+)?',str(t)); return float(m.group(0).replace('−','-').replace(',','.')) if m else None
 def arkusz(f):
-    d=J(); raw=open(f,'rb').read(); t=None
-    for e in('utf-8-sig','cp1250'):
-        try: t=raw.decode(e); break
-        except UnicodeDecodeError: pass
-    sep=max(';,\t',key=t.splitlines()[0].count); n=0
-    for r in csv.DictReader(t.splitlines(),delimiter=sep):
+    d=J(); n=0
+    if str(f).lower().endswith('.xlsx'):
+        from formularz import czytaj
+        o=czytaj(f); br=[k for k in d if k not in o]
+        if br: print('BRAK WIERSZY',br)
+        R=[dict(nr=k,zmierzone=v[0],uwagi=v[1]) for k,v in o.items()]
+    else: R=csvw(f)
+    for r in R:
         k=(r.get('nr') or '').strip(); z=(r.get('zmierzone') or '').strip()
         if k in d: d[k]['zmierzone']=z or None; d[k]['uwagi']=(r.get('uwagi') or '').strip(); n+=bool(z)
         elif re.fullmatch(r'F\d+|UWAGI',k):
             if z or r.get('uwagi'): print(k,z,r.get('uwagi') or '')
         elif k: print('NIEZNANY NUMER',k)
     shutil.copy(W/'pomiary.json',W/'cache/pomiary_poprzednie.json'); json.dump(d,open(W/'pomiary.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); print('wczytano',n,'wartosci')
+def csvw(f):   # stary formularz csv
+    raw=open(f,'rb').read(); t=None
+    for e in('utf-8-sig','cp1250'):
+        try: t=raw.decode(e); break
+        except UnicodeDecodeError: pass
+    return list(csv.DictReader(t.splitlines(),delimiter=max(';,\t',key=t.splitlines()[0].count)))
 # zakres, w ktorym przebudowa z parametru jest dopuszczona; poza nim zmiana konstrukcji
 ZAKRES={'L1':(5.5,9.5),'L2':(18.5,22.5),'P1':(5.5,9.5),'P2':(18.5,22.5),'BELKA_L':(496,504),'MOTOR_LEN':(34,50.5),'SW_ROZSTAW':(9,10.5)}
 RECZNIE={'przyrzad':'odczyty tym przyrządem trzeba skorygować o różnicę','rama':'pozycje mocowań i złożenia (layout_core, parts2, zaxis2), przyrządy ramy (jigs)','kat':'najpierw skręcić ramę prosto','prof':'położenie starych profili; nowy projekt i tak je przestawia','slupek':'mocowanie i ramię Z2, wzorzec słupka','rowek':'długości śrub M5 i nakrętki T','szyna':'inna szyna: uchwyty, siodła, zderzaki','otwszyny':'zderzak przedni i wzorzec końca szyny','wozek':'rozstaw śrub w uchwytach gantry (parts2: hy, c)','belka':'NOWE uchwyty gantry: dłuższe ramię','przekroj':'gniazdo belki w uchwytach gantry','otwory':'otwory w uchwytach poza zakresem fasolek','sred':'średnica otworów i śruby belki','rozstaw':'sprawdzić M21, M23 i M24','rolki':'wysokości i osie rolek, tuleje dystansowe','osx':'płyta pośrednia głowicy i zacisk paska','plyta':'zacisk paska (belt_clamp)','paskiX':'wysokość kanałów w zacisku paska','dysza':'wysokość stołu i skok Z','pasek':'koła, rowki zacisku','silnik':'mocowania silników XY','wozekz':'ramiona Z: rozstaw śrub wózka','silnikz':'mocowania silników Z i wysokość śrub','klocek':'gniazdo nakrętki w ramionach Z','krancowka':'uchwyt krańcówek','krancowkab':'uchwyt krańcówek'}
@@ -107,7 +115,7 @@ print('bryl',n,'zmienionych',z)
     f=W/'cache/porownaj.py'; f.write_text(code,encoding='utf-8'); subprocess.run([VE,str(f)],cwd=W)
 if __name__=='__main__':
     A=sys.argv[1:]
-    if '--arkusz' in A: arkusz(A[A.index('--arkusz')+1]); decyzje()
+    if '--arkusz' in A: q=A[A.index('--arkusz')+1:]; arkusz(q[0] if q and not q[0].startswith('--') else W.parent/'POMIARY_OD_JAKUBA/wyniki/POMIARY_formularz.xlsx'); decyzje()
     elif '--buduj' in A: sys.exit(buduj([q for q in SY if q in A] or list(SY)))
     elif '--porownaj' in A: porownaj()
     else: decyzje()

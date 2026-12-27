@@ -68,7 +68,7 @@ L=[
 # ---- D. STARE MOCOWANIA GANTRY I ROLKI ----
 ('M30a','Spód belki nad górą profilu, lewa strona (niżej: minus)','nieznane',None,None,'mm',F,LI,None,'info'),
 ('M30b','Spód belki nad górą profilu, prawa strona','nieznane',None,None,'mm',F,LI,None,'info'),
-('M31','Przesunięcie środka belki względem środka wózka (przód: minus)','+1,6',None,None,'mm',F,SU,None,'info'),
+('M31','Przesunięcie środka belki względem środka wózka (przód: minus)','nieznane',None,None,'mm',F,SU,None,'info'),
 ('M32a','Środek dolnego paska od góry profilu (niżej: minus)','około −41',None,None,'mm',F,LI,None,'info'),
 ('M32b','Środek górnego paska od góry profilu','około −10',None,None,'mm',F,LI,None,'info'),
 ('M33a','Rolka lewa górna: typ (gładka / zębata) i średnica pod paskiem','zębata, 12 do 14',None,None,'typ, mm',T,'sprawdzian rolek',None,'rolki'),
@@ -129,17 +129,7 @@ ZDJ=[('F1','cała góra drukarki'),('F2','gantry prosto z góry'),('F3','lewe mo
 baza=lambda n: n.rstrip('abcdef')
 REG=[] # wiersze wg nr
 if __name__=='__main__':
-    import json,csv,os,sys
+    import json,os,sys
     sys.stdout.reconfigure(encoding='utf-8'); ids=[r[0] for r in L]; assert len(ids)==len(set(ids)); z=[q for g in GR for q in g[2].split()]; assert sorted({baza(i) for i in ids})==sorted(z),set(z)^{baza(i) for i in ids}
-    with open('POMIARY_formularz.csv','w',newline='',encoding='utf-8-sig') as f:
-        w=csv.writer(f,delimiter=';'); w.writerow(['nr','opis','oczekiwane','zmierzone','jednostka','konieczne','uwagi'])
-        w.writerow(['','Wpisuj w kolumnie "zmierzone", z PRZECINKIEM (7,05). Kropkę Excel zamienia na datę. Niemożliwe: brak','','','','',''])
-        for a,t,q in GR:
-            w.writerow(['',f'{a}. {t}'.upper(),'','','','',''])
-            for r in L:
-                if baza(r[0]) in q.split(): w.writerow([r[0],r[1],r[2],'',r[5],'TAK' if r[6] else '',''])
-        w.writerow(['','ZDJĘCIA: w kolumnie "zmierzone" wpisz nazwę pliku albo TAK','','','','',''])
-        for k,t in ZDJ: w.writerow([k,t,'zdjęcie','','','TAK',''])
-        w.writerow(['UWAGI','Co jeszcze wygląda inaczej niż na rysunkach','','','','',''])
     if not os.path.exists('pomiary.json') or '--nowy' in sys.argv: json.dump({r[0]:dict(opis=r[1],model=r[3],zmierzone=None,uwagi='') for r in L},open('pomiary.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     print(len(L),'pomiarow, koniecznych',sum(r[6] for r in L),'| parametry automatyczne:',[(r[0],r[8]) for r in L if r[8]])

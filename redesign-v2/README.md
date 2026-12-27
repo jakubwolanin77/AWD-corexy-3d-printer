@@ -1,9 +1,9 @@
 # Przeprojektowanie drukarki, wersja części V3
 
-**Teraz: `POMIARY_STANU_OBECNEGO.pdf` i `druk/POMIARY`.** Projekt czeka na pomiary obecnej drukarki, druk mocowań jest wstrzymany. Zacznij od `CZYTAJ_NAJPIERW.md`.
+**Teraz: `POMIARY_INSTRUKCJA.pdf` i `druk/POMIARY`.** Projekt czeka na pomiary obecnej drukarki, druk mocowań jest wstrzymany. Zacznij od `CZYTAJ_NAJPIERW.md`.
 
 - `INSTRUKCJA_MONTAZU.pdf`: montaż, serwis, śruby, pliki do druku
-- `POMIARY_formularz.csv`/`.pdf`, `pomiary.json`: wyniki pomiarów; `skrypty/przebuduj.py` przebudowuje z nich projekt
+- `POMIARY_formularz.xlsx`, `pomiary.json`: wyniki pomiarów; `skrypty/przebuduj.py` przebudowuje z nich projekt
 
 - `DRUK_KROK_PO_KROKU.md`, `druk/`: gotowe płyty i profile na Bambu Lab P2S
 - `tuleje`: tuleje rolek i szablon do ich docinania

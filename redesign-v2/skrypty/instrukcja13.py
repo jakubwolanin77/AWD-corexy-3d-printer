@@ -2,7 +2,7 @@
 import json,os,re,subprocess,pathlib,sys,html,collections,markdown,pypdf
 sys.stdout.reconfigure(encoding='utf-8'); W=pathlib.Path(__file__).parent; esc=html.escape
 from tresc13 import *
-from pomiar_tresc import tomd; from pomiar_css import CSS
+from pomiar_css import CSS,tomd
 MD=[]; HT=[]; TOC=[]; SUM=collections.Counter(); NUTS=collections.Counter()
 def mm(d,L,kind):         # sruba z boku, skala 1:1
     H,D={'':({5:5,3:3,2.5:2.5}[d],{5:8.5,3:5.5,2.5:4.5}[d]),'K':({5:2.75,3:1.65,2.5:1.5}[d],{5:9.5,3:5.7,2.5:4.5}[d]),'N':({5:3,3:2,2.5:1.5}[d],{5:8.5,3:5.5,2.5:4.5}[d])}[kind]

@@ -13,7 +13,7 @@ Pocięte w Bambu Studio 2.9 profilem producenta dla P2S. Czas i masa pochodzą z
 
 **Masz już wydrukowaną PLA 1? Pomiń płytę 2, to te same szablony.** Zostaje jedna płyta: `POMIARY_1`.
 
-Jak mierzyć: `../POMIARY_STANU_OBECNEGO.pdf`. Wyniki: `../POMIARY_formularz.csv`.
+Jak mierzyć: `../POMIARY_INSTRUKCJA.pdf`. Wyniki: `../POMIARY_formularz.xlsx`.
 
 ## Prototypy PLA: po dopasowaniu projektu
 

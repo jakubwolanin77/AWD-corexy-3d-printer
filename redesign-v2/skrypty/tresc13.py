@@ -411,8 +411,27 @@ for i,c in enumerate(ks):
     k,nm,t=strona(c); buf.append((k,nm,t))
 for i in range(0,len(buf),2): kd.append(('tekst',' i '.join(b[0] for b in buf[i:i+2]),'\n\n'.join(f'### {b[0]}. {b[1]}\n\n{b[2]}' for b in buf[i:i+2])))
 CZD=dict(lit='P',tyt='Druk krok po kroku',op='',kroki=kd)
-from pomiar_tresc import S as POM,KON,wmd
-CZM=dict(lit='M',tyt='Pomiar obecnej drukarki',op='',kroki=[('tekst',t,wmd(b)) for t,b,_ in POM+[KON]])
+CZM=dict(lit='M',tyt='Pomiar obecnej drukarki',op='',kroki=[('tekst','Najpierw pomiar',"""Zanim wydrukujesz mocowania, zmierz obecną drukarkę. Do tego są dwa osobne pliki:
+
+| Plik | Do czego |
+|---|---|
+| `POMIARY_INSTRUKCJA.pdf` | 33 kroki po kolei, każdy z rysunkiem |
+| `POMIARY_formularz.xlsx` w folderze `POMIARY_OD_JAKUBA/wyniki` | tu wpisujesz wyniki |
+
+Do pomiaru wydrukuj tylko płytę `druk/POMIARY/POMIARY_1`. Szablony belki są na płycie PLA 1.
+
+### Co zależy od pomiarów
+
+| Część | Zależy od | Co się zmieni |
+|---|---|---|
+| Uchwyty gantry, lewy i prawy | M15, M16, M21 do M27, M33 do M36 | miejsce na belkę, otwory, położenie i wysokość rolek |
+| Mocowanie uchwytów do wózków Y | M15, M16, M11 | rozstaw i długość śrub M3 |
+| Zacisk paska przy głowicy | M44, M45, M46, M50 | otwory, wysokość obu pasków, rowek na pasek |
+| Połączenie głowicy z wózkiem X | M40 do M45, M48 | płyta pośrednia, tylko jeżeli obecna nie pasuje |
+| Mocowania silników XY | M2, M3, M53 | luz nad silnikiem, regulacja |
+| Oś Z | M60, M62, M63 | otwory pod wózek, klocek nakrętki, wysokość |
+| Uchwyt krańcówek | M64 | otwory |
+| Śruby M5 i nakrętki T | M8 | długości na liście zakupów |""")])
 CZESCI=[CZ0,CZM,CZD]+MONT+[SERW]
 KOD={'FL_mocowanie':'FL','FR_mocowanie':'FR','t022_blok':'T22','t023_blok':'T23'}
 GALERIA=[]

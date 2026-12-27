@@ -4,7 +4,7 @@ To ten sam rozdział co w `INSTRUKCJA_MONTAZU.pdf`. Płyty pomiarowe leżą w `d
 
 ## Druk na P2S: ustawienia
 
-> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko dwie płyty z `druk/POMIARY`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
+> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko `druk/POMIARY/POMIARY_1`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
 
 Wszystkie części drukujesz na **Bambu Lab P2S** z dyszą 0,4 mm. Pole ma 256 × 256 × 256 mm i **mieszczą się w nim wszystkie części**. Długie listwy rozstawu szyn (292 mm) leżą po przekątnej.
 
@@ -53,12 +53,12 @@ Pole, temperatury i suszenie: profile w zainstalowanym Bambu Studio 2.9 (wersja 
 ## Druk: kolejność płyt
 
 
-> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko dwie płyty z `druk/POMIARY`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
+> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko `druk/POMIARY/POMIARY_1`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
 
 **Kolejność**
 
 1. `druk/POMIARY`: płyta 1, ok. 1 h 32 min, 43 g PLA. Płyta 2 to te same szablony co PLA 1.
-2. Pomiar według części M albo `POMIARY_STANU_OBECNEGO.pdf`. Odsyłasz arkusz.
+2. Pomiar według `POMIARY_INSTRUKCJA.pdf`. Wyniki wpisujesz do `POMIARY_formularz.xlsx`.
 3. Dopasowuję cały projekt i wymieniam pliki poniżej.
 4. PLA 1–7: przymiarka mocowań, potem PLA 8–12, ASA i TPU.
 

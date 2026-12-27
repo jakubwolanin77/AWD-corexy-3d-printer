@@ -7,10 +7,10 @@
 ## 1. Pliki
 | Plik | Do czego |
 |---|---|
-| `POMIARY_STANU_OBECNEGO.pdf`, `.md` | instrukcja, 29 stron, rysunki z modelu |
-| `POMIARY_formularz.csv`, `.pdf` | jeden formularz: 111 pozycji, w tym 69 koniecznych (●), zdjęcia i uwagi |
+| `POMIARY_INSTRUKCJA.pdf` | instrukcja: 33 kroki w kolejności wykonywania, każdy z rysunkiem |
+| `POMIARY_formularz.xlsx` | jeden formularz: 111 pomiarów (69 koniecznych), 10 zdjęć i uwagi, w kolejności kroków |
 | `druk/POMIARY` | dwie płyty PLA na P2S, bez podpór |
-| `INSTRUKCJA_MONTAZU.pdf`, część M | te same strony pomiarowe |
+| `INSTRUKCJA_MONTAZU.pdf`, część M | odsyłacz do tych dwóch plików i co zależy od pomiarów |
 | `pomiary.json`, `skrypty/przebuduj.py` | wyniki i przebudowa projektu |
 
 | Płyta | Części | Czas | Filament |
@@ -34,7 +34,7 @@ Między ściankami starych wózków Y model ma 457 mm. Belka 500 mm się tam nie
 - Połączenie głowicy z wózkiem X, jeżeli obecna płyta nie pasuje. **To założenie do potwierdzenia:** tak rozumiem „mocowanie głowicy”. Samej głowicy i mocowania BLTouch nie zmieniam.
 
 ## 4. Przebudowa z pomiarów
-1. `python przebuduj.py --arkusz POMIARY_formularz.csv` wczytuje arkusz i dzieli wyniki na grupy.
+1. `python przebuduj.py --arkusz` wczytuje formularz z `POMIARY_OD_JAKUBA/wyniki` i dzieli wyniki na grupy.
 2. `python przebuduj.py --buduj` przelicza części, złożenie, kontrole, płyty i PDF. Pracuje w folderze `przebudowa`, obecnych plików nie rusza.
 3. `python przebuduj.py --porownaj` wypisuje, które części się zmieniły.
 
@@ -53,5 +53,11 @@ Między ściankami starych wózków Y model ma 457 mm. Belka 500 mm się tam nie
 - **Pusty formularz:** 91 brył bez różnic, kontrole montażu i kolizji bez błędów.
 - **Przykładowe wartości** (belka 498,5 mm, inne otwory belki i krańcówki): zmieniło się 5 właściwych brył, czyli oba uchwyty gantry, oba szablony belki i uchwyt krańcówek.
 - **Belka 400 mm:** przebudowa zatrzymuje się i wskazuje zmianę konstrukcji.
-- **Liczba zamieniona przez Excel na datę:** skrypt jej nie przyjmuje, tylko pokazuje do sprawdzenia.
+- **Formularz w Excelu:** pola są tekstowe, więc 7.05 i 7,05 nie zamienia się w datę. Sprawdziłem na kopii: wpis, zapis i odczyt.
 - Generowanie płyt i PDF z pomiarów: niesprawdzone. Sprawdzę je na prawdziwych wynikach.
+
+## 6. Jeden formularz i jedna instrukcja (etap 14b)
+- Instrukcja ma 33 kroki: 1 do 19 na złożonej drukarce, 20 to demontaż, 21 do 33 po demontażu. Numery pomiarów się nie zmieniły.
+- Formularz ma te same kroki i listy wyboru. Układ i wpisywanie sprawdziłem w Excelu na kopii.
+- Szablon belki kładzie się rantami w dół, więc długi rant wypada z **tyłu** belki. Wcześniejsza instrukcja mówiła inaczej, poprawiłem to.
+- Poprzednie wersje są w `nieaktualne/pomiary_stare_wersje`.

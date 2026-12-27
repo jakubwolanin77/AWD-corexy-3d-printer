@@ -1,10 +1,10 @@
 # Drukarka AWD CoreXY, wersja części V3
 
-**Teraz: zmierz obecną drukarkę.** Otwórz `POMIARY_STANU_OBECNEGO.pdf`.
+**Teraz: zmierz obecną drukarkę.** Otwórz `POMIARY_INSTRUKCJA.pdf`.
 
 1. Wydrukuj `druk/POMIARY/POMIARY_1` (ok. 1 h 32 min, 43 g PLA). POMIARY 2 pomiń, jeżeli masz szablony belki z PLA 1.
 2. Zmierz drukarkę taką, jaka stoi, ze starymi mocowaniami.
-3. Wypełnij jeden formularz: `POMIARY_formularz.csv` albo wydruk `POMIARY_formularz.pdf`. Odeślij go razem ze zdjęciami.
+3. Wyniki wpisz do `POMIARY_formularz.xlsx`. Leży w folderze `POMIARY_OD_JAKUBA/wyniki`, zdjęcia wklej do `POMIARY_OD_JAKUBA/zdjecia`.
 4. Dopasuję cały projekt i podmienię pliki. **Dopiero wtedy drukuj mocowania.**
 
 Montaż i serwis: `INSTRUKCJA_MONTAZU.pdf`. Projekt sprawdziłem w modelu CAD, jeszcze nie na maszynie.
@@ -34,8 +34,8 @@ Te foldery nazywają się tak samo lokalnie i na GitHubie.
 ## Dokumenty
 | Plik | Co zawiera |
 |---|---|
-| `POMIARY_STANU_OBECNEGO.pdf` (też `.md`) | jak zmierzyć obecną drukarkę, z rysunkami |
-| `POMIARY_formularz.csv`, `.pdf` | jeden formularz na wyniki, uwagi i zdjęcia, numery M1, M2… |
+| `POMIARY_INSTRUKCJA.pdf` | jak zmierzyć obecną drukarkę, 33 kroki z rysunkami |
+| `POMIARY_formularz.xlsx` | formularz na wyniki; wiersze w kolejności kroków instrukcji |
 | `pomiary.json` | te same wyniki dla skryptów; `przebuduj.py` liczy z nich cały projekt |
 | `INSTRUKCJA_MONTAZU.pdf` (źródło `.md`, rysunki w `instrukcja`) | montaż, serwis, śruby, pliki do druku |
 | `DRUK_KROK_PO_KROKU.md` i `druk/` | gotowe płyty na Bambu Lab P2S, profile, kolejność |

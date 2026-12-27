@@ -54,4 +54,4 @@ Między ściankami starych wózków Y model ma 457 mm. Belka 500 mm się tam nie
 - **Przykładowe wartości** (belka 498,5 mm, inne otwory belki i krańcówki): zmieniło się 5 właściwych brył, czyli oba uchwyty gantry, oba szablony belki i uchwyt krańcówek.
 - **Belka 400 mm:** przebudowa zatrzymuje się i wskazuje zmianę konstrukcji.
 - **Liczba zamieniona przez Excel na datę:** skrypt jej nie przyjmuje, tylko pokazuje do sprawdzenia.
-- Kontrole, płyty i PDF na przykładowych wartościach: próba w toku.
+- Generowanie płyt i PDF z pomiarów: niesprawdzone. Sprawdzę je na prawdziwych wynikach.

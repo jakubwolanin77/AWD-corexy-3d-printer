@@ -17,6 +17,20 @@ W etapie 12 zmieniły się prawie wszystkie części. Jeśli coś wydrukowałeś
 ## Druk mocowań jest wstrzymany
 PLA 2–12, ASA i TPU zależą od pomiarów. Najwięcej zmieni długość belki karbonowej: w modelu ma 500 mm, a w wiadomości było 400 mm.
 
+## Foldery
+| Folder | Co w nim jest |
+|---|---|
+| `druk` | gotowe płyty dla P2S i profile; teraz tylko `druk/POMIARY` |
+| `parts_v2` | mocowania silników XY i uchwyty gantry, V3 |
+| `os_Z_400`, `os_Z` | ramiona do śrub 400 mm (wybrane); pozostałe części osi Z i stołu |
+| `pasek_X`, `krancowki`, `dodatki`, `tuleje` | zacisk paska, krańcówki, drobne części, tuleje rolek |
+| `elektronika`, `kable`, `nozki`, `zastrzaly` | uchwyty elektroniki, wiązki, nóżki, opcjonalne złącza |
+| `przyrzady` | przyrządy do pomiaru i do składania ramy |
+| `raport`, `instrukcja` | raporty etapów; rysunki do instrukcji |
+| `nieaktualne` | stare warianty, **nie drukuj** |
+
+Te foldery nazywają się tak samo lokalnie i na GitHubie.
+
 ## Dokumenty
 | Plik | Co zawiera |
 |---|---|
@@ -27,6 +41,7 @@ PLA 2–12, ASA i TPU zależą od pomiarów. Najwięcej zmieni długość belki 
 | `DRUK_KROK_PO_KROKU.md` i `druk/` | gotowe płyty na Bambu Lab P2S, profile, kolejność |
 | `LISTA_CZESCI.md` | co dokupić, poszukać, wykorzystać ponownie |
 | `printer_cfg_propozycje.txt` | ustawienia do Klippera, do ręcznego przeniesienia |
+| `raport/ETAP_15_porzadek.md` | co przeniosłem, co można usunąć |
 | `raport/ETAP_14_pomiary.md` | przyrządy do pomiaru, co wyszło z porównania modelu z pracą |
 | `raport/ETAP_13_tuleje_przymiary_stol.md` | tuleje rolek, nowe przymiary, stół, druk |
 | `raport/ETAP_12_final.md` | finalna kontrola, zmiany części, nowa dynamika |

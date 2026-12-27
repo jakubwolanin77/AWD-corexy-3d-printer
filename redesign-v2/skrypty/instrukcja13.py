@@ -2,6 +2,7 @@
 import json,os,re,subprocess,pathlib,sys,html,collections,markdown,pypdf
 sys.stdout.reconfigure(encoding='utf-8'); W=pathlib.Path(__file__).parent; esc=html.escape
 from tresc13 import *
+from pomiar_tresc import tomd; from pomiar_css import CSS
 MD=[]; HT=[]; TOC=[]; SUM=collections.Counter(); NUTS=collections.Counter()
 def mm(d,L,kind):         # sruba z boku, skala 1:1
     H,D={'':({5:5,3:3,2.5:2.5}[d],{5:8.5,3:5.5,2.5:4.5}[d]),'K':({5:2.75,3:1.65,2.5:1.5}[d],{5:9.5,3:5.7,2.5:4.5}[d]),'N':({5:3,3:2,2.5:1.5}[d],{5:8.5,3:5.5,2.5:4.5}[d])}[kind]
@@ -45,7 +46,7 @@ for ch in CZESCI:
     TOC.append((ch['lit'],ch['tyt'],None)); MD.append(f'\n# {ch["lit"]}. {ch["tyt"]}\n'); MD.append(ch['op']+'\n')
     for st in ch['kroki']:
         if st[0]=='tekst':
-            _,tyt,md=st; TOC.append(('',tyt,f'x{len(HT)}')); page(f'<div class="top" id="x{len(HT)}"><span class="cap">{ch["lit"]}. {ch["tyt"]}</span></div><h2>{tyt}</h2><div class="txt">{pmd(md)}</div>','tekst'); MD.append(f'\n## {tyt}\n\n{md}\n'); continue
+            _,tyt,md=st; TOC.append(('',tyt,f'x{len(HT)}')); page(f'<div class="top" id="x{len(HT)}"><span class="cap">{ch["lit"]}. {ch["tyt"]}</span></div><h2>{tyt}</h2><div class="txt">{pmd(md)}</div>','tekst'); MD.append(f'\n## {tyt}\n\n{tomd(md) if ch["lit"]=="M" else md}\n'); continue
         nr,tyt,F,it,tx,wa=st; h,m=strip(it); idn=f'k{nr}'
         TOC.append((nr,tyt,idn))
         page(f'<div class="top" id="{idn}"><span class="nr">{nr}</span><h2>{tyt}</h2><span class="cap">{ch["lit"]}. {ch["tyt"]}</span></div>{h}{figs(F)}<div class="tx1">{pmd(tx)}</div>'+(f'<div class="warn"><b>!</b><div>{pmd(wa)}</div></div>' if wa else ''))
@@ -53,9 +54,9 @@ for ch in CZESCI:
 err=[(k,SUM[k],v) for k,v in RAZEM.items() if SUM[k]!=v]+[(k,v,'brak w tabeli') for k,v in SUM.items() if k not in RAZEM]+[(k,NUTS[k],v) for k,v in RAZEM_N.items() if NUTS[k]!=v]
 print('suma srub zgodna z lista' if not err else ('BLAD SUM',err),dict(SUM),dict(NUTS))
 toc='<div class="toc">'+''.join(f'<p class="t1">{n}. {t}</p>' if i is None else f'<p><a href="#{i}"><b>{n}</b> {t}</a></p>' for n,t,i in TOC)+'</div>'
-H0=f'''<section class="page okl"><h1>Drukarka AWD CoreXY</h1><p class="sub">Montaż, druk części i serwis krok po kroku. Wersja części V3, etap 13</p><img src="instrukcja/00_calosc.png"><div class="tx1">{pmd(OKLADKA)}</div></section><section class="page tekst"><h2>Spis kroków</h2>{toc}</section>'''
+H0=f'''<section class="page okl"><h1>Drukarka AWD CoreXY</h1><p class="sub">Montaż, druk części i serwis krok po kroku. Wersja części V3, etap 14</p><img src="instrukcja/00_calosc.png"><div class="tx1">{pmd(OKLADKA)}</div></section><section class="page tekst"><h2>Spis kroków</h2>{toc}</section>'''
 css='''@page{size:210mm 297mm;margin:0}*{box-sizing:border-box}body{margin:0;font:10.5pt/1.36 "Segoe UI",Arial,sans-serif;color:#111;counter-reset:p}
-.page{width:210mm;height:296.8mm;padding:10mm 12mm 13mm;position:relative;break-after:page;overflow:hidden;counter-increment:p}.page:after{content:"AWD CoreXY V3, etap 13   |   " counter(p);position:absolute;bottom:5mm;left:0;right:0;text-align:center;font-size:8pt;color:#555}
+.page{width:210mm;height:296.8mm;padding:10mm 12mm 13mm;position:relative;break-after:page;overflow:hidden;counter-increment:p}.page:after{content:"AWD CoreXY V3, etap 14   |   " counter(p);position:absolute;bottom:5mm;left:0;right:0;text-align:center;font-size:8pt;color:#555}
 .top{display:flex;align-items:center;gap:4mm;border-bottom:.7mm solid #111;padding-bottom:1.5mm;margin-bottom:3mm}.nr{font:700 23pt "Segoe UI";background:#111;color:#fff;padding:0 3.5mm;border-radius:1.5mm;line-height:1.25}.top h2{margin:0;font-size:16pt;flex:1;line-height:1.15}.cap{font-size:8.5pt;color:#444;text-align:right;max-width:46mm}
 .strip{border:.5mm solid #1d5fa8;border-radius:2mm;padding:1.5mm 2.5mm 1.5mm;display:flex;flex-wrap:wrap;gap:1.5mm 5mm;align-items:flex-end;margin-bottom:3mm}.sl{width:100%;font-weight:700;color:#1d5fa8;font-size:9pt}.sl span{font-weight:400;color:#444}.it{text-align:center;font-size:8.6pt;line-height:1.2;max-width:52mm}.it svg{display:block;margin:0 auto .6mm}.mi{width:19mm;height:19mm;display:block;margin:0 auto;object-fit:contain}.tx{max-width:46mm;border:.3mm solid #aaa;border-radius:1mm;padding:1mm 1.6mm}
 .fig{text-align:center;margin:0 0 3mm}.fig img{width:186mm;max-height:158mm;object-fit:contain}.fig.two{display:flex;gap:2mm}.fig.two img{width:92mm}
@@ -65,7 +66,7 @@ table{border-collapse:collapse;width:100%;margin:1mm 0 3mm;font-size:9pt}th,td{b
 .toc{columns:3;font-size:8.6pt;column-gap:5mm}.toc p{margin:.35mm 0}.t1{font-weight:700;font-size:10pt;margin-top:2mm!important;break-after:avoid}.toc a{color:#111;text-decoration:none}.okl{text-align:center}.okl img{width:186mm}.okl .tx1{text-align:left;font-size:11pt}.sub{font-size:13pt;margin:1mm 0 3mm}
 .gal{display:flex;flex-wrap:wrap;gap:1.2mm}.gal div{width:29.9mm;text-align:center;font-size:6.9pt;line-height:1.15;overflow-wrap:anywhere;border:.2mm solid #bbb;border-radius:1mm;padding:.6mm}.gal img{width:20mm;height:20mm}.sk{display:flex;flex-wrap:wrap;gap:3mm 7mm;align-items:flex-end}.sk div{text-align:center;font-size:9pt}.sk svg{display:block;margin:0 auto}
 .dr{display:flex;gap:4mm}.im2{width:112mm;display:block;flex:none}.im2 img{width:74mm!important;display:block;margin:0 auto}.dr>div{flex:1;min-width:0;overflow-wrap:anywhere}.dr>p{margin:0;flex:none}.dr img{flex:none;width:108mm;object-fit:contain;align-self:flex-start}'''
-HTML=H0+''.join(HT)
+css+=CSS; HTML=H0+''.join(HT)
 def gal(m):
     o=[]; a,b=map(int,m.group(1).split('-'))
     for f,cod,n in GALERIA[a:b]: o.append(f'<div><img src="instrukcja/mini/{os.path.basename(f)}.png"><br><b>{esc(cod)}</b>{" ×"+str(n) if n>1 else ""}</div>')

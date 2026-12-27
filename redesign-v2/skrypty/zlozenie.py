@@ -25,6 +25,8 @@ try:
     z=rd(os.path.join(W,'dodatki','zderzak_przod.step')); add('Dodatki','zderzak_przod_lewy',z); add('Dodatki','zderzak_przod_prawy',tr(z,510.1))
     add('Dodatki','prowadnica_wiazki_PTFE',rd(os.path.join(W,'dodatki','prowadnica_wiazki_PTFE.step')))
     for i,x in enumerate((10.2,-15.8,494.2,520.3)): add('Dodatki','zderzak_tyl_TPU_%d'%i,box(x,-55.5,485.9,x+5.6,-51.5,496.9))
+    BL=float(os.environ.get('BELKA_L',500.0))      # belka z pomiaru M21; srodek w x 253,15
+    if abs(BL-500)>.01: S['Body166']=box(253.75-BL/2,-232.2,521.2,253.75+BL/2,-212.2,541.2)
     for n in('Body166','Part__Feature823'): add('Ruch Y',{'Body166':'belka karbonowa'}.get(n,'szyna X'),tr(sh(n),x=-.6,z=dz))
     for n in('Body183','Body186','Body188','Body189'): add('Ruch Y','rolka gantry '+n,tr(sh(n),z=dz))
     for i,zz in enumerate((515.92,532.60)): add('Ruch Y','pasek X %d'%(i+1),box(9,-254.1,zz-4.5,499,-252.7,zz+4.5))

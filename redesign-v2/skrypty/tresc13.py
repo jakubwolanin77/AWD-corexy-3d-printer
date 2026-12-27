@@ -5,7 +5,7 @@ S=lambda t,n,w=0: ('s',t,n,w); N=lambda t,n: ('n',t,n); K=lambda k: ('k',k); T=l
 pv,oz,o4,pr,do,el,ka,no,px,kr,tu='parts_v2/','os_Z/','os_Z_400/','przyrzady/','dodatki/','elektronika/','kable/','nozki/','pasek_X/','krancowki/','tuleje/'
 RAZEM={'M5x12':35,'M5x14':48,'KM5x14':4,'M5x16':24,'KM5x16':1,'M5x20':4,'M5x30':8,'M5x35':10,'M5x40':2,'M5x45':8,'M3x12':16,'M3x10':24,'M3x16':4,'KM3x8':8,'NM3x16':2,'M2.5x16':4,'M3x8':4,'M2.5x10':4}
 RAZEM_N={'nakrętka M5':39,'nakrętka M5 samohamowna':3,'nakrętka T M5':119}
-OKLADKA='''Całość sprawdzona w modelu CAD, **jeszcze nie na maszynie**. Kroki idą po kolei od 1 do 25. Litery na rysunku to zespoły drukarki.'''
+OKLADKA='''Całość sprawdzona w modelu CAD, **jeszcze nie na maszynie**. **Najpierw zmierz obecną drukarkę (część M) i drukuj tylko płyty z `druk/POMIARY`.** Części zmienią się po pomiarach. Kroki montażu idą po kolei od 1 do 25. Litery na rysunku to zespoły drukarki.'''
 CZ0=dict(lit='0',tyt='Zanim zaczniesz',op='',kroki=[
 ('tekst','Jak czytać rysunki','''
 | Na rysunku | Znaczenie |
@@ -339,7 +339,7 @@ Oś dokręcona 0,5 Nm ściska stos siłą ok. 500 N. Na tulei z ASA daje to 29 M
 for c in MONT:
     if c['tyt'].startswith('Napęd XY: gantry'): c['kroki'].insert(0,TUL)
 # ---- druk
-X=json.load(open('cache/plyty/plyty.json',encoding='utf-8')); SUPP=json.load(open('cache/plyty/podp.json'))
+X={k:v for k,v in json.load(open('cache/plyty/plyty.json',encoding='utf-8')).items() if k[0]!='P'}; SUPP=json.load(open('cache/plyty/podp.json'))
 tm=lambda h: f'{int(h)}:{round((h-int(h))*60)%60:02d}'
 CO={ # przymierz / po druku ; dalej
 'A1':('Przyłóż rantami do końca i boku belki, z obu stron. Zapisz odczyt środka każdego otworu. Długość belki: zaznacz z obu stron kreskę 50 mm, zmierz odległość kresek i dodaj 100 mm.','Masz 4 odczyty i długość.'),
@@ -411,7 +411,9 @@ for i,c in enumerate(ks):
     k,nm,t=strona(c); buf.append((k,nm,t))
 for i in range(0,len(buf),2): kd.append(('tekst',' i '.join(b[0] for b in buf[i:i+2]),'\n\n'.join(f'### {b[0]}. {b[1]}\n\n{b[2]}' for b in buf[i:i+2])))
 CZD=dict(lit='P',tyt='Druk krok po kroku',op='',kroki=kd)
-CZESCI=[CZ0,CZD]+MONT+[SERW]
+from pomiar_tresc import S as POM,KON,wmd
+CZM=dict(lit='M',tyt='Pomiar obecnej drukarki',op='',kroki=[('tekst',t,wmd(b)) for t,b,_ in POM+[KON]])
+CZESCI=[CZ0,CZM,CZD]+MONT+[SERW]
 KOD={'FL_mocowanie':'FL','FR_mocowanie':'FR','t022_blok':'T22','t023_blok':'T23'}
 GALERIA=[]
 for c in ks:

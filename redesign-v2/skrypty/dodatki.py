@@ -4,7 +4,7 @@ from layout_core import *
 from common_out import *
 sys.stdout.reconfigure(encoding='utf-8')
 PROFILE_DROP=18.5; Zp=500-PROFILE_DROP; dz=Zp+16-506.25; X,Y,Z=V(1,0,0),V(0,1,0),V(0,0,1)
-OTW_L=(7.05,20.05); OTW_P=(7.35,20.35)      # srodki otworow belki od konca, jak w mk2.py  CZEKA NA POMIAR
+_e=lambda n,d: float(os.environ.get(n,d)); OTW_L=(_e('L1',7.05),_e('L2',20.05)); OTW_P=(_e('P1',7.35),_e('P2',20.35))      # srodki otworow belki od konca, jak w mk2.py  CZEKA NA POMIAR
 DY=(-158.4,137.3); PRZED=1.5                # zderzak dziala 1,5 mm za polozeniem programowym
 ADXL=15.2                                   # rozstaw otworow plytki ADXL345 (ZALOZENIE, fasolki)
 rep=Rep()

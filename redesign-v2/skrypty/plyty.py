@@ -17,6 +17,8 @@ PB=[
 ('A10','Narożniki ramy, pozostałe 3','PLA',40,.2,4,[(pr+'narozny_3x90',3,m_)]),
 ('A11','Wzorce wysokości i siodła','PLA',40,.2,4,[(pr+'wysokosc_X_100.00',2,n_),(pr+'wysokosc_Y_118.50',2,n_),(pr+'siodlo_szyny',2,n_)]),
 ('A12','Listwy rozstawu szyn, po przekątnej','PLA',40,.2,4,[(pr+'rozstaw_szyn_A',1,n_),(pr+'rozstaw_szyn_B',1,n_)]),
+('P1','Małe przyrządy do pomiaru','PLA',40,.2,4,[(pr+'linijka_od_zera',1,n_),(pr+'sprawdzian_rolek',1,n_),(pr+'sprawdzian_rowka',1,n_),(pr+'wozek_MGN15H_25x25',1,n_),(pr+'wozek_MGN15C_25x20',1,n_),(pr+'wozek_MGN12H_20x20',1,n_),(pr+'wozek_MGN9H_15x16',1,n_)]),
+('P2','Szablony belki','PLA',15,.2,3,[(do+'szablon_belki_lewy',1,n_),(do+'szablon_belki_prawy',1,n_)]),
 ('B1','Sanie, sprawdzenie skurczu','ASA',60,.2,6,[(p2+'RL_sanie',1,m_),(p2+'RR_sanie',1,m_)]),
 ('B2','Silniki Z1 i Z3','ASA',60,.2,6,[(oz+'Z_silnik_lewy',1,m_),(oz+'Z_silnik_prawy',1,m_)]),
 ('B3','Silnik Z2, łożyska Z','ASA',60,.2,6,[(oz+'Z_silnik_tyl',1,m_),(oz+'Z_lozysko_lewe',1,m_),(oz+'Z_lozysko_prawe',1,m_),(oz+'Z_lozysko_tyl',1,m_)]),
@@ -53,7 +55,7 @@ def pack(items,bed):       # polki; items: (plik,podpory,w,h)
         assert ok,f
     return pl
 
-BS='D:/Bambu Studio/bambu-studio.exe'; R='D:/Bambu Studio/resources/profiles/BBL/'; PRJ='druk'; [os.makedirs(f'{PRJ}/{q}',exist_ok=True) for q in('PLA','ASA','TPU','profile')]
+BS='D:/Bambu Studio/bambu-studio.exe'; R='D:/Bambu Studio/resources/profiles/BBL/'; PRJ='druk'; [os.makedirs(f'{PRJ}/{q}',exist_ok=True) for q in('PLA','ASA','TPU','profile','POMIARY')]
 FIL={'PLA':'Generic PLA @BBL P2S','ASA':'Generic ASA @BBL P2S','TPU':'Generic TPU @BBL P2S'}; MACH='Bambu Lab P2S 0.4 nozzle'; PROC={.2:'0.20mm Standard @BBL P2S',.12:'0.12mm High Quality @BBL P2S'}
 def flat(d,n):
     j=json.load(open(glob.glob(glob.escape(R+d)+'/**/'+glob.escape(n)+'.json',recursive=True)[0],encoding='utf-8')); b=flat(d,j['inherits']) if j.get('inherits') else {}; b.update(j); return b
@@ -113,7 +115,7 @@ def main():
                 o=ob[p]; o['count']=1; o['pos_x'].append(float((m.bounds[0][0]+m.bounds[1][0])/2)); o['pos_y'].append(float((m.bounds[0][1]+m.bounds[1][1])/2)); o['pos_z'].append(0.)
             for o in ob.values(): o['filaments']=[1]; o.pop('assemble_index')
             plates.append(dict(plate_name=PNAZ.get(code,f'{code} {i+1}/{len(P)} {name}'),need_arrange=False,objects=list(ob.values()))); X[code]['plates'].append([(f,s,m.bounds.tolist()) for f,s,r,m in al])
-        lst=f'{O}/{code}_lista.json'; json.dump({'plates':plates},open(lst,'w')); F=ustaw(code,name,mat,inf,lay,wal,any(s!=n_ for _,_,s in L)); bn=f"{PRJ}/{mat}/{mat}_{asc(PNAZ[code])}"; g=bn+'.gcode.3mf'
+        lst=f'{O}/{code}_lista.json'; json.dump({'plates':plates},open(lst,'w')); F=ustaw(code,name,mat,inf,lay,wal,any(s!=n_ for _,_,s in L)); bn=f"{PRJ}/POMIARY/POMIARY_{asc(PNAZ[code])}" if code[0]=='P' else f"{PRJ}/{mat}/{mat}_{asc(PNAZ[code])}"; g=bn+'.gcode.3mf'
         r=uruchom(F,lst,g,'--slice','0'); 
         r2=uruchom(F,lst,bn+'.3mf'); X[code]['plik']=bn
         if not os.path.exists(g): print('BLAD',code,r,flush=True); continue

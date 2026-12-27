@@ -1,0 +1,668 @@
+{
+ "M0a": {
+  "opis": "Linijka od zera: długość całkowita",
+  "model": 130.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M0b": {
+  "opis": "Szablon belki lewy: od rantu do kreski na końcu",
+  "model": 50.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M0c": {
+  "opis": "Szablon belki prawy: od rantu do kreski na końcu",
+  "model": 50.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M1a": {
+  "opis": "Długość słupka lewego przedniego",
+  "model": 620.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M1b": {
+  "opis": "Długość słupka prawego przedniego",
+  "model": 620.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M1c": {
+  "opis": "Długość słupka lewego tylnego",
+  "model": 620.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M1d": {
+  "opis": "Długość słupka prawego tylnego",
+  "model": 620.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M2a": {
+  "opis": "Szerokość ramy, przód, góra",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M2b": {
+  "opis": "Szerokość ramy, tył, góra",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M2c": {
+  "opis": "Szerokość ramy, przód, dół",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M2d": {
+  "opis": "Szerokość ramy, tył, dół",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M3a": {
+  "opis": "Głębokość ramy, lewy bok, góra",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M3b": {
+  "opis": "Głębokość ramy, prawy bok, góra",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M3c": {
+  "opis": "Głębokość ramy, lewy bok, dół",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M3d": {
+  "opis": "Głębokość ramy, prawy bok, dół",
+  "model": 530.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M4a": {
+  "opis": "Przekątna góry: lewy przód do prawy tył",
+  "model": 749.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M4b": {
+  "opis": "Przekątna góry: prawy przód do lewy tył",
+  "model": 749.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M4c": {
+  "opis": "Przekątna dołu: lewy przód do prawy tył",
+  "model": 749.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M4d": {
+  "opis": "Przekątna dołu: prawy przód do lewy tył",
+  "model": 749.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M5a": {
+  "opis": "Przekątna przodu: lewy dół do prawa góra",
+  "model": 815.7,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M5b": {
+  "opis": "Przekątna przodu: prawy dół do lewa góra",
+  "model": 815.7,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M5c": {
+  "opis": "Przekątna lewego boku: przód dół do tył góra",
+  "model": 815.7,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M5d": {
+  "opis": "Przekątna lewego boku: tył dół do przód góra",
+  "model": 815.7,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6a": {
+  "opis": "Prześwit profil środkowy do górnego, lewy bok, przy przednim słupku",
+  "model": 100.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6b": {
+  "opis": "Prześwit, lewy bok, przy tylnym słupku",
+  "model": 100.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6c": {
+  "opis": "Prześwit, prawy bok, przy przednim słupku",
+  "model": 100.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6d": {
+  "opis": "Prześwit, prawy bok, przy tylnym słupku",
+  "model": 100.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6e": {
+  "opis": "Prześwit, przód, w połowie długości",
+  "model": 99.9,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M6f": {
+  "opis": "Prześwit, tył, w połowie długości",
+  "model": 100.9,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M7a": {
+  "opis": "Od lewego tylnego słupka do środkowego słupka z tyłu",
+  "model": 205.2,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M7b": {
+  "opis": "Długość środkowego słupka z tyłu",
+  "model": 500.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M8": {
+  "opis": "Głębokość rowka profilu",
+  "model": 5.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M10": {
+  "opis": "Na której ściance profilu leży szyna Y (wewnętrzna / góra / inna)",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M11": {
+  "opis": "Szerokość szyny Y",
+  "model": 15.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M12": {
+  "opis": "Długość szyny Y",
+  "model": 400.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M13a": {
+  "opis": "Od tylnego słupka do końca lewej szyny",
+  "model": 32.8,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M13b": {
+  "opis": "Od tylnego słupka do końca prawej szyny",
+  "model": 30.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M14a": {
+  "opis": "Od przedniego końca szyny do środka pierwszego otworu",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M14b": {
+  "opis": "Od tylnego końca szyny do środka pierwszego otworu",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M14c": {
+  "opis": "Rozstaw otworów szyny",
+  "model": 40.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M15a": {
+  "opis": "Wózek Y: rozstaw śrub wzdłuż szyny",
+  "model": 25.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M15b": {
+  "opis": "Wózek Y: rozstaw śrub w poprzek szyny",
+  "model": 25.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M16": {
+  "opis": "Wózek Y: długość całkowita",
+  "model": 58.8,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M17a": {
+  "opis": "Odległość między ściankami wózków lewym i prawym, wózki z przodu",
+  "model": 457.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M17b": {
+  "opis": "Odległość między ściankami wózków, wózki z tyłu",
+  "model": 457.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M20": {
+  "opis": "Gdzie na belce leży szyna X (przód / góra / inna)",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M21": {
+  "opis": "Długość belki karbonowej",
+  "model": 500.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M22a": {
+  "opis": "Belka: wysokość przekroju",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M22b": {
+  "opis": "Belka: szerokość przekroju (przód do tyłu)",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M22c": {
+  "opis": "Belka: grubość ścianki na końcu",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M23a": {
+  "opis": "Od lewego końca belki do środka otworu 1",
+  "model": 7.05,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M23b": {
+  "opis": "Od lewego końca belki do środka otworu 2",
+  "model": 20.05,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M24a": {
+  "opis": "Od prawego końca belki do środka otworu 1",
+  "model": 7.35,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M24b": {
+  "opis": "Od prawego końca belki do środka otworu 2",
+  "model": 20.35,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M25": {
+  "opis": "Średnica otworów w belce",
+  "model": 5.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M26": {
+  "opis": "Rozstaw otworów skrajnych, lewy 1 do prawy 1",
+  "model": 485.6,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M27": {
+  "opis": "Od przedniej ścianki belki do środka otworów",
+  "model": 8.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M30a": {
+  "opis": "Spód belki nad górą profilu, lewa strona (niżej: minus)",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M30b": {
+  "opis": "Spód belki nad górą profilu, prawa strona",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M31": {
+  "opis": "Przesunięcie środka belki względem środka wózka (przód: minus)",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M32a": {
+  "opis": "Środek dolnego paska od góry profilu (niżej: minus)",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M32b": {
+  "opis": "Środek górnego paska od góry profilu",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M33a": {
+  "opis": "Rolka lewa górna: typ (gładka / zębata) i średnica pod paskiem",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M33b": {
+  "opis": "Rolka lewa dolna: typ i średnica",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M33c": {
+  "opis": "Rolka prawa górna: typ i średnica",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M33d": {
+  "opis": "Rolka prawa dolna: typ i średnica",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M34a": {
+  "opis": "Rolka zębata: wysokość całkowita",
+  "model": 12.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M34b": {
+  "opis": "Rolka gładka: wysokość całkowita",
+  "model": 13.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M35": {
+  "opis": "Rolki: średnica kołnierza",
+  "model": 18.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M36": {
+  "opis": "Rolki: średnica otworu na śrubę",
+  "model": 5.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M37a": {
+  "opis": "Oś bliższej rolki od przedniej ścianki belki",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M37b": {
+  "opis": "Oś dalszej rolki od przedniej ścianki belki",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M40a": {
+  "opis": "Szerokość szyny X",
+  "model": 9.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M40b": {
+  "opis": "Długość szyny X",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M41a": {
+  "opis": "Wózek X: rozstaw śrub wzdłuż szyny",
+  "model": 16.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M41b": {
+  "opis": "Wózek X: rozstaw śrub w poprzek szyny",
+  "model": 15.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M42": {
+  "opis": "Od spodu belki do środka szyny X",
+  "model": 10.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M43": {
+  "opis": "Od przedniej ścianki belki do ścianki wózka X",
+  "model": 10.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M44a": {
+  "opis": "Płyta głowicy: szerokość",
+  "model": 53.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M44b": {
+  "opis": "Płyta głowicy: wysokość",
+  "model": 55.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M44c": {
+  "opis": "Płyta głowicy: grubość przy pasku",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M45a": {
+  "opis": "Wkładki paska: rozstaw w poziomie, w parze",
+  "model": 8.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M45b": {
+  "opis": "Wkładki paska: rozstaw w pionie",
+  "model": 16.7,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M45c": {
+  "opis": "Wkładki paska: od lewej pary do prawej",
+  "model": 38.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M45d": {
+  "opis": "Gwint wkładek w płycie głowicy",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M46a": {
+  "opis": "Środek dolnego paska od spodu belki, przy głowicy",
+  "model": 3.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M46b": {
+  "opis": "Środek górnego paska od spodu belki, przy głowicy",
+  "model": 20.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M46c": {
+  "opis": "Od przedniej ścianki belki do grzbietu paska przy głowicy",
+  "model": 21.1,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M47": {
+  "opis": "Odległość między lewym i prawym zaciskiem paska",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M48": {
+  "opis": "Od spodu belki w dół do końca dyszy",
+  "model": 20.8,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M50a": {
+  "opis": "Szerokość paska",
+  "model": 9.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M50b": {
+  "opis": "Grubość paska z zębem",
+  "model": 1.38,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M51": {
+  "opis": "Liczba zębów kół na silnikach XY",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M52": {
+  "opis": "Wał silnika XY: średnica i kształt (okrągły / ścięcie D)",
+  "model": 5.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M53": {
+  "opis": "Długość korpusu silnika XY",
+  "model": 48.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M54a": {
+  "opis": "Długość paska dolnego, jeżeli jest zdjęty",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M54b": {
+  "opis": "Długość paska górnego, jeżeli jest zdjęty",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M55": {
+  "opis": "Masa kawałka paska i jego długość",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M60a": {
+  "opis": "Wózek Z: rozstaw śrub wzdłuż szyny",
+  "model": 25.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M60b": {
+  "opis": "Wózek Z: długość całkowita",
+  "model": 58.8,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M61": {
+  "opis": "Długość szyny Z",
+  "model": 400.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M62": {
+  "opis": "Długość korpusu silnika Z",
+  "model": 40.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M63a": {
+  "opis": "Klocek nakrętki Tr8: szerokość",
+  "model": 34.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M63b": {
+  "opis": "Klocek nakrętki Tr8: wysokość",
+  "model": 33.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M63c": {
+  "opis": "Klocek nakrętki Tr8: grubość",
+  "model": 12.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M63d": {
+  "opis": "Klocek nakrętki Tr8: rozstaw otworów mocujących",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M64a": {
+  "opis": "Krańcówka: rozstaw otworów",
+  "model": 9.5,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M64b": {
+  "opis": "Krańcówka: długość korpusu",
+  "model": 20.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M65": {
+  "opis": "Rezystancja grzałki stołu na zimno",
+  "model": null,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M66a": {
+  "opis": "Płyta grzewcza: szerokość",
+  "model": 310.0,
+  "zmierzone": null,
+  "uwagi": ""
+ },
+ "M66b": {
+  "opis": "Płyta grzewcza: głębokość",
+  "model": 310.0,
+  "zmierzone": null,
+  "uwagi": ""
+ }
+}

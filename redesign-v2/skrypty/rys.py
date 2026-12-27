@@ -135,11 +135,13 @@ def fig(name,title,new,view,rest=(),move=(0,0,0),screws=(),labels={},extra={},co
     for lp,lw,lc,i2 in LZ:      # lupa: kolo z powiekszeniem i kolko w miejscu zrodla
         R_=int(min(W0,H0)*.235); s0=np.array(q2(lp)); cc=np.array([MX+(R_+8 if 'L' in lc else W0-R_-8),TB+(R_+8 if 'G' in lc else H0-R_-8)]); L_=Image.fromarray(np.clip(i2,0,255).astype('uint8')); cx,cy_=W0//2,H0//2; h_=int(min(W0,H0)/2); L_=L_.crop((cx-h_,cy_-h_,cx+h_,cy_+h_)).resize((2*R_,2*R_)); mk=Image.new('L',(2*R_,2*R_),0); ImageDraw.Draw(mk).ellipse([0,0,2*R_-1,2*R_-1],fill=255)
         r0=lw*sc/2*(min(W0,H0)/W0); D.ellipse([s0[0]-r0,s0[1]-r0,s0[0]+r0,s0[1]+r0],outline='#111',width=4); u=(cc-s0)/max(np.hypot(*(cc-s0)),1); D.line([tuple(s0+u*r0),tuple(cc-u*R_)],fill='#111',width=4); C.paste(L_,(int(cc[0]-R_),int(cc[1]-R_)),mk); D.ellipse([cc[0]-R_,cc[1]-R_,cc[0]+R_,cc[1]+R_],outline='#111',width=6)
-    for a_,b_,t in dims:        # wymiar miedzy dwoma punktami
+    for a_,b_,t,*fr in dims:        # wymiar miedzy dwoma punktami
         A,B=np.array(q2(a_)),np.array(q2(b_)); u=(B-A)/max(np.hypot(*(B-A)),1); n_=np.array([-u[1],u[0]])
         for w_,c in((9,'white'),(4,'#0b57a4')): D.line([tuple(A),tuple(B)],fill=c,width=w_)
         for e_,k_ in((A,1),(B,-1)): D.polygon([tuple(e_),tuple(e_+u*k_*26+n_*10),tuple(e_+u*k_*26-n_*10)],fill='#0b57a4')
-        f2=F(30,1); w_=D.textlength(t,font=f2); c=(A+B)/2; D.rectangle([c[0]-w_/2-8,c[1]-21,c[0]+w_/2+8,c[1]+21],fill='white',outline='#0b57a4',width=3); D.text((c[0]-w_/2,c[1]-18),t,font=f2,fill='#0b57a4')
+        f2=F(30,1); w_=D.textlength(t,font=f2); c=A+(B-A)*(fr[0] if fr else .5); hz=abs(u[0])>.7
+        if not fr and np.hypot(*(B-A))<(w_+70 if hz else 95): c=c+(np.array([0,-44]) if hz else np.array([w_/2+30,0]))      # krotki wymiar: opis obok linii
+        D.rectangle([c[0]-w_/2-8,c[1]-21,c[0]+w_/2+8,c[1]+21],fill='white',outline='#0b57a4',width=3); D.text((c[0]-w_/2,c[1]-18),t,font=f2,fill='#0b57a4')
     if compass:                 # gdzie jest przod drukarki
         v=np.array([np.dot([0,-1,0],x),-np.dot([0,-1,0],y)]); l=np.hypot(*v); bx_=np.array([MX+W0+MX/2,H0+TB-95]) if not getattr(fig,'cl',0) else np.array([MX/2,H0+TB-95]); D.ellipse([bx_[0]-74,bx_[1]-74,bx_[0]+74,bx_[1]+74],fill='white',outline='#111',width=3); f2=F(21,1)
         if l>.25: v=v/l; arr(tuple(bx_-v*58),tuple(bx_+v*62),10); t='PRZÓD'

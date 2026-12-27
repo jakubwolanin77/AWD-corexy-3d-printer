@@ -5,7 +5,7 @@ from common_out import *
 sys.stdout.reconfigure(encoding='utf-8')
 # ---------- PARAMETRY ----------
 PROFILE_DROP=18.5
-SW_ROZSTAW=9.5; SW_D=2.7            # ZALOZENIE: typowy mikroprzelacznik, 2 otwory pod M2,5 co 9,5 mm
+SW_ROZSTAW=float(os.environ.get('SW_ROZSTAW',9.5)); SW_D=2.7            # ZALOZENIE: typowy mikroprzelacznik, 2 otwory pod M2,5 co 9,5 mm
 SW_L,SW_H,SW_T=20.0,10.2,6.4        # korpus: dlugosc, wysokosc, grubosc
 SW_OP=8.8                           # ZALOZENIE: od osi otworow do punktu zadzialania dzwigni
 SW_DOL=2.8                          # od osi otworow do tylu korpusu

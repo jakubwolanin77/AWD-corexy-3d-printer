@@ -1,3 +1,5 @@
+> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko dwie płyty z `druk/POMIARY`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
+
 Wszystkie części drukujesz na **Bambu Lab P2S** z dyszą 0,4 mm. Pole ma 256 × 256 × 256 mm i **mieszczą się w nim wszystkie części**. Długie listwy rozstawu szyn (292 mm) leżą po przekątnej.
 
 ### Jak wydrukować płytę
@@ -41,7 +43,16 @@ Temperatury są z profilu producenta dla P2S. Nie zmieniałem ich.
 ### Skąd te dane
 Pole, temperatury i suszenie: profile w zainstalowanym Bambu Studio 2.9 (wersja 02.09.00.74). Dysza do 300 °C, stół do 110 °C, obsługa ASA i zakaz TPU 95A w AMS: strony producenta, czytane z wyników wyszukiwarki 27.12.2026, bo same strony odrzuciły pobranie: bambulab.com/en/p2s/specs, wiki.bambulab.com/en/knowledge-sharing/tpu-printing-guide, bambulab.com/en-us/filament/asa.
 @@@
-Najpierw PLA 1–7: to prototypy. **Zanim przejdziesz do ASA, prześlij mi swoje pomiary.** Poprawka w PLA kosztuje kilka godzin, a w ASA kilka dni.
+> **Druk mocowań jest wstrzymany.** Teraz drukuj tylko dwie płyty z `druk/POMIARY`. Płyty PLA 2–12, ASA i TPU zmienią się po Twoich pomiarach.
+
+**Kolejność**
+
+1. `druk/POMIARY`: płyta 1, ok. 1 h 32 min, 43 g PLA. Płyta 2 to te same szablony co PLA 1.
+2. Pomiar według części M albo `POMIARY_STANU_OBECNEGO.pdf`. Odsyłasz arkusz.
+3. Dopasowuję cały projekt i wymieniam pliki poniżej.
+4. PLA 1–7: przymiarka mocowań, potem PLA 8–12, ASA i TPU.
+
+Poniższa lista pokazuje obecną wersję. Czasy i masy będą się nieco różnić.
 
 @LISTA@
 
